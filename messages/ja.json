@@ -89,6 +89,10 @@
   "page.sourcesTitle": "出典",
   "page.dataTitle": "オープンデータ",
   "page.pending": "このページは準備中です。",
+  "char.head": "見出し字",
+  "char.heads": "見出し字",
+  "char.unchanged": "変更なし",
+  "char.notListed": "校了済み方案には未収録です。",
   "error.title": "エラーが発生しました",
   "error.notFound": "ページが見つかりません",
   "error.home": "表に戻る"

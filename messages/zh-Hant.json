@@ -89,6 +89,10 @@
   "page.sourcesTitle": "出處",
   "page.dataTitle": "開放資料",
   "page.pending": "此頁尚未建置完成。",
+  "char.head": "字頭",
+  "char.heads": "對應字頭",
+  "char.unchanged": "未改",
+  "char.notListed": "已校方案未收錄此字。",
   "error.title": "發生錯誤",
   "error.notFound": "找不到頁面",
   "error.home": "返回對照表"

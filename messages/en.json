@@ -2,6 +2,8 @@
   "app.name": "Simplified Han Compared",
   "app.description": "A Glyph Atlas comparison of Han-character simplification schemes as printed, with every claim tied to its photographed page.",
   "nav.navigation": "Navigation",
+  "nav.sites": "Other sites",
+  "nav.sitesMore": "More sites",
   "nav.table": "Table",
   "nav.graph": "Graph",
   "nav.schemes": "Schemes",
@@ -87,6 +89,13 @@
   "page.sourcesTitle": "Sources",
   "page.dataTitle": "Open data",
   "page.pending": "Not yet published in this build.",
+  "char.head": "Head",
+  "char.heads": "Heads",
+  "char.unchanged": "Unchanged",
+  "char.notListed": "Not listed in any checked scheme.",
+  "error.title": "Something went wrong",
+  "error.notFound": "Page not found",
+  "error.home": "Back to table",
   "table.searchPlaceholder": "Character, IDS (艹上), or reading (cang)",
   "table.searchLabel": "Search characters, IDS, or readings",
   "table.columns": "Columns",
@@ -113,8 +122,5 @@
   "table.emptyTitle": "No characters match",
   "table.clear": "Reset",
   "table.helpLabel": "Table legend",
-  "table.helpBody": "= means listed unchanged in a full-inventory scheme (1949). · means not listed; a diff scheme says nothing about omitted characters.",
-  "error.title": "Something went wrong",
-  "error.notFound": "Page not found",
-  "error.home": "Back to table"
+  "table.helpBody": "= means listed unchanged in a full-inventory scheme (1949). · means not listed; a diff scheme says nothing about omitted characters."
 }

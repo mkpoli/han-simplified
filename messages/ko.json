@@ -2,6 +2,8 @@
   "app.name": "한자 간략화 비교",
   "app.description": "각 한자 간략화 방안을 원서 인쇄 자형과 쪽 번호로 대조하는 Glyph Atlas 사이트입니다.",
   "nav.navigation": "탐색",
+  "nav.sites": "관련 사이트",
+  "nav.sitesMore": "더 많은 사이트",
   "nav.table": "표",
   "nav.graph": "보",
   "nav.schemes": "방안",
@@ -87,6 +89,13 @@
   "page.sourcesTitle": "출처",
   "page.dataTitle": "열린 데이터",
   "page.pending": "아직 공개되지 않았습니다.",
+  "char.head": "표제자",
+  "char.heads": "표제자",
+  "char.unchanged": "변동 없음",
+  "char.notListed": "대조 완료된 방안에 수록되지 않았습니다.",
+  "error.title": "오류가 발생했습니다",
+  "error.notFound": "페이지를 찾을 수 없습니다",
+  "error.home": "표로 돌아가기",
   "table.searchPlaceholder": "한자, IDS(艹上) 또는 독음(cang)",
   "table.searchLabel": "한자, IDS, 독음 검색",
   "table.columns": "열 조합",
@@ -113,8 +122,5 @@
   "table.emptyTitle": "일치하는 한자가 없습니다",
   "table.clear": "초기화",
   "table.helpLabel": "기호 안내",
-  "table.helpBody": "=는 전체 목록 방안(1949)에 변경 없이 수록됨을 뜻합니다. ·는 미수록을 뜻합니다.",
-  "error.title": "오류가 발생했습니다",
-  "error.notFound": "페이지를 찾을 수 없습니다",
-  "error.home": "표로 돌아가기"
+  "table.helpBody": "=는 전체 목록 방안(1949)에 변경 없이 수록됨을 뜻합니다. ·는 미수록을 뜻합니다."
 }

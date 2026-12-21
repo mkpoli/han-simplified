@@ -2,6 +2,8 @@
   "app.name": "簡化字譜",
   "app.description": "字形大圖譜各簡化方案對照表，逐字呈現原書印形並標明出處頁碼。",
   "nav.navigation": "導覽",
+  "nav.sites": "相關網站",
+  "nav.sitesMore": "更多網站",
   "nav.table": "表",
   "nav.graph": "譜",
   "nav.schemes": "方案",
@@ -87,6 +89,13 @@
   "page.sourcesTitle": "出處",
   "page.dataTitle": "開放資料",
   "page.pending": "此頁尚未建置完成。",
+  "char.head": "字頭",
+  "char.heads": "對應字頭",
+  "char.unchanged": "未改",
+  "char.notListed": "已校方案未收錄此字。",
+  "error.title": "發生錯誤",
+  "error.notFound": "找不到頁面",
+  "error.home": "返回對照表",
   "table.searchPlaceholder": "漢字、IDS（艹上）或讀音（cang）",
   "table.searchLabel": "搜尋漢字、部件或讀音",
   "table.columns": "欄組",
@@ -113,8 +122,5 @@
   "table.emptyTitle": "無符合字頭",
   "table.clear": "重設",
   "table.helpLabel": "符號說明",
-  "table.helpBody": "=表示全表型方案（1949年）原樣收錄。·表示該方案未載；僅收改動表不對未載字作態。",
-  "error.title": "發生錯誤",
-  "error.notFound": "找不到頁面",
-  "error.home": "返回對照表"
+  "table.helpBody": "=表示全表型方案（1949年）原樣收錄。·表示該方案未載；僅收改動表不對未載字作態。"
 }

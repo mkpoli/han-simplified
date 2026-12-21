@@ -2,6 +2,8 @@
   "app.name": "漢字簡略化対照",
   "app.description": "字形大図譜による漢字簡略化方案の対照表。原書印刷字形と出典頁を並べて参照できます。",
   "nav.navigation": "ナビゲーション",
+  "nav.sites": "関連サイト",
+  "nav.sitesMore": "その他のサイト",
   "nav.table": "表",
   "nav.graph": "譜",
   "nav.schemes": "方案",
@@ -87,6 +89,13 @@
   "page.sourcesTitle": "出典",
   "page.dataTitle": "オープンデータ",
   "page.pending": "このページは準備中です。",
+  "char.head": "見出し字",
+  "char.heads": "見出し字",
+  "char.unchanged": "変更なし",
+  "char.notListed": "校了済み方案には未収録です。",
+  "error.title": "エラーが発生しました",
+  "error.notFound": "ページが見つかりません",
+  "error.home": "表に戻る",
   "table.searchPlaceholder": "漢字・IDS（艹上）・読み（cang）",
   "table.searchLabel": "漢字・IDS・読みで検索",
   "table.columns": "列セット",
@@ -113,8 +122,5 @@
   "table.emptyTitle": "一致する漢字はありません",
   "table.clear": "解除",
   "table.helpLabel": "記号の説明",
-  "table.helpBody": "=は全字表（1949年）に無変更で収録された字を示します。·は当該方案に未掲載であることを示します。",
-  "error.title": "エラーが発生しました",
-  "error.notFound": "ページが見つかりません",
-  "error.home": "表に戻る"
+  "table.helpBody": "=は全字表（1949年）に無変更で収録された字を示します。·は当該方案に未掲載であることを示します。"
 }

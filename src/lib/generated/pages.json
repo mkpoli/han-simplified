@@ -856,5 +856,49 @@
     "width": 2976,
     "height": 5408,
     "image_key": "pages/18ac5e474634f3d7b740d32996f90bd573a3f5f980fdd434de7a257c2c247fe5"
+  },
+  {
+    "edition": "cn-1934-sh-1935",
+    "seq": 1,
+    "printed_label": "緣起",
+    "side": "full",
+    "raw_sha256": "88d4611e2eaa6896f85caa3f3a120b4694bfae02c84d4007e957d0efdd635963",
+    "transform": "none",
+    "width": 1419,
+    "height": 2166,
+    "image_key": "pages/88d4611e2eaa6896f85caa3f3a120b4694bfae02c84d4007e957d0efdd635963"
+  },
+  {
+    "edition": "cn-1934-sh-1935",
+    "seq": 2,
+    "printed_label": "發起人",
+    "side": "full",
+    "raw_sha256": "06040cbb7c11c30836b8c9841c76bc4ac8c5eaa52f177c9d15208551ede8f50f",
+    "transform": "none",
+    "width": 1410,
+    "height": 2166,
+    "image_key": "pages/06040cbb7c11c30836b8c9841c76bc4ac8c5eaa52f177c9d15208551ede8f50f"
+  },
+  {
+    "edition": "cn-1934-sh-1935",
+    "seq": 3,
+    "printed_label": "字彙一二",
+    "side": "full",
+    "raw_sha256": "d99a083cf07000f65309e35bf8264e88f5ee1975af208a6d8cff7da1188a6add",
+    "transform": "none",
+    "width": 1466,
+    "height": 2211,
+    "image_key": "pages/d99a083cf07000f65309e35bf8264e88f5ee1975af208a6d8cff7da1188a6add"
+  },
+  {
+    "edition": "cn-1934-sh-1935",
+    "seq": 4,
+    "printed_label": "字彙三四",
+    "side": "full",
+    "raw_sha256": "05791af1efde0af6d778ebbe9544d675fe762c70e4f2e5e96a00263ae0fa1b78",
+    "transform": "none",
+    "width": 1466,
+    "height": 2211,
+    "image_key": "pages/05791af1efde0af6d778ebbe9544d675fe762c70e4f2e5e96a00263ae0fa1b78"
   }
 ]

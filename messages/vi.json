@@ -2,6 +2,8 @@
   "app.name": "Simplified Han Compared",
   "app.description": "Đối chiếu các phương án giản thể hóa chữ Hán theo bản in gốc trong hệ thống Glyph Atlas.",
   "nav.navigation": "Điều hướng",
+  "nav.sites": "Trang liên quan",
+  "nav.sitesMore": "Thêm trang khác",
   "nav.table": "Bảng",
   "nav.graph": "Biểu đồ",
   "nav.schemes": "Phương án",
@@ -87,6 +89,13 @@
   "page.sourcesTitle": "Nguồn",
   "page.dataTitle": "Dữ liệu mở",
   "page.pending": "Trang này chưa được xuất bản.",
+  "char.head": "Chữ gốc",
+  "char.heads": "Các chữ gốc",
+  "char.unchanged": "Không đổi",
+  "char.notListed": "Chưa có trong phương án đã đối chiếu.",
+  "error.title": "Đã xảy ra lỗi",
+  "error.notFound": "Không tìm thấy trang",
+  "error.home": "Quay lại bảng",
   "table.searchPlaceholder": "Chữ Hán, IDS (艹上) hoặc âm đọc (cang)",
   "table.searchLabel": "Tìm theo chữ, bộ phận IDS hoặc âm đọc",
   "table.columns": "Cột",
@@ -113,8 +122,5 @@
   "table.emptyTitle": "Không có chữ nào khớp",
   "table.clear": "Đặt lại",
   "table.helpLabel": "Chú giải ký hiệu",
-  "table.helpBody": "= là chữ có trong bảng đầy đủ (1949) nhưng giữ nguyên. · là không liệt kê trong phương án.",
-  "error.title": "Đã xảy ra lỗi",
-  "error.notFound": "Không tìm thấy trang",
-  "error.home": "Quay lại bảng"
+  "table.helpBody": "= là chữ có trong bảng đầy đủ (1949) nhưng giữ nguyên. · là không liệt kê trong phương án."
 }

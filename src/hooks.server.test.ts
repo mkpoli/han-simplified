@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test'
-import { handle } from './hooks.server'
+import { handle, handleFetch } from './hooks.server'
 
 function makeEvent(
   path: string,
@@ -77,5 +77,28 @@ describe('hooks.server handle', () => {
     expect(event.locals.locale).toBe('zh-Hant')
     expect(html).toContain('lang="zh-Hant"')
     expect(html).toContain('content="light dark"')
+  })
+
+  test('keeps /data/* static bundles unprefixed for SSR fetches', async () => {
+    const { response } = await runResolve('/data/heads.json')
+    expect(response.status).toBe(200)
+  })
+
+  test('routes same-origin /data/* SSR fetches through Cloudflare ASSETS binding', async () => {
+    const served = new Response('{"heads":[]}', {
+      status: 200,
+      headers: { 'content-type': 'application/json' },
+    })
+    const event = {
+      ...makeEvent('/en/char/%E5%8F%91'),
+      platform: { env: { ASSETS: { fetch: async () => served } } },
+    } as unknown as Parameters<typeof handleFetch>[0]['event']
+    const res = await handleFetch({
+      event,
+      request: new Request('https://hans.glyphatlas.org/data/heads.json'),
+      fetch: (async () => new Response('fallback', { status: 404 })) as unknown as typeof fetch,
+    })
+    expect(res.status).toBe(200)
+    expect(await res.text()).toBe('{"heads":[]}')
   })
 })

@@ -2,6 +2,8 @@
   "app.name": "Simplified Han Compared",
   "app.description": "Đối chiếu các phương án giản thể hóa chữ Hán theo bản in gốc trong hệ thống Glyph Atlas.",
   "nav.navigation": "Điều hướng",
+  "nav.sites": "Trang liên quan",
+  "nav.sitesMore": "Thêm trang khác",
   "nav.table": "Bảng",
   "nav.graph": "Biểu đồ",
   "nav.schemes": "Phương án",

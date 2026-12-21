@@ -2,6 +2,8 @@
   "app.name": "Simplified Han Compared",
   "app.description": "A Glyph Atlas comparison of Han-character simplification schemes as printed, with every claim tied to its photographed page.",
   "nav.navigation": "Navigation",
+  "nav.sites": "Other sites",
+  "nav.sitesMore": "More sites",
   "nav.table": "Table",
   "nav.graph": "Graph",
   "nav.schemes": "Schemes",

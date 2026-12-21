@@ -2,6 +2,8 @@
   "app.name": "簡化字譜",
   "app.description": "字形大圖譜各簡化方案對照表，逐字呈現原書印形並標明出處頁碼。",
   "nav.navigation": "導覽",
+  "nav.sites": "相關網站",
+  "nav.sitesMore": "更多網站",
   "nav.table": "表",
   "nav.graph": "譜",
   "nav.schemes": "方案",

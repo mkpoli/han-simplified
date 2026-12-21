@@ -2,6 +2,8 @@
   "app.name": "漢字簡略化対照",
   "app.description": "字形大図譜による漢字簡略化方案の対照表。原書印刷字形と出典頁を並べて参照できます。",
   "nav.navigation": "ナビゲーション",
+  "nav.sites": "関連サイト",
+  "nav.sitesMore": "その他のサイト",
   "nav.table": "表",
   "nav.graph": "譜",
   "nav.schemes": "方案",

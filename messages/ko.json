@@ -2,6 +2,8 @@
   "app.name": "한자 간략화 비교",
   "app.description": "각 한자 간략화 방안을 원서 인쇄 자형과 쪽 번호로 대조하는 Glyph Atlas 사이트입니다.",
   "nav.navigation": "탐색",
+  "nav.sites": "관련 사이트",
+  "nav.sitesMore": "더 많은 사이트",
   "nav.table": "표",
   "nav.graph": "보",
   "nav.schemes": "방안",

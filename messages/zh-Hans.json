@@ -2,6 +2,8 @@
   "app.name": "简化字谱",
   "app.description": "字形大图谱各简化方案对照表，逐字呈现原书印形并标明出处页码。",
   "nav.navigation": "导航",
+  "nav.sites": "相关网站",
+  "nav.sitesMore": "更多网站",
   "nav.table": "表",
   "nav.graph": "谱",
   "nav.schemes": "方案",

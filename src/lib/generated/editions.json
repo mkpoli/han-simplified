@@ -46,5 +46,17 @@
     "retrieved_on": "2026-11-27",
     "sha256": "2e6dbdfff5962f7930d7049705b0ded78db81e70431a9684d21e283b55d7f01c",
     "note": "Official Gazette Extra No. 32 (pp. 1–3 extracted from NDL2963228 PDF pages 10–11, spread split right-to-left)"
+  },
+  {
+    "id": "cn-1934-sh-1935",
+    "scheme": "cn-1934",
+    "title": "推行手頭字緣起（附手頭字第一期字彙）",
+    "imprint": "上海文化界印行，1935年2月",
+    "holder": "Local scan copy",
+    "source_url": "",
+    "supplied_by": "渚",
+    "retrieved_on": "2026-12-21",
+    "sha256": "b4448a83f519c43f03821d61c2ae61736058ccd8b0770afbfca32236f41bfa0c",
+    "note": "300 dpi colour scan, 4 pages (extracted un-watermarked JPX page images); preface, signatories, and 300-entry table across pp. 3–4"
   }
 ]

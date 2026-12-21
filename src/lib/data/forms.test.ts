@@ -136,4 +136,34 @@ describe('cn-1977 dataset integrity', () => {
     const deng = entries.find((e) => formById.get(e.form)?.codepoint === 'U+71C8')
     expect(deng).toBeDefined()
   })
+
+  it('validates cn-1934 手頭字第一期字彙 (300 entries, 600 sightings, 鹽->塩, 叠字->々)', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    const cn34 = dataset.schemes.find((s) => s.id === 'cn-1934')
+    expect(cn34?.state).toBe('checked')
+
+    const entries = dataset.entries.filter((e) => e.scheme === 'cn-1934')
+    expect(entries.length).toBe(300)
+
+    const sightings = dataset.sightings.filter((s) => s.edition === 'cn-1934-sh-1935')
+    expect(sightings.length).toBe(600)
+
+    const formById = new Map(dataset.forms.map((f) => [f.id, f]))
+    const baseByEntry = new Map<string, string[]>()
+    for (const b of dataset.entry_bases) {
+      const list = baseByEntry.get(b.entry) ?? []
+      list.push(formById.get(b.form)?.codepoint ?? '')
+      baseByEntry.set(b.entry, list)
+    }
+
+    const yan = entries.find((e) => (baseByEntry.get(e.id) ?? []).includes('U+9E7D'))
+    expect(yan).toBeDefined()
+    expect(formById.get(yan!.form)?.codepoint).toBe('U+5869')
+
+    const iter = entries.find((e) => e.kind === 'word')
+    expect(iter).toBeDefined()
+    expect(formById.get(iter!.form)?.codepoint).toBe('U+3005')
+  })
 })

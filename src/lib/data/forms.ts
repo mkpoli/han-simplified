@@ -83,6 +83,11 @@ const SECTION_LABELS: Record<string, string> = {
   'rhyme-15': '（十五）ㄣ韵',
   'rhyme-16': '（十六）ㄤ韵',
   'rhyme-17': '（十七）ㄥ韵',
+  // cn-1934
+  'table-1': '手頭字第一期字彙（一）',
+  'table-2': '手頭字第一期字彙（二）',
+  'table-3': '手頭字第一期字彙（三）',
+  'table-4': '手頭字第一期字彙（四）',
 }
 
 export function sectionLabel(section: string): string {

@@ -42,6 +42,8 @@ describe('character lookup helpers', () => {
     expect(faSimp.map((h) => h.text).sort()).toEqual(['發', '髮'])
 
     expect(resolveHeadsForChar(headsPayload, '𪚥')).toEqual([])
+    expect(resolveHeadsForChar(headsPayload, 'constructor')).toEqual([])
+    expect(resolveHeadsForChar(headsPayload, '__proto__')).toEqual([])
   })
 
   test('buildHeadAppearances orders schemes chronologically with page links', () => {

@@ -74,7 +74,7 @@ export function formatCodepoints(text: string): string {
 
 /** Resolve all HeadSummary records matching a queried character. */
 export function resolveHeadsForChar(payload: HeadsPayload, query: string): HeadSummary[] {
-  const ids = payload.charToHeads[query] ?? []
+  const ids = Object.hasOwn(payload.charToHeads, query) ? payload.charToHeads[query] : []
   if (ids.length === 0) return []
   const byId = new Map(payload.heads.map((h) => [h.id, h]))
   const out: HeadSummary[] = []

@@ -1,5 +1,6 @@
+import { pagesOfEdition, primaryEditionOf } from './books'
 import { renderForm, type RenderedForm, type SchemeBundle } from './forms'
-import type { EntryRow, HeadRow, LinkRow, SchemeRow } from './schema'
+import type { EntryRow, FormRow, HeadRow, LinkRow, PageRow, SchemeRow, SightingRow } from './schema'
 
 export interface HeadSummary {
   id: string
@@ -83,6 +84,91 @@ export function resolveHeadsForChar(payload: HeadsPayload, query: string): HeadS
     if (h) out.push(h)
   }
   return out
+}
+
+/** Resolve all HeadSummary records matching a form ID (including unencoded heads and forms). */
+export function resolveHeadsForForm(payload: HeadsPayload, formId: string): HeadSummary[] {
+  const trimmed = formId.trim()
+  if (!trimmed) return []
+  const seen = new Set<string>()
+  const out: HeadSummary[] = []
+  const byId = new Map(payload.heads.map((h) => [h.id, h]))
+
+  for (const h of payload.heads) {
+    if (h.form === trimmed && !seen.has(h.id)) {
+      seen.add(h.id)
+      out.push(h)
+    }
+  }
+
+  const linked = Object.hasOwn(payload.formToHeads, trimmed) ? payload.formToHeads[trimmed] : []
+  for (const id of linked) {
+    if (seen.has(id)) continue
+    const h = byId.get(id)
+    if (h) {
+      seen.add(id)
+      out.push(h)
+    }
+  }
+  return out
+}
+
+export interface FormCropPreview {
+  imageKey: string
+  pageWidth: number
+  pageHeight: number
+  sighting: SightingRow
+}
+
+/** Locate the FormRow and first available scan crop for a form ID across loaded scheme bundles. */
+export function findFormPreview(
+  formId: string,
+  bundles: ReadonlyMap<string, SchemeBundle>,
+): { form: FormRow | null; rendered: RenderedForm; crop: FormCropPreview | null } {
+  let form: FormRow | null = null
+  let crop: FormCropPreview | null = null
+
+  for (const bundle of bundles.values()) {
+    if (!form && Object.hasOwn(bundle.forms, formId)) {
+      form = bundle.forms[formId]
+    }
+    if (!crop) {
+      const primaryEd = primaryEditionOf(bundle.scheme)
+      const pageBySeq = new Map<number, PageRow>()
+      if (primaryEd) {
+        for (const p of pagesOfEdition(primaryEd.id)) pageBySeq.set(p.seq, p)
+      }
+      for (const entry of bundle.entries) {
+        const sightings = bundle.sightings[entry.id] ?? []
+        let hit: SightingRow | undefined
+        if (entry.form === formId) {
+          hit = sightings.find((s) => s.role === 'form') ?? sightings[0]
+        } else {
+          const baseMatch = (bundle.bases[entry.id] ?? []).find((b) => b.form === formId)
+          if (baseMatch) {
+            hit =
+              sightings.find((s) => s.role === 'base' && s.pos === baseMatch.pos) ??
+              sightings.find((s) => s.role === 'base') ??
+              sightings[0]
+          }
+        }
+        if (!hit) continue
+        const page = pageBySeq.get(hit.page)
+        if (page) {
+          crop = {
+            imageKey: page.image_key,
+            pageWidth: page.width,
+            pageHeight: page.height,
+            sighting: hit,
+          }
+          break
+        }
+      }
+    }
+    if (form && crop) break
+  }
+
+  return { form, rendered: renderForm(form ?? undefined), crop }
 }
 
 /** Collect the unique sorted scheme IDs needed to render a list of heads. */

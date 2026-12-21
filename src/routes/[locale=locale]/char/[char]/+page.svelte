@@ -20,6 +20,10 @@
   function charHref(ch: string): string {
     return href(`/char/${encodeURIComponent(ch)}`)
   }
+
+  function formHref(id: string): string {
+    return href(`/form/${encodeURIComponent(id)}`)
+  }
 </script>
 
 <svelte:head>
@@ -119,7 +123,9 @@
                                 {base.rendered.text}
                               </a>
                             {:else}
-                              <span class="form-ids">{base.rendered.ids || t('book.unencoded')}</span>
+                              <a class="form-link form-ids" href={formHref(base.formId)}>
+                                {base.rendered.ids || t('book.unencoded')}
+                              </a>
                             {/if}
                           {/each}
                         </span>
@@ -133,9 +139,9 @@
                             {item.formRendered.text}
                           </a>
                         {:else}
-                          <span class="form-ids">
+                          <a class="form-link form-ids" href={formHref(item.entry.form)}>
                             {item.formRendered.ids || t('book.unencoded')}
-                          </span>
+                          </a>
                         {/if}
                       {/if}
                     </div>

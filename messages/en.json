@@ -89,6 +89,10 @@
   "page.sourcesTitle": "Sources",
   "page.dataTitle": "Open data",
   "page.pending": "Not yet published in this build.",
+  "char.head": "Head",
+  "char.heads": "Heads",
+  "char.unchanged": "Unchanged",
+  "char.notListed": "Not listed in any checked scheme.",
   "error.title": "Something went wrong",
   "error.notFound": "Page not found",
   "error.home": "Back to table"

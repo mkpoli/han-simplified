@@ -89,6 +89,10 @@
   "page.sourcesTitle": "Nguồn",
   "page.dataTitle": "Dữ liệu mở",
   "page.pending": "Trang này chưa được xuất bản.",
+  "char.head": "Chữ gốc",
+  "char.heads": "Các chữ gốc",
+  "char.unchanged": "Không đổi",
+  "char.notListed": "Chưa có trong phương án đã đối chiếu.",
   "error.title": "Đã xảy ra lỗi",
   "error.notFound": "Không tìm thấy trang",
   "error.home": "Quay lại bảng"

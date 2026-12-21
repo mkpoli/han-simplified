@@ -22,7 +22,7 @@ describe('comparison table logic', () => {
   ) as SearchIndexPayload
 
   const indexes = new Map(
-    ['cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'].map((id) => {
+    ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'].map((id) => {
       const b = JSON.parse(readFileSync(join(STATIC_DATA, `scheme-${id}.json`), 'utf8')) as SchemeBundle
       return [id, indexSchemeBundle(b)]
     }),

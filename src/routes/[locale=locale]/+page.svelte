@@ -1,6 +1,6 @@
 <script lang="ts">
   import { replaceState } from '$app/navigation'
-  import { onMount } from 'svelte'
+  import { onMount, untrack } from 'svelte'
   import GlyphCrop from '$lib/components/GlyphCrop.svelte'
   import type { SchemeBundle } from '$lib/data/forms'
   import { schemeLang } from '$lib/data/schema'
@@ -46,7 +46,11 @@
     filter = data.filter
     view = data.view
     query = data.q
-    bundleCache = { ...bundleCache, ...data.bundles }
+    const incoming = data.bundles
+    untrack(() => {
+      const missing = Object.keys(incoming).some((k) => !bundleCache[k])
+      if (missing) bundleCache = { ...bundleCache, ...incoming }
+    })
     if (data.initialSearchIndex) searchIndex = data.initialSearchIndex
   })
 

@@ -25,12 +25,18 @@
 
   let { data } = $props()
 
-  let preset = $state<ColumnPreset>('all')
-  let filter = $state<TableFilter>('all')
-  let view = $state<ViewMode>('both')
-  let query = $state('')
-  let bundleCache = $state<Record<string, SchemeBundle>>({})
-  let searchIndex = $state<SearchIndexPayload | null>(null)
+  // svelte-ignore state_referenced_locally
+  let preset = $state<ColumnPreset>(data.preset)
+  // svelte-ignore state_referenced_locally
+  let filter = $state<TableFilter>(data.filter)
+  // svelte-ignore state_referenced_locally
+  let view = $state<ViewMode>(data.view)
+  // svelte-ignore state_referenced_locally
+  let query = $state(data.q)
+  // svelte-ignore state_referenced_locally
+  let bundleCache = $state<Record<string, SchemeBundle>>({ ...data.bundles })
+  // svelte-ignore state_referenced_locally
+  let searchIndex = $state<SearchIndexPayload | null>(data.initialSearchIndex)
   let loadingSearch = $state(false)
   let colsMenuEl = $state<HTMLDivElement | undefined>(undefined)
 
@@ -160,6 +166,7 @@
     query = ''
     filter = 'all'
     preset = 'all'
+    void ensureSchemeBundles(schemesForPreset('all'))
     if (scrollerEl) scrollerEl.scrollTop = 0
     scrollTop = 0
     syncUrl()

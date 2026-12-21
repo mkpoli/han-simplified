@@ -1012,5 +1012,57 @@
       1600,
       2976
     ]
+  },
+  {
+    "image_key": "pages/88d4611e2eaa6896f85caa3f3a120b4694bfae02c84d4007e957d0efdd635963",
+    "edition": "cn-1934-sh-1935",
+    "page": 1,
+    "sha256": "0317abd723e31e13335c782241a6b82cc2540a37e4bcbafefd88d148da24cf64",
+    "width": 1419,
+    "height": 2166,
+    "widths": [
+      320,
+      1600,
+      1419
+    ]
+  },
+  {
+    "image_key": "pages/06040cbb7c11c30836b8c9841c76bc4ac8c5eaa52f177c9d15208551ede8f50f",
+    "edition": "cn-1934-sh-1935",
+    "page": 2,
+    "sha256": "4cd2e93b87ef305a6f2f6d542466900a88b884bb9005b7404a1eb5f93e05ff45",
+    "width": 1410,
+    "height": 2166,
+    "widths": [
+      320,
+      1600,
+      1410
+    ]
+  },
+  {
+    "image_key": "pages/d99a083cf07000f65309e35bf8264e88f5ee1975af208a6d8cff7da1188a6add",
+    "edition": "cn-1934-sh-1935",
+    "page": 3,
+    "sha256": "28ba22fc5270598a3eda866ac70f3db7020fc0d98e9df0ea24525ca7f1e2b594",
+    "width": 1466,
+    "height": 2211,
+    "widths": [
+      320,
+      1600,
+      1466
+    ]
+  },
+  {
+    "image_key": "pages/05791af1efde0af6d778ebbe9544d675fe762c70e4f2e5e96a00263ae0fa1b78",
+    "edition": "cn-1934-sh-1935",
+    "page": 4,
+    "sha256": "876f62a51902fe7a0f914776b28cdec56cce64690af1d0cb038dbd9fcc7b7898",
+    "width": 1466,
+    "height": 2211,
+    "widths": [
+      320,
+      1600,
+      1466
+    ]
   }
 ]

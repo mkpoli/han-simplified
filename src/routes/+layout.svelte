@@ -3,7 +3,7 @@
   import { onMount } from 'svelte'
   import { afterNavigate } from '$app/navigation'
   import { page } from '$app/state'
-  import Mark from '$lib/components/Mark.svelte'
+  import SiteSelect from '$lib/components/SiteSelect.svelte'
   import { isLocale, LOCALES, LOCALE_COOKIE, LOCALE_NAMES, translate, type Locale } from '$lib/i18n'
   import {
     applyThemeToDocument,
@@ -180,11 +180,7 @@
 
 <header class="site-header" class:is-wide={isWide} class:is-measuring={isMeasuring} bind:this={headerEl}>
   <div class="header-inner" bind:this={innerEl}>
-    <a class="wordmark" href={to()} aria-label={t('app.name')}>
-      <Mark size={26} />
-      <span class="name">{t('app.name')}</span>
-      <small class="by" lang="en">GLYPH <b>ATLAS</b></small>
-    </a>
+    <SiteSelect locale={activeLocale} homeHref={to()} />
 
     <nav class="site-nav" aria-label={t('nav.navigation')}>
       <button

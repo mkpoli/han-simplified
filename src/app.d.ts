@@ -11,6 +11,7 @@ declare global {
     interface Platform {
       env: {
         MEDIA?: R2Bucket
+        ASSETS?: Fetcher
       }
       context: ExecutionContext
       caches: CacheStorage & { default: Cache }

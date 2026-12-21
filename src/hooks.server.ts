@@ -2,7 +2,7 @@ import { redirect, type Handle } from '@sveltejs/kit'
 import { isLocale, LOCALE_COOKIE, negotiate } from '$lib/i18n'
 import { colorSchemeOf, parseTheme, THEME_COOKIE, themeColorMedia } from '$lib/theme'
 
-const UNPREFIXED = /^\/(design(?:\/|$)|media\/|_app\/|robots\.txt$|favicon\.svg$)/
+const UNPREFIXED = /^\/(design(?:\/|$)|media\/|data\/|sites\/|_app\/|robots\.txt$|favicon\.svg$)/
 
 export const handle: Handle = async ({ event, resolve }) => {
   const { pathname, search } = event.url

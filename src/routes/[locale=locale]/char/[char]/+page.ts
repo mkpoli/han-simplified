@@ -7,10 +7,8 @@ import {
   resolveHeadsForChar,
   type HeadProfile,
   type HeadsPayload,
-  type LinksPayload,
 } from '$lib/data/character'
 import type { SchemeBundle } from '$lib/data/forms'
-import type { LinkRow } from '$lib/data/schema'
 import { SCHEME_BY_ID } from '$lib/data/schemes'
 import type { PageLoad } from './$types'
 
@@ -18,14 +16,10 @@ export const load: PageLoad = async ({ params, fetch }) => {
   const query = normalizeCharParam(params.char)
   if (!query) error(404, 'Character not found')
 
-  const [headsRes, linksRes] = await Promise.all([
-    fetch('/data/heads.json'),
-    fetch('/data/links.json'),
-  ])
+  const headsRes = await fetch('/data/heads.json')
   if (!headsRes.ok) error(500, 'Failed to load heads index')
 
   const headsPayload = (await headsRes.json()) as HeadsPayload
-  const linksPayload = linksRes.ok ? ((await linksRes.json()) as LinksPayload) : { links: [] }
 
   const heads = resolveHeadsForChar(headsPayload, query)
   const schemeIds = collectSchemeIds(heads)
@@ -40,17 +34,10 @@ export const load: PageLoad = async ({ params, fetch }) => {
     }),
   )
 
-  const linksByHead = new Map<string, LinkRow[]>()
-  for (const link of linksPayload.links) {
-    const list = linksByHead.get(link.head) ?? []
-    list.push(link)
-    linksByHead.set(link.head, list)
-  }
-
   const profiles: HeadProfile[] = heads.map((head) => ({
     head,
     appearances: buildHeadAppearances(head, bundles, SCHEME_BY_ID),
-    links: linksByHead.get(head.id) ?? [],
+    links: [],
   }))
 
   return {

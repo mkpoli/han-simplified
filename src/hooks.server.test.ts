@@ -78,4 +78,9 @@ describe('hooks.server handle', () => {
     expect(html).toContain('lang="zh-Hant"')
     expect(html).toContain('content="light dark"')
   })
+
+  test('keeps /data/* static bundles unprefixed for SSR fetches', async () => {
+    const { response } = await runResolve('/data/heads.json')
+    expect(response.status).toBe(200)
+  })
 })

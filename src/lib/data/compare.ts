@@ -7,6 +7,21 @@ import { ACTIVE_SCHEME_IDS, type HeadSummary, type HeadsPayload } from './table'
 export const COMPARE_FILTERS = ['complex', 'both-differ', 'differs'] as const
 export type CompareFilter = (typeof COMPARE_FILTERS)[number]
 
+export const COMPARE_ROW_HEIGHT = 48
+export const COMPARE_MIN_HEIGHT = 64
+
+export function compareClusterHeight(
+  c: Pick<CompareCluster, 'leftNodes' | 'headNodes' | 'rightNodes'>,
+): number {
+  const maxN = Math.max(c.leftNodes.length, c.headNodes.length, c.rightNodes.length, 1)
+  return Math.max(COMPARE_MIN_HEIGHT, maxN * COMPARE_ROW_HEIGHT)
+}
+
+export function compareNodeY(index: number, count: number, height: number): number {
+  if (count <= 1) return height / 2
+  return ((index + 0.5) / count) * height
+}
+
 export function parseCompareFilter(value: string | null): CompareFilter {
   return COMPARE_FILTERS.includes(value as CompareFilter) ? (value as CompareFilter) : 'complex'
 }

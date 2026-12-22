@@ -166,5 +166,65 @@
     "retrieved_on": "2026-12-22",
     "sha256": "653c4f5f0dd3d715168eabdf1d38490e115a0614fa2500fa791ed2530cb3852c",
     "note": "Bilevel scan, 1 page (p. 317); boxed notice announcing the first batch of 26 simplified characters"
+  },
+  {
+    "id": "sg-1969-moe-1969",
+    "scheme": "sg-1969",
+    "title": "简体字表",
+    "imprint": "新加坡教育部委任简化汉字委员会编，教育出版社印行，1969年7月初版",
+    "holder": "National Library of Singapore (call no. RCLOS 495.131 SIN)",
+    "source_url": "",
+    "supplied_by": "渚",
+    "retrieved_on": "2026-12-22",
+    "sha256": "8dd361c80ab312a8be9d8f8665ad9e78dfb2a4c1d0d75ea9797bc5cbd77d3b03",
+    "note": "200 dpi scan, 34 pages (5 front-matter spreads + 29 split Table C pages pp. 57–85 covering all 498 simplified characters / 502 traditional bases)"
+  },
+  {
+    "id": "sg-1969-l2-26014",
+    "scheme": "sg-1969",
+    "title": "简体字表（甲表选页，据Unicode L2/26-014 Figs. 3–13）",
+    "imprint": "新加坡教育部委任简化汉字委员会编，教育出版社，1969年7月初版（pp. 7, 16, 23, 27, 31–32, 36, 40–42, 52）",
+    "holder": "National Library of Singapore (via Unicode L2/26-014)",
+    "source_url": "https://www.unicode.org/L2/L2026/26014-singapore-malaysia-ideographs.pdf",
+    "supplied_by": "渚",
+    "retrieved_on": "2026-12-22",
+    "sha256": "0471931bede31e24450978c16f516d8be2de9b0110488e48387eb478070fe37f",
+    "note": "11 Table A evidence pages extracted from L2/26-014 Figs. 3–13; witnesses July 1969 first-printing 團→⿴囗专 on p. 7"
+  },
+  {
+    "id": "sg-1976-chunping-1976",
+    "scheme": "sg-1976-chunping",
+    "title": "新加坡的汉字（表四：新加坡的手写体简化字，据Unicode L2/26-014 Figs. 28–34）",
+    "imprint": "春平著，新加坡：学习书店，1976年5月，pp. 40–46",
+    "holder": "National Library of Singapore (via Unicode L2/26-014)",
+    "source_url": "https://www.unicode.org/L2/L2026/26014-singapore-malaysia-ideographs.pdf",
+    "supplied_by": "渚",
+    "retrieved_on": "2026-12-22",
+    "sha256": "0471931bede31e24450978c16f516d8be2de9b0110488e48387eb478070fe37f",
+    "note": "7 pages (pp. 40–46) extracted from L2/26-014 Figs. 28–34; complete Table 4 covering items 1–108 (121 handwritten simplified forms)"
+  },
+  {
+    "id": "sg-1982-xieshiya-1982",
+    "scheme": "sg-1982-xieshiya",
+    "title": "新中日简体字研究（新加坡生造简体字表，据Unicode L2/26-014 Figs. 48–51）",
+    "imprint": "谢世涯著，新加坡国立大学中文系博士论文，1982年，pp. 112–113、371–372",
+    "holder": "National University of Singapore (via Unicode L2/26-014)",
+    "source_url": "https://www.unicode.org/L2/L2026/26014-singapore-malaysia-ideographs.pdf",
+    "supplied_by": "渚",
+    "retrieved_on": "2026-12-22",
+    "sha256": "0471931bede31e24450978c16f516d8be2de9b0110488e48387eb478070fe37f",
+    "note": "4 pages (pp. 112–113, 371–372) extracted from L2/26-014 Figs. 48–51 documenting Singapore unofficial and coined simplified characters"
+  },
+  {
+    "id": "my-1981-l2-26014",
+    "scheme": "my-1981",
+    "title": "简化汉字总表（异体字整理表选页，据Unicode L2/26-014 Figs. 1–2）",
+    "imprint": "马来西亚简化汉字委员会，1981年，p. 52（附《文字改革》1982年第3期p. 38对照表）",
+    "holder": "Nanyang Technological University Library (via Unicode L2/26-014)",
+    "source_url": "https://www.unicode.org/L2/L2026/26014-singapore-malaysia-ideographs.pdf",
+    "supplied_by": "渚",
+    "retrieved_on": "2026-12-22",
+    "sha256": "0471931bede31e24450978c16f516d8be2de9b0110488e48387eb478070fe37f",
+    "note": "2 evidence pages extracted from L2/26-014 Figs. 1–2 documenting Malaysia-specific variant 禍→⿰哥旡"
   }
 ]

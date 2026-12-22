@@ -214,5 +214,37 @@
     "printed": 26,
     "counted": 26,
     "note": "啓事稱「从本期起，本刊用簡字廿六亇」，實列26組（含興→㒷、個→亇），逐字核對第55期第317頁原刊。"
+  },
+  {
+    "scheme": "sg-1969",
+    "section": "table-c",
+    "metric": "entries",
+    "printed": 498,
+    "counted": 498,
+    "note": "丙表共收498个简体字（含杀←刹/殺、尽←盡/儘、闲←閑/閒、获←獲/穫4组合并，对应502个繁体字）；另附1969年7月初印本「團→⿴囗专」异形（L2/26-014 Fig. 3 p. 7）。"
+  },
+  {
+    "scheme": "sg-1969",
+    "section": "table-c",
+    "metric": "bases",
+    "printed": 502,
+    "counted": 502,
+    "note": "丙表498行对应502个繁体字（即俗称《502》简体字表）。"
+  },
+  {
+    "scheme": "sg-1976-chunping",
+    "section": "chunping-table-4",
+    "metric": "entries",
+    "printed": 108,
+    "counted": 122,
+    "note": "表（四）编序1–108共108项，其中14项并列两形，实收122个简化字形（据L2/26-014 Figs. 28–34全表校录）。"
+  },
+  {
+    "scheme": "sg-1982-xieshiya",
+    "section": "",
+    "metric": "entries",
+    "printed": 63,
+    "counted": 72,
+    "note": "pp. 112–113（36行）与pp. 371–372「我国生造简体」（27行）共63行，含并列异形实收72个字形（据L2/26-014 Figs. 48–51校录）。"
   }
 ]

@@ -31,9 +31,11 @@ jp-1981	jp	1981	常用漢字表	adopted	inventory	内閣	1981-10-01		jp-1946,jp-
 jp-2010	jp	2010	常用漢字表	adopted	inventory	内閣	2010-11-30		jp-1981	listed
 kr-1967-11	kr	1967	한자 약자 시안 (542자)	draft	diff	대한민국 문교부				listed
 kr-1967-12	kr	1967	한자 약자 수정안 (198자)	draft	diff	대한민국 문교부			kr-1967-11	listed
-sg-1969	sg	1969	简体字表	adopted	diff	新加坡教育部	1969-06			listed
+sg-1969	sg	1969	简体字表	adopted	diff	新加坡教育部	1969-06			checked
 sg-1974	sg	1974	简体字总表	adopted	diff	新加坡教育部	1974-01		sg-1969	listed
 sg-1976	sg	1976	简体字总表（修订本）	adopted	diff	新加坡教育部	1976-05		sg-1974	listed
-my-1981	my	1981	简化汉字总表	adopted	diff	马来西亚简化汉字委员会	1981-02-28			listed
+sg-1976-chunping	sg	1976	新加坡的汉字（表四：新加坡的手写体简化字）	civic	diff	春平（学习书店）	1976-05			checked
+sg-1982-xieshiya	sg	1982	新中日简体字研究（新加坡生造简体字）	civic	diff	谢世涯（新加坡国立大学中文系）	1982			checked
+my-1981	my	1981	简化汉字总表	adopted	diff	马来西亚简化汉字委员会	1981-02-28			transcribed
 cn-1934-chenguangyao-900	cn	1934	簡字九百個	civic	diff	陳光堯（《論語》半月刊第34期）	1934-02-01			listed
 cn-1934-lunyu-1	cn	1934	論語第一批簡字廿六個	civic	diff	論語半月刊（第55期）	1934-12-16			checked

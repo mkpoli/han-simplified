@@ -260,4 +260,51 @@ describe('cn-1977 dataset integrity', () => {
     expect(chen?.state).toBe('listed')
     expect(dataset.pages.filter((p) => p.edition === 'cn-1934-chenguangyao-900-1934').length).toBe(4)
   })
+
+  it('validates sg-1969 (498 entries / 502 bases + 1st-printing 團->⿴囗专) and L2/26-014 SG/MY sources', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    expect(dataset.schemes.find((s) => s.id === 'sg-1969')?.state).toBe('checked')
+    const sg69Entries = dataset.entries.filter((e) => e.scheme === 'sg-1969')
+    expect(sg69Entries.filter((e) => e.origin === 'print').length).toBe(498)
+    expect(sg69Entries.length).toBe(499)
+
+    const sg69PrintIds = new Set(sg69Entries.filter((e) => e.origin === 'print').map((e) => e.id))
+    const sg69Bases = dataset.entry_bases.filter((b) => sg69PrintIds.has(b.entry))
+    expect(sg69Bases.length).toBe(502)
+
+    const formById = new Map(dataset.forms.map((f) => [f.id, f]))
+    const baseByEntry = new Map<string, string[]>()
+    for (const b of dataset.entry_bases) {
+      const list = baseByEntry.get(b.entry) ?? []
+      list.push(formById.get(b.form)?.codepoint ?? '')
+      baseByEntry.set(b.entry, list)
+    }
+
+    const xin = sg69Entries.find((e) => (baseByEntry.get(e.id) ?? []).includes('U+4FE1'))
+    expect(formById.get(xin!.form)?.codepoint).toBe('U+4F29')
+    const yao = sg69Entries.find((e) => (baseByEntry.get(e.id) ?? []).includes('U+8981'))
+    expect(formById.get(yao!.form)?.codepoint).toBe('U+216A9')
+    const rang = sg69Entries.find((e) => (baseByEntry.get(e.id) ?? []).includes('U+8B93'))
+    expect(formById.get(rang!.form)?.codepoint).toBe('U+8A8F')
+    const tuan1st = sg69Entries.find((e) => e.section === 'table-a-1st')
+    expect(formById.get(tuan1st!.form)?.ids).toBe('⿴囗专')
+
+    // sg-1976-chunping (108 numbered rows -> 122 forms, including row 32 達->达/迖)
+    expect(dataset.schemes.find((s) => s.id === 'sg-1976-chunping')?.state).toBe('checked')
+    expect(dataset.entries.filter((e) => e.scheme === 'sg-1976-chunping').length).toBe(122)
+    expect(dataset.sightings.filter((s) => s.edition === 'sg-1976-chunping-1976').length).toBe(244)
+
+    // sg-1982-xieshiya (63 rows -> 72 forms)
+    expect(dataset.schemes.find((s) => s.id === 'sg-1982-xieshiya')?.state).toBe('checked')
+    expect(dataset.entries.filter((e) => e.scheme === 'sg-1982-xieshiya').length).toBe(72)
+    expect(dataset.sightings.filter((s) => s.edition === 'sg-1982-xieshiya-1982').length).toBe(144)
+
+    // my-1981 (Malaysia-specific 禍->⿰哥旡 excerpt)
+    expect(dataset.schemes.find((s) => s.id === 'my-1981')?.state).toBe('transcribed')
+    const my81 = dataset.entries.filter((e) => e.scheme === 'my-1981')
+    expect(my81.length).toBe(1)
+    expect(formById.get(my81[0].form)?.ids).toBe('⿰哥旡')
+  })
 })

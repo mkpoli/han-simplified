@@ -103,6 +103,18 @@ const SECTION_LABELS: Record<string, string> = {
   // cn-1934-xuzemin-550
   p1005: '第1005頁 俗字表（一）',
   p1006: '第1006頁 俗字表（二）',
+  // sg-1969
+  'table-c': '丙表 简体字—繁体字对照表',
+  'table-a-1st': '甲表 1969年7月初印本异形',
+  // sg-1976-chunping
+  'chunping-table-4': '表（四）新加坡的手写体简化字',
+  // sg-1982-xieshiya
+  p112: '第112页 民间简字例字',
+  p113: '第113页 进一步简化例字',
+  p371: '第371页 我国生造简体（一）',
+  p372: '第372页 我国生造简体（二）',
+  // my-1981
+  'appendix-c': 'C表甲 异体字整理表（选录）',
 }
 
 export function sectionLabel(section: string): string {

@@ -457,7 +457,7 @@
     "adopted_on": "1969-06",
     "withdrawn_on": "",
     "replaces": [],
-    "state": "listed"
+    "state": "checked"
   },
   {
     "id": "sg-1974",
@@ -490,6 +490,32 @@
     "state": "listed"
   },
   {
+    "id": "sg-1976-chunping",
+    "country": "sg",
+    "year": 1976,
+    "title": "新加坡的汉字（表四：新加坡的手写体简化字）",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "春平（学习书店）",
+    "adopted_on": "1976-05",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "checked"
+  },
+  {
+    "id": "sg-1982-xieshiya",
+    "country": "sg",
+    "year": 1982,
+    "title": "新中日简体字研究（新加坡生造简体字）",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "谢世涯（新加坡国立大学中文系）",
+    "adopted_on": "1982",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "checked"
+  },
+  {
     "id": "my-1981",
     "country": "my",
     "year": 1981,
@@ -500,7 +526,7 @@
     "adopted_on": "1981-02-28",
     "withdrawn_on": "",
     "replaces": [],
-    "state": "listed"
+    "state": "transcribed"
   },
   {
     "id": "cn-1934-chenguangyao-900",

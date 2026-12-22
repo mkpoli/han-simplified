@@ -2,6 +2,7 @@
   import { replaceState } from '$app/navigation'
   import { onMount, untrack } from 'svelte'
   import GlyphCrop from '$lib/components/GlyphCrop.svelte'
+  import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import type { SchemeBundle } from '$lib/data/forms'
   import { schemeLang } from '$lib/data/schema'
   import { SCHEME_BY_ID } from '$lib/data/schemes'
@@ -377,7 +378,7 @@
                   {#if head.text}
                     <span class="head-glyph">{head.text}</span>
                   {:else if head.ids}
-                    <span class="ids-glyph">{head.ids}</span>
+                    <IdsGlyph ids={head.ids} size={24} compact />
                   {:else}
                     <span class="mono small">{head.id}</span>
                   {/if}
@@ -430,7 +431,7 @@
                                 {#if item.rendered.isEncoded}
                                   <span class="form-glyph" lang={cellLang}>{item.rendered.text}</span>
                                 {:else if item.rendered.ids}
-                                  <span class="ids-glyph">{item.rendered.ids}</span>
+                                  <IdsGlyph ids={item.rendered.ids} size={22} compact />
                                 {/if}
                                 <span class="no-scan-tag">{t('table.noScan')}</span>
                               </span>
@@ -440,7 +441,7 @@
                               {#if item.rendered.isEncoded}
                                 <span class="form-glyph" lang={cellLang}>{item.rendered.text}</span>
                               {:else if item.rendered.ids}
-                                <span class="ids-glyph">{item.rendered.ids}</span>
+                                <IdsGlyph ids={item.rendered.ids} size={22} compact />
                               {:else if view === 'type'}
                                 <span class="no-scan-tag">{t('book.unencoded')}</span>
                               {/if}
@@ -455,7 +456,7 @@
                             {#if item.rendered.isEncoded}
                               <span class="form-glyph" lang={cellLang}>{item.rendered.text}</span>
                             {:else if item.rendered.ids}
-                              <span class="ids-glyph">{item.rendered.ids}</span>
+                              <IdsGlyph ids={item.rendered.ids} size={22} compact />
                             {/if}
                             <span class="no-scan-tag">{t('table.noScan')}</span>
                           </span>

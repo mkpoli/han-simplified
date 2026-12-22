@@ -1,4 +1,5 @@
 <script lang="ts">
+  import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import { sectionLabel } from '$lib/data/forms'
   import { schemeLang, type SchemeRow, type SchemeState } from '$lib/data/schema'
   import { href, t } from '$lib/t'
@@ -122,9 +123,13 @@
                               >
                                 {base.rendered.text}
                               </a>
+                            {:else if base.rendered.ids}
+                              <a class="form-link form-ids" href={formHref(base.formId)}>
+                                <IdsGlyph ids={base.rendered.ids} size={24} />
+                              </a>
                             {:else}
                               <a class="form-link form-ids" href={formHref(base.formId)}>
-                                {base.rendered.ids || t('book.unencoded')}
+                                {t('book.unencoded')}
                               </a>
                             {/if}
                           {/each}
@@ -138,9 +143,13 @@
                           >
                             {item.formRendered.text}
                           </a>
+                        {:else if item.formRendered.ids}
+                          <a class="form-link form-ids" href={formHref(item.entry.form)}>
+                            <IdsGlyph ids={item.formRendered.ids} size={28} />
+                          </a>
                         {:else}
                           <a class="form-link form-ids" href={formHref(item.entry.form)}>
-                            {item.formRendered.ids || t('book.unencoded')}
+                            {t('book.unencoded')}
                           </a>
                         {/if}
                       {/if}

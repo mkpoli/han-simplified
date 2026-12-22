@@ -1,6 +1,7 @@
 <script lang="ts">
   import { goto } from '$app/navigation'
   import GlyphCrop from '$lib/components/GlyphCrop.svelte'
+  import { editionGlyphRotation } from '$lib/crop'
   import {
     COMPARE_FILTERS,
     buildCompareClusters,
@@ -210,6 +211,7 @@
                       h={node.sighting.h}
                       alt={node.rendered.text || node.rendered.ids || node.formId}
                       height={30}
+                      rotate={editionGlyphRotation(node.sighting.edition)}
                     />
                   {/if}
                   {#if view === 'type' || view === 'both' || !node.sighting}
@@ -284,6 +286,7 @@
                       h={node.sighting.h}
                       alt={node.rendered.text || node.rendered.ids || node.formId}
                       height={30}
+                      rotate={editionGlyphRotation(node.sighting.edition)}
                     />
                   {/if}
                   {#if view === 'type' || view === 'both' || !node.sighting}

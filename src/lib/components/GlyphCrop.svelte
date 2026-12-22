@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { computeGlyphCropLayout, type GlyphRotation } from '$lib/crop'
   import { pageImageUrl } from '$lib/media'
 
   let {
@@ -11,6 +12,7 @@
     h,
     alt,
     height = 38,
+    rotate = 0,
   }: {
     imageKey: string
     pageWidth: number
@@ -21,33 +23,47 @@
     h: number
     alt: string
     height?: number
+    rotate?: GlyphRotation
   } = $props()
 
-  const aspect = $derived(
-    pageWidth > 0 && pageHeight > 0 && w > 0 && h > 0
-      ? (w * pageWidth) / (h * pageHeight)
-      : 1,
+  const layout = $derived(
+    computeGlyphCropLayout({
+      pageWidth,
+      pageHeight,
+      x,
+      y,
+      w,
+      h,
+      height,
+      rotate,
+    }),
   )
-  const boxWidth = $derived(Math.round(Math.max(22, Math.min(84, height * aspect))))
   const src = $derived(pageImageUrl(imageKey, 1600))
 </script>
 
 <span
   class="crop"
-  style:inline-size="{boxWidth}px"
-  style:block-size="{height}px"
+  style:inline-size="{layout.boxWidth}px"
+  style:block-size="{layout.boxHeight}px"
 >
-  <img
-    {src}
-    {alt}
-    loading="lazy"
-    decoding="async"
-    draggable="false"
-    style:inline-size="{100 / Math.max(w, 0.001)}%"
-    style:block-size="{100 / Math.max(h, 0.001)}%"
-    style:inset-inline-start="{(-x / Math.max(w, 0.001)) * 100}%"
-    style:inset-block-start="{(-y / Math.max(h, 0.001)) * 100}%"
-  />
+  <span
+    class="stage"
+    style:inline-size="{layout.stageWidth}px"
+    style:block-size="{layout.stageHeight}px"
+    style:transform={layout.rotate !== 0 ? `translate(-50%, -50%) rotate(${layout.rotate}deg)` : undefined}
+  >
+    <img
+      {src}
+      {alt}
+      loading="lazy"
+      decoding="async"
+      draggable="false"
+      style:inline-size="{layout.imgWidth}px"
+      style:block-size="{layout.imgHeight}px"
+      style:inset-inline-start="{layout.imgLeft}px"
+      style:inset-block-start="{layout.imgTop}px"
+    />
+  </span>
 </span>
 
 <style>
@@ -55,6 +71,7 @@
     position: relative;
     display: inline-block;
     flex: none;
+    box-sizing: content-box;
     overflow: hidden;
     border: 1px solid var(--line);
     border-radius: 4px;
@@ -62,7 +79,15 @@
     vertical-align: middle;
   }
 
-  .crop img {
+  .stage {
+    position: absolute;
+    inset-inline-start: 50%;
+    inset-block-start: 50%;
+    transform: translate(-50%, -50%);
+    transform-origin: center;
+  }
+
+  .stage img {
     position: absolute;
     max-inline-size: none;
     max-block-size: none;

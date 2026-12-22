@@ -6821,3 +6821,697 @@ cn-1934-lunyu-1-0023	cn-1934-lunyu-1	batch-1	23	23	character	f-u529d			print	sam
 cn-1934-lunyu-1-0024	cn-1934-lunyu-1	batch-1	24	24	character	f-u96be			print	same
 cn-1934-lunyu-1-0025	cn-1934-lunyu-1	batch-1	25	25	character	f-u89c2			print	same
 cn-1934-lunyu-1-0026	cn-1934-lunyu-1	batch-1	26	26	character	f-u65e0			print	same
+sg-1969-0001	sg-1969	table-c	1	p57-c1-r2	character	f-u51e0			print	same
+sg-1969-0002	sg-1969	table-c	2	p57-c1-r3	character	f-u4e86			print	same
+sg-1969-0003	sg-1969	table-c	3	p57-c1-r5	character	f-u624d			print	same
+sg-1969-0004	sg-1969	table-c	4	p57-c1-r6	character	f-u4e07			print	same
+sg-1969-0005	sg-1969	table-c	5	p57-c1-r7	character	f-u4e0e			print	same
+sg-1969-0006	sg-1969	table-c	6	p57-c1-r8	character	f-u4e2a			print	same
+sg-1969-0007	sg-1969	table-c	7	p57-c1-r9	character	f-u4e48			print	same
+sg-1969-0008	sg-1969	table-c	8	p57-c2-r1	character	f-u95e8			print	same
+sg-1969-0009	sg-1969	table-c	9	p57-c2-r2	character	f-u4e49			print	same
+sg-1969-0010	sg-1969	table-c	10	p57-c2-r3	character	f-u4e60			print	same
+sg-1969-0011	sg-1969	table-c	11	p57-c2-r4	character	f-u4e61			print	same
+sg-1969-0012	sg-1969	table-c	12	p57-c2-r6	character	f-u4e30			print	same
+sg-1969-0013	sg-1969	table-c	13	p57-c2-r7	character	f-u4e13			print	same
+sg-1969-0014	sg-1969	table-c	14	p57-c2-r8	character	f-u4e91			print	same
+sg-1969-0015	sg-1969	table-c	15	p57-c2-r9	character	f-u827a			print	same
+sg-1969-0016	sg-1969	table-c	16	p58-c1-r1	character	f-u5386			print	same
+sg-1969-0017	sg-1969	table-c	17	p58-c1-r2	character	f-u533a			print	same
+sg-1969-0018	sg-1969	table-c	18	p58-c1-r3	character	f-u8f66			print	same
+sg-1969-0019	sg-1969	table-c	19	p58-c1-r4	character	f-u6c14			print	same
+sg-1969-0020	sg-1969	table-c	20	p58-c1-r5	character	f-u5e01			print	same
+sg-1969-0021	sg-1969	table-c	21	p58-c1-r6	character	f-u4ece			print	same
+sg-1969-0022	sg-1969	table-c	22	p58-c1-r7	character	f-u98ce			print	same
+sg-1969-0023	sg-1969	table-c	23	p58-c1-r8	character	f-u4ec5			print	same
+sg-1969-0024	sg-1969	table-c	24	p58-c1-r9	character	f-u51e4			print	same
+sg-1969-0025	sg-1969	table-c	25	p58-c2-r1	character	f-u4e3a			print	same
+sg-1969-0026	sg-1969	table-c	26	p58-c2-r2	character	f-u961f			print	same
+sg-1969-0027	sg-1969	table-c	27	p58-c2-r3	character	f-u529e			print	same
+sg-1969-0028	sg-1969	table-c	28	p58-c2-r4	character	f-u529d			print	same
+sg-1969-0029	sg-1969	table-c	29	p58-c2-r5	character	f-u53cc			print	same
+sg-1969-0030	sg-1969	table-c	30	p58-c2-r7	character	f-u51fb			print	same
+sg-1969-0031	sg-1969	table-c	31	p58-c2-r8	character	f-u8282			print	same
+sg-1969-0032	sg-1969	table-c	32	p58-c2-r9	character	f-u672f			print	same
+sg-1969-0033	sg-1969	table-c	33	p59-c1-r1	character	f-u9f99			print	same
+sg-1969-0034	sg-1969	table-c	34	p59-c1-r2	character	f-u5389			print	same
+sg-1969-0035	sg-1969	table-c	35	p59-c1-r3	character	f-u4e1c			print	same
+sg-1969-0036	sg-1969	table-c	36	p59-c1-r4	character	f-u5362			print	same
+sg-1969-0037	sg-1969	table-c	37	p59-c1-r5	character	f-u4e1a			print	same
+sg-1969-0038	sg-1969	table-c	38	p59-c1-r6	character	f-u65e7			print	same
+sg-1969-0039	sg-1969	table-c	39	p59-c1-r7	character	f-u5f52			print	same
+sg-1969-0040	sg-1969	table-c	40	p59-c1-r8	character	f-u53f6			print	same
+sg-1969-0041	sg-1969	table-c	41	p59-c1-r9	character	f-u53f7			print	same
+sg-1969-0042	sg-1969	table-c	42	p59-c2-r1	character	f-u7535			print	same
+sg-1969-0043	sg-1969	table-c	43	p59-c2-r2	character	f-u53f9			print	same
+sg-1969-0044	sg-1969	table-c	44	p59-c2-r3	character	f-u4eec			print	same
+sg-1969-0045	sg-1969	table-c	45	p59-c2-r4	character	f-u4eea			print	same
+sg-1969-0046	sg-1969	table-c	46	p59-c2-r5	character	f-u4e50			print	same
+sg-1969-0047	sg-1969	table-c	47	p59-c2-r6	character	f-u5904			print	same
+sg-1969-0048	sg-1969	table-c	48	p59-c2-r7	character	f-u52a1			print	same
+sg-1969-0049	sg-1969	table-c	49	p59-c2-r8	character	f-u95ea			print	same
+sg-1969-0050	sg-1969	table-c	50	p59-c2-r9	character	f-u5170			print	same
+sg-1969-0051	sg-1969	table-c	51	p60-c1-r1	character	f-u6c47			print	same
+sg-1969-0052	sg-1969	table-c	52	p60-c1-r2	character	f-u5934			print	same
+sg-1969-0053	sg-1969	table-c	53	p60-c1-r3	character	f-u6c49			print	same
+sg-1969-0054	sg-1969	table-c	54	p60-c1-r4	character	f-u5199			print	same
+sg-1969-0055	sg-1969	table-c	55	p60-c1-r5	character	f-u793c			print	same
+sg-1969-0056	sg-1969	table-c	56	p60-c1-r6	character	f-u8fb9			print	same
+sg-1969-0057	sg-1969	table-c	57	p60-c1-r7	character	f-u216a9			print	same
+sg-1969-0058	sg-1969	table-c	58	p60-c1-r8	character	f-u5723			print	same
+sg-1969-0059	sg-1969	table-c	59	p60-c1-r9	character	f-u5bf9			print	same
+sg-1969-0060	sg-1969	table-c	60	p60-c2-r1	character	f-u53f0			print	same
+sg-1969-0061	sg-1969	table-c	61	p60-c2-r3	character	f-u52a8			print	same
+sg-1969-0062	sg-1969	table-c	62	p60-c2-r4	character	f-u6267			print	same
+sg-1969-0063	sg-1969	table-c	63	p60-c2-r5	character	f-u626b			print	same
+sg-1969-0064	sg-1969	table-c	64	p60-c2-r6	character	f-u6734			print	same
+sg-1969-0065	sg-1969	table-c	65	p60-c2-r7	character	f-u673a			print	same
+sg-1969-0066	sg-1969	table-c	66	p60-c2-r8	character	f-u6743			print	same
+sg-1969-0067	sg-1969	table-c	67	p60-c2-r9	character	f-u8fc7			print	same
+sg-1969-0068	sg-1969	table-c	68	p61-c1-r1	character	f-u534f			print	same
+sg-1969-0069	sg-1969	table-c	69	p61-c1-r2	character	f-u538b			print	same
+sg-1969-0070	sg-1969	table-c	70	p61-c1-r3	character	f-u538c			print	same
+sg-1969-0071	sg-1969	table-c	71	p61-c1-r4	character	f-u593a			print	same
+sg-1969-0072	sg-1969	table-c	72	p61-c1-r5	character	f-u8fbe			print	same
+sg-1969-0073	sg-1969	table-c	73	p61-c1-r6	character	f-u5939			print	same
+sg-1969-0074	sg-1969	table-c	74	p61-c1-r7	character	f-u8f68			print	same
+sg-1969-0075	sg-1969	table-c	75	p61-c1-r8	character	f-u8fc8			print	same
+sg-1969-0076	sg-1969	table-c	76	p61-c1-r9	character	f-u6765		6畫無點寫法（《新中日簡體字研究》表作「来」之異形）	print	same
+sg-1969-0077	sg-1969	table-c	77	p61-c2-r1	character	f-u6bd5			print	same
+sg-1969-0078	sg-1969	table-c	78	p61-c2-r2	character	f-u5e08			print	same
+sg-1969-0079	sg-1969	table-c	79	p61-c2-r3	character	f-u5f53			print	same
+sg-1969-0080	sg-1969	table-c	80	p61-c2-r4	character	f-u5401			print	same
+sg-1969-0081	sg-1969	table-c	81	p61-c2-r5	character	f-u5413			print	same
+sg-1969-0082	sg-1969	table-c	82	p61-c2-r6	character	f-u866b			print	same
+sg-1969-0083	sg-1969	table-c	83	p61-c2-r7	character	f-u56e2		1969年7月初印本作「⿴囗专」（見L2/26-014 Fig. 3 p. 7），9月重印改作「团」	print	same
+sg-1969-0084	sg-1969	table-c	84	p61-c2-r8	character	f-sg1969-sui			print	same
+sg-1969-0085	sg-1969	table-c	85	p61-c2-r9	character	f-u521a			print	same
+sg-1969-0086	sg-1969	table-c	86	p62-c1-r1	character	f-u7f51			print	same
+sg-1969-0087	sg-1969	table-c	87	p62-c1-r2	character	f-sg1969-wu			print	same
+sg-1969-0088	sg-1969	table-c	88	p62-c1-r3	character	f-u8fc1			print	same
+sg-1969-0089	sg-1969	table-c	89	p62-c1-r4	character	f-u4f29			print	same
+sg-1969-0090	sg-1969	table-c	90	p62-c1-r5	character	f-u4f1f			print	same
+sg-1969-0091	sg-1969	table-c	91	p62-c1-r6	character	f-u4f20			print	same
+sg-1969-0092	sg-1969	table-c	92	p62-c1-r7	character	f-u4f18			print	same
+sg-1969-0093	sg-1969	table-c	93	p62-c1-r8	character	f-u4f24			print	same
+sg-1969-0094	sg-1969	table-c	94	p62-c1-r9	character	f-u4ef7			print	same
+sg-1969-0095	sg-1969	table-c	95	p62-c2-r1	character	f-u534e			print	same
+sg-1969-0096	sg-1969	table-c	96	p62-c2-r2	character	f-u4f19			print	same
+sg-1969-0097	sg-1969	table-c	97	p62-c2-r3	character	f-u4f2a			print	same
+sg-1969-0098	sg-1969	table-c	98	p62-c2-r4	character	f-u4eff			print	same
+sg-1969-0099	sg-1969	table-c	99	p62-c2-r5	character	f-u540e			print	same
+sg-1969-0100	sg-1969	table-c	100	p62-c2-r6	character	f-u4f1a			print	same
+sg-1969-0101	sg-1969	table-c	101	p62-c2-r7	character	f-u6740			print	same
+sg-1969-0102	sg-1969	table-c	102	p62-c2-r8	character	f-u4f17			print	same
+sg-1969-0103	sg-1969	table-c	103	p63-c1-r1	character	f-u7237			print	same
+sg-1969-0104	sg-1969	table-c	104	p63-c1-r2	character	f-u4f1e			print	same
+sg-1969-0105	sg-1969	table-c	105	p63-c1-r3	character	f-u58ee			print	same
+sg-1969-0106	sg-1969	table-c	106	p63-c1-r4	character	f-u5e86			print	same
+sg-1969-0107	sg-1969	table-c	107	p63-c1-r5	character	f-u5218			print	same
+sg-1969-0108	sg-1969	table-c	108	p63-c1-r6	character	f-u9f50			print	same
+sg-1969-0109	sg-1969	table-c	109	p63-c1-r7	character	f-u4ea7			print	same
+sg-1969-0110	sg-1969	table-c	110	p63-c1-r8	character	f-u95ed			print	same
+sg-1969-0111	sg-1969	table-c	111	p63-c1-r9	character	f-u95ee			print	same
+sg-1969-0112	sg-1969	table-c	112	p63-c2-r1	character	f-u706f			print	same
+sg-1969-0113	sg-1969	table-c	113	p63-c2-r2	character	f-u5174			print	same
+sg-1969-0114	sg-1969	table-c	114	p63-c2-r3	character	f-u519b			print	same
+sg-1969-0115	sg-1969	table-c	115	p63-c2-r4	character	f-u5bfb			print	same
+sg-1969-0116	sg-1969	table-c	116	p63-c2-r5	character	f-u5bfc			print	same
+sg-1969-0117	sg-1969	table-c	117	p63-c2-r6	character	f-u5c3d			print	same
+sg-1969-0118	sg-1969	table-c	118	p63-c2-r7	character	f-u5f02			print	same
+sg-1969-0119	sg-1969	table-c	119	p63-c2-r8	character	f-u5b59			print	same
+sg-1969-0120	sg-1969	table-c	120	p64-c1-r1	character	f-u9635			print	same
+sg-1969-0121	sg-1969	table-c	121	p64-c1-r2	character	f-u9633			print	same
+sg-1969-0122	sg-1969	table-c	122	p64-c1-r3	character	f-u9636			print	same
+sg-1969-0123	sg-1969	table-c	123	p64-c1-r4	character	f-u9634			print	same
+sg-1969-0124	sg-1969	table-c	124	p64-c1-r5	character	f-u5987			print	same
+sg-1969-0125	sg-1969	table-c	125	p64-c1-r6	character	f-u620f			print	same
+sg-1969-0126	sg-1969	table-c	126	p64-c1-r7	character	f-u6b22			print	same
+sg-1969-0127	sg-1969	table-c	127	p64-c1-r9	character	f-u5bff			print	same
+sg-1969-0128	sg-1969	table-c	128	p64-c2-r1	character	f-u8fdb			print	same
+sg-1969-0129	sg-1969	table-c	129	p64-c2-r2	character	f-u8fdc			print	same
+sg-1969-0130	sg-1969	table-c	130	p64-c2-r3	character	f-u8fdd			print	same
+sg-1969-0131	sg-1969	table-c	131	p64-c2-r4	character	f-u8fd0			print	same
+sg-1969-0132	sg-1969	table-c	132	p64-c2-r5	character	f-u4e9c			print	same
+sg-1969-0133	sg-1969	table-c	133	p64-c2-r6	character	f-u574f			print	same
+sg-1969-0134	sg-1969	table-c	134	p64-c2-r7	character	f-u6270			print	same
+sg-1969-0135	sg-1969	table-c	135	p64-c2-r8	character	f-u575f			print	same
+sg-1969-0136	sg-1969	table-c	136	p64-c2-r9	character	f-u58f3			print	same
+sg-1969-0137	sg-1969	table-c	137	p65-c1-r1	character	f-u5757			print	same
+sg-1969-0138	sg-1969	table-c	138	p65-c1-r2	character	f-u58f0			print	same
+sg-1969-0139	sg-1969	table-c	139	p65-c1-r3	character	f-u62a5			print	same
+sg-1969-0140	sg-1969	table-c	140	p65-c1-r4	character	f-u4e25			print	same
+sg-1969-0141	sg-1969	table-c	141	p65-c1-r5	character	f-u52b3			print	same
+sg-1969-0142	sg-1969	table-c	142	p65-c1-r6	character	f-u82cf			print	same
+sg-1969-0143	sg-1969	table-c	143	p65-c1-r7	character	f-u6781			print	same
+sg-1969-0144	sg-1969	table-c	144	p65-c1-r8	character	f-u4e24			print	same
+sg-1969-0145	sg-1969	table-c	145	p65-c1-r9	character	f-u533b			print	same
+sg-1969-0146	sg-1969	table-c	146	p65-c2-r1	character	f-u52b1			print	same
+sg-1969-0147	sg-1969	table-c	147	p65-c2-r2	character	f-u8fd8			print	same
+sg-1969-0148	sg-1969	table-c	148	p65-c2-r3	character	f-u8fde			print	same
+sg-1969-0149	sg-1969	table-c	149	p65-c2-r4	character	f-u5374			print	same
+sg-1969-0150	sg-1969	table-c	150	p65-c2-r5	character	f-u574a			print	same
+sg-1969-0151	sg-1969	table-c	151	p65-c2-r6	character	f-u65f6			print	same
+sg-1969-0152	sg-1969	table-c	152	p65-c2-r7	character	f-u91cc			print	same
+sg-1969-0153	sg-1969	table-c	153	p65-c2-r8	character	f-u5455			print	same
+sg-1969-0154	sg-1969	table-c	154	p65-c2-r9	character	f-u56ed			print	same
+sg-1969-0155	sg-1969	table-c	155	p66-c1-r1	character	f-u56f4			print	same
+sg-1969-0156	sg-1969	table-c	156	p66-c1-r2	character	f-u56ef			print	same
+sg-1969-0157	sg-1969	table-c	157	p66-c1-r3	character	f-u542c			print	same
+sg-1969-0158	sg-1969	table-c	158	p66-c1-r4	character	f-u5c96			print	same
+sg-1969-0159	sg-1969	table-c	159	p66-c1-r5	character	f-u5c97			print	same
+sg-1969-0160	sg-1969	table-c	160	p66-c1-r6	character	f-u575a			print	same
+sg-1969-0161	sg-1969	table-c	161	p66-c1-r7	character	f-u90ae			print	same
+sg-1969-0162	sg-1969	table-c	162	p66-c1-r8	character	f-u5e0b			print	same
+sg-1969-0163	sg-1969	table-c	163	p66-c1-r9	character	f-u4e71			print	same
+sg-1969-0164	sg-1969	table-c	164	p66-c2-r1	character	f-u4f53			print	same
+sg-1969-0165	sg-1969	table-c	165	p66-c2-r2	character	f-u4f63			print	same
+sg-1969-0166	sg-1969	table-c	166	p66-c2-r3	character	f-u90bb			print	same
+sg-1969-0167	sg-1969	table-c	167	p66-c2-r4	character	f-u9f9f			print	same
+sg-1969-0168	sg-1969	table-c	168	p66-c2-r5	character	f-u72b9			print	same
+sg-1969-0169	sg-1969	table-c	169	p66-c2-r6	character	f-u6761			print	same
+sg-1969-0170	sg-1969	table-c	170	p66-c2-r7	character	f-u56f1			print	same
+sg-1969-0171	sg-1969	table-c	171	p66-c2-r8	character	f-u7683			print	same
+sg-1969-0172	sg-1969	table-c	172	p66-c2-r9	character	f-u51bb			print	same
+sg-1969-0173	sg-1969	table-c	173	p67-c1-r1	character	f-u72b6			print	same
+sg-1969-0174	sg-1969	table-c	174	p67-c1-r2	character	f-u5e94			print	same
+sg-1969-0175	sg-1969	table-c	175	p67-c1-r3	character	f-u8fd9			print	same
+sg-1969-0176	sg-1969	table-c	176	p67-c1-r4	character	f-u5f03			print	same
+sg-1969-0177	sg-1969	table-c	177	p67-c1-r5	character	f-u95f4			print	same
+sg-1969-0178	sg-1969	table-c	178	p67-c1-r6	character	f-u95f2			print	same
+sg-1969-0179	sg-1969	table-c	179	p67-c1-r7	character	f-u95f7			print	same
+sg-1969-0180	sg-1969	table-c	180	p67-c1-r8	character	f-u2b52d			print	same
+sg-1969-0181	sg-1969	table-c	181	p67-c2-r1	character	f-u707f			print	same
+sg-1969-0182	sg-1969	table-c	182	p67-c2-r2	character	f-u7076			print	same
+sg-1969-0183	sg-1969	table-c	183	p67-c2-r3	character	f-u6000			print	same
+sg-1969-0184	sg-1969	table-c	184	p67-c2-r4	character	f-u5fe7			print	same
+sg-1969-0185	sg-1969	table-c	185	p67-c2-r5	character	f-u7a77			print	same
+sg-1969-0186	sg-1969	table-c	186	p67-c2-r6	character	f-u8865			print	same
+sg-1969-0187	sg-1969	table-c	187	p67-c2-r7	character	f-u7075			print	same
+sg-1969-0188	sg-1969	table-c	188	p67-c2-r8	character	f-u5c42			print	same
+sg-1969-0189	sg-1969	table-c	189	p67-c2-r9	character	f-u8fdf			print	same
+sg-1969-0190	sg-1969	table-c	190	p68-c1-r1	character	f-u9645			print	same
+sg-1969-0191	sg-1969	table-c	191	p68-c1-r2	character	f-u9646			print	same
+sg-1969-0192	sg-1969	table-c	192	p68-c1-r3	character	f-u9648			print	same
+sg-1969-0193	sg-1969	table-c	193	p68-c1-r4	character	f-u52b2			print	same
+sg-1969-0194	sg-1969	table-c	194	p68-c1-r6	character	f-u4e3d		8畫作左右各兩點	print	same
+sg-1969-0195	sg-1969	table-c	195	p68-c1-r7	character	f-u62c5			print	same
+sg-1969-0196	sg-1969	table-c	196	p68-c1-r8	character	f-u62e5			print	same
+sg-1969-0197	sg-1969	table-c	197	p68-c1-r9	character	f-u52bf			print	same
+sg-1969-0198	sg-1969	table-c	198	p68-c2-r1	character	f-u62e6			print	same
+sg-1969-0199	sg-1969	table-c	199	p68-c2-r2	character	f-u62df			print	same
+sg-1969-0200	sg-1969	table-c	200	p68-c2-r3	character	f-u62e9			print	same
+sg-1969-0201	sg-1969	table-c	201	p68-c2-r4	character	f-u82f9			print	same
+sg-1969-0202	sg-1969	table-c	202	p68-c2-r5	character	f-u830e			print	same
+sg-1969-0203	sg-1969	table-c	203	p68-c2-r6	character	f-u67a2			print	same
+sg-1969-0204	sg-1969	table-c	204	p68-c2-r7	character	f-u67dc			print	same
+sg-1969-0205	sg-1969	table-c	205	p68-c2-r8	character	f-u4e27			print	same
+sg-1969-0206	sg-1969	table-c	206	p68-c2-r9	character	f-u753b			print	same
+sg-1969-0207	sg-1969	table-c	207	p69-c1-r1	character	f-u594b			print	same
+sg-1969-0208	sg-1969	table-c	208	p69-c1-r2	character	f-u6001			print	same
+sg-1969-0209	sg-1969	table-c	209	p69-c1-r3	character	f-u6b27			print	same
+sg-1969-0210	sg-1969	table-c	210	p69-c1-r4	character	f-u6bb4			print	same
+sg-1969-0211	sg-1969	table-c	211	p69-c1-r5	character	f-u8f70			print	same
+sg-1969-0212	sg-1969	table-c	212	p69-c1-r6	character	f-u8f6c			print	same
+sg-1969-0213	sg-1969	table-c	213	p69-c1-r7	character	f-u65a9			print	same
+sg-1969-0214	sg-1969	table-c	214	p69-c1-r8	character	f-u8f6f			print	same
+sg-1969-0215	sg-1969	table-c	215	p69-c1-r9	character	f-u73af			print	same
+sg-1969-0216	sg-1969	table-c	216	p69-c2-r1	character	f-sg1969-mai			print	same
+sg-1969-0217	sg-1969	table-c	217	p69-c2-r2	character	f-u9f7f			print	same
+sg-1969-0218	sg-1969	table-c	218	p69-c2-r3	character	f-u80be			print	same
+sg-1969-0219	sg-1969	table-c	219	p69-c2-r4	character	f-u7f57			print	same
+sg-1969-0220	sg-1969	table-c	220	p69-c2-r5	character	f-u56fe			print	same
+sg-1969-0221	sg-1969	table-c	221	p69-c2-r6	character	f-u5480			print	same
+sg-1969-0222	sg-1969	table-c	222	p69-c2-r7	character	f-u4fa0			print	same
+sg-1969-0223	sg-1969	table-c	223	p69-c2-r8	character	f-u51ed			print	same
+sg-1969-0224	sg-1969	table-c	224	p69-c2-r9	character	f-u4fa8			print	same
+sg-1969-0225	sg-1969	table-c	225	p70-c1-r1	character	f-u5f84			print	same
+sg-1969-0226	sg-1969	table-c	226	p70-c1-r2	character	f-u80bf			print	same
+sg-1969-0227	sg-1969	table-c	227	p70-c1-r3	character	f-u80ae			print	same
+sg-1969-0228	sg-1969	table-c	228	p70-c1-r4	character	f-u5907			print	same
+sg-1969-0229	sg-1969	table-c	229	p70-c1-r5	character	f-u53d8			print	same
+sg-1969-0230	sg-1969	table-c	230	p70-c1-r6	character	f-u5e9e			print	same
+sg-1969-0231	sg-1969	table-c	231	p70-c1-r7	character	f-u5e99			print	same
+sg-1969-0232	sg-1969	table-c	232	p70-c1-r8	character	f-u5242			print	same
+sg-1969-0233	sg-1969	table-c	233	p70-c1-r9	character	f-u95f9			print	same
+sg-1969-0234	sg-1969	table-c	234	p70-c2-r1	character	f-u90d1			print	same
+sg-1969-0235	sg-1969	table-c	235	p70-c2-r2	character	f-u5355			print	same
+sg-1969-0236	sg-1969	table-c	236	p70-c2-r3	character	f-u7089			print	same
+sg-1969-0237	sg-1969	table-c	237	p70-c2-r4	character	f-u6d45			print	same
+sg-1969-0238	sg-1969	table-c	238	p70-c2-r5	character	f-u6cfd			print	same
+sg-1969-0239	sg-1969	table-c	239	p70-c2-r6	character	f-u601c			print	same
+sg-1969-0240	sg-1969	table-c	240	p70-c2-r7	character	f-u5b66			print	same
+sg-1969-0241	sg-1969	table-c	241	p70-c2-r8	character	f-u7544			print	same
+sg-1969-0242	sg-1969	table-c	242	p70-c2-r9	character	f-u5b9d			print	same
+sg-1969-0243	sg-1969	table-c	243	p71-c1-r1	character	f-u5ba0			print	same
+sg-1969-0244	sg-1969	table-c	244	p71-c1-r2	character	f-u5ba1			print	same
+sg-1969-0245	sg-1969	table-c	245	p71-c1-r3	character	f-u5e18			print	same
+sg-1969-0246	sg-1969	table-c	246	p71-c1-r4	character	f-u5b9e			print	same
+sg-1969-0247	sg-1969	table-c	247	p71-c1-r5	character	f-u5f25			print	same
+sg-1969-0248	sg-1969	table-c	248	p71-c1-r6	character	f-u53c2			print	same
+sg-1969-0249	sg-1969	table-c	249	p71-c1-r7	character	f-u8270			print	same
+sg-1969-0250	sg-1969	table-c	250	p71-c1-r8	character	f-sg1969-fei			print	same
+sg-1969-0251	sg-1969	table-c	251	p71-c2-r1	character	f-u5e2e			print	same
+sg-1969-0252	sg-1969	table-c	252	p71-c2-r2	character	f-u8d75			print	same
+sg-1969-0253	sg-1969	table-c	253	p71-c2-r3	character	f-u6321			print	same
+sg-1969-0254	sg-1969	table-c	254	p71-c2-r4	character	f-u57ab			print	same
+sg-1969-0255	sg-1969	table-c	255	p71-c2-r5	character	f-u6324			print	same
+sg-1969-0256	sg-1969	table-c	256	p71-c2-r6	character	f-u6325			print	same
+sg-1969-0257	sg-1969	table-c	257	p71-c2-r7	character	f-sg1969-fu			print	same
+sg-1969-0258	sg-1969	table-c	258	p71-c2-r8	character	f-u8350			print	same
+sg-1969-0259	sg-1969	table-c	259	p71-c2-r9	character	f-u8363			print	same
+sg-1969-0260	sg-1969	table-c	260	p72-c1-r1	character	f-u836b			print	same
+sg-1969-0261	sg-1969	table-c	261	p72-c1-r2	character	f-sg1969-wu2			print	same
+sg-1969-0262	sg-1969	table-c	262	p72-c1-r3	character	f-u82cd			print	same
+sg-1969-0263	sg-1969	table-c	263	p72-c1-r4	character	f-u6807			print	same
+sg-1969-0264	sg-1969	table-c	264	p72-c1-r5	character	f-u6808			print	same
+sg-1969-0265	sg-1969	table-c	265	p72-c1-r6	character	f-u680b			print	same
+sg-1969-0266	sg-1969	table-c	266	p72-c1-r7	character	f-u680f			print	same
+sg-1969-0267	sg-1969	table-c	267	p72-c1-r8	character	f-u6811			print	same
+sg-1969-0268	sg-1969	table-c	268	p72-c1-r9	character	f-u67b1			print	same
+sg-1969-0269	sg-1969	table-c	269	p72-c2-r1	character	f-u7816			print	same
+sg-1969-0270	sg-1969	table-c	270	p72-c2-r2	character	f-u6b8b			print	same
+sg-1969-0271	sg-1969	table-c	271	p72-c2-r3	character	f-u8f74			print	same
+sg-1969-0272	sg-1969	table-c	272	p72-c2-r4	character	f-u8f7b			print	same
+sg-1969-0273	sg-1969	table-c	273	p72-c2-r5	character	f-u6218			print	same
+sg-1969-0274	sg-1969	table-c	274	p72-c2-r6	character	f-u70b9			print	same
+sg-1969-0275	sg-1969	table-c	275	p72-c2-r7	character	f-u4e34			print	same
+sg-1969-0276	sg-1969	table-c	276	p72-c2-r8	character	f-u5c1d			print	same
+sg-1969-0277	sg-1969	table-c	277	p72-c2-r9	character	f-u663e			print	same
+sg-1969-0278	sg-1969	table-c	278	p73-c1-r1	character	f-u867e			print	same
+sg-1969-0279	sg-1969	table-c	279	p73-c1-r2	character	f-u8681			print	same
+sg-1969-0280	sg-1969	table-c	280	p73-c1-r3	character	f-u867d			print	same
+sg-1969-0281	sg-1969	table-c	281	p73-c1-r4	character	f-u54cd			print	same
+sg-1969-0282	sg-1969	table-c	282	p73-c1-r5	character	f-u6c22			print	same
+sg-1969-0283	sg-1969	table-c	283	p73-c1-r6	character	f-u9009			print	same
+sg-1969-0284	sg-1969	table-c	284	p73-c1-r7	character	f-u9002			print	same
+sg-1969-0285	sg-1969	table-c	285	p73-c1-r8	character	f-u79cd			print	same
+sg-1969-0286	sg-1969	table-c	286	p73-c1-r9	character	f-u4fe9			print	same
+sg-1969-0287	sg-1969	table-c	287	p73-c2-r1	character	f-u4fed			print	same
+sg-1969-0288	sg-1969	table-c	288	p73-c2-r2	character	f-u5251			print	same
+sg-1969-0289	sg-1969	table-c	289	p73-c2-r3	character	f-u80c6			print	same
+sg-1969-0290	sg-1969	table-c	290	p73-c2-r4	character	f-u80dc			print	same
+sg-1969-0291	sg-1969	table-c	291	p73-c2-r5	character	f-u72ed			print	same
+sg-1969-0292	sg-1969	table-c	292	p73-c2-r6	character	f-u2478f			print	same
+sg-1969-0293	sg-1969	table-c	293	p73-c2-r7	character	f-u72ec			print	same
+sg-1969-0294	sg-1969	table-c	294	p73-c2-r8	character	f-u5f2f			print	same
+sg-1969-0295	sg-1969	table-c	295	p73-c2-r9	character	f-u5c06			print	same
+sg-1969-0296	sg-1969	table-c	296	p74-c1-r1	character	f-u4eb2			print	same
+sg-1969-0297	sg-1969	table-c	297	p74-c1-r2	character	f-u95fb			print	same
+sg-1969-0298	sg-1969	table-c	298	p74-c1-r3	character	f-u9601			print	same
+sg-1969-0299	sg-1969	table-c	299	p74-c1-r4	character	f-u2cba6			print	same
+sg-1969-0300	sg-1969	table-c	300	p74-c1-r5	character	f-u517b			print	same
+sg-1969-0301	sg-1969	table-c	301	p74-c1-r6	character	f-u7c7b			print	same
+sg-1969-0302	sg-1969	table-c	302	p74-c1-r7	character	f-u603b			print	same
+sg-1969-0303	sg-1969	table-c	303	p74-c1-r8	character	f-u70bc			print	same
+sg-1969-0304	sg-1969	table-c	304	p74-c1-r9	character	f-u70c1			print	same
+sg-1969-0305	sg-1969	table-c	305	p74-c2-r1	character	f-u70c2			print	same
+sg-1969-0306	sg-1969	table-c	306	p74-c2-r2	character	f-u6d12			print	same
+sg-1969-0307	sg-1969	table-c	307	p74-c2-r3	character	f-u6d4e			print	same
+sg-1969-0308	sg-1969	table-c	308	p74-c2-r4	character	f-u607c			print	same
+sg-1969-0309	sg-1969	table-c	309	p74-c2-r5	character	f-u4e3e			print	same
+sg-1969-0310	sg-1969	table-c	310	p74-c2-r6	character	f-u219f3			print	same
+sg-1969-0311	sg-1969	table-c	311	p74-c2-r7	character	f-u5baa			print	same
+sg-1969-0312	sg-1969	table-c	312	p74-c2-r8	character	f-u7a83			print	same
+sg-1969-0313	sg-1969	table-c	313	p74-c2-r9	character	f-u2e5f8			print	same
+sg-1969-0314	sg-1969	table-c	314	p75-c1-r1	character	f-u886d			print	same
+sg-1969-0315	sg-1969	table-c	315	p75-c1-r2	character	f-u57a6			print	same
+sg-1969-0316	sg-1969	table-c	316	p75-c1-r3	character	f-u663c			print	same
+sg-1969-0317	sg-1969	table-c	317	p75-c1-r4	character	f-u900a			print	same
+sg-1969-0318	sg-1969	table-c	318	p75-c1-r5	character	f-u9669			print	same
+sg-1969-0319	sg-1969	table-c	319	p75-c1-r6	character	f-u5a07			print	same
+sg-1969-0320	sg-1969	table-c	320	p75-c1-r7	character	f-sg1969-fa			print	same
+sg-1969-0321	sg-1969	table-c	321	p75-c1-r8	character	f-u898c			print	same
+sg-1969-0322	sg-1969	table-c	322	p75-c2-r1	character	f-u8273			print	same
+sg-1969-0323	sg-1969	table-c	323	p75-c2-r2	character	f-u8695			print	same
+sg-1969-0324	sg-1969	table-c	324	p75-c2-r3	character	f-u7958			print	same
+sg-1969-0325	sg-1969	table-c	325	p75-c2-r4	character	f-u76cf			print	same
+sg-1969-0326	sg-1969	table-c	326	p75-c2-r5	character	f-u635e			print	same
+sg-1969-0327	sg-1969	table-c	327	p75-c2-r6	character	f-u8f7d			print	same
+sg-1969-0328	sg-1969	table-c	328	p75-c2-r7	character	f-u8d76			print	same
+sg-1969-0329	sg-1969	table-c	329	p75-c2-r8	character	f-u76d0			print	same
+sg-1969-0330	sg-1969	table-c	330	p75-c2-r9	character	f-u6361			print	same
+sg-1969-0331	sg-1969	table-c	331	p76-c1-r1	character	f-u631a			print	same
+sg-1969-0332	sg-1969	table-c	332	p76-c1-r2	character	f-u70ed			print	same
+sg-1969-0333	sg-1969	table-c	333	p76-c1-r3	character	f-u803a			print	same
+sg-1969-0334	sg-1969	table-c	334	p76-c1-r4	character	f-u83b2			print	same
+sg-1969-0335	sg-1969	table-c	335	p76-c1-r5	character	f-u83b7			print	same
+sg-1969-0336	sg-1969	table-c	336	p76-c1-r6	character	f-u6863			print	same
+sg-1969-0337	sg-1969	table-c	337	p76-c1-r7	character	f-u6865			print	same
+sg-1969-0338	sg-1969	table-c	338	p76-c1-r8	character	f-u6837			print	same
+sg-1969-0339	sg-1969	table-c	339	p76-c2-r1	character	f-u8f7f			print	same
+sg-1969-0340	sg-1969	table-c	340	p76-c2-r2	character	f-u8f83			print	same
+sg-1969-0341	sg-1969	table-c	341	p76-c2-r3	character	f-u34f0			print	same
+sg-1969-0342	sg-1969	table-c	342	p76-c2-r4	character	f-u9b25			print	same
+sg-1969-0343	sg-1969	table-c	343	p76-c2-r5	character	f-u76d1			print	same
+sg-1969-0344	sg-1969	table-c	344	p76-c2-r6	character	f-u7d27			print	same
+sg-1969-0345	sg-1969	table-c	345	p76-c2-r7	character	f-u515a			print	same
+sg-1969-0346	sg-1969	table-c	346	p76-c2-r8	character	f-u6652			print	same
+sg-1969-0347	sg-1969	table-c	347	p76-c2-r9	character	f-u6655			print	same
+sg-1969-0348	sg-1969	table-c	348	p77-c1-r1	character	f-u7f62			print	same
+sg-1969-0349	sg-1969	table-c	349	p77-c1-r2	character	f-u727a			print	same
+sg-1969-0350	sg-1969	table-c	350	p77-c1-r3	character	f-u654c			print	same
+sg-1969-0351	sg-1969	table-c	351	p77-c1-r4	character	f-u79ef			print	same
+sg-1969-0352	sg-1969	table-c	352	p77-c1-r5	character	f-u79f0			print	same
+sg-1969-0353	sg-1969	table-c	353	p77-c1-r6	character	f-u7b14			print	same
+sg-1969-0354	sg-1969	table-c	354	p77-c1-r7	character	f-u7231			print	same
+sg-1969-0355	sg-1969	table-c	355	p77-c1-r8	character	f-u810f			print	same
+sg-1969-0356	sg-1969	table-c	356	p77-c1-r9	character	f-u8111			print	same
+sg-1969-0357	sg-1969	table-c	357	p77-c2-r1	character	f-u42c4			print	same
+sg-1969-0358	sg-1969	table-c	358	p77-c2-r2	character	f-u98e2			print	same
+sg-1969-0359	sg-1969	table-c	359	p77-c2-r3	character	f-u604b			print	same
+sg-1969-0360	sg-1969	table-c	360	p77-c2-r4	character	f-u658b			print	same
+sg-1969-0361	sg-1969	table-c	361	p77-c2-r5	character	f-u79bb			print	same
+sg-1969-0362	sg-1969	table-c	362	p77-c2-r6	character	f-u305e3			print	same
+sg-1969-0363	sg-1969	table-c	363	p77-c2-r7	character	f-u9605			print	same
+sg-1969-0364	sg-1969	table-c	364	p77-c2-r8	character	f-u70db			print	same
+sg-1969-0365	sg-1969	table-c	365	p77-c2-r9	character	f-u6d9b			print	same
+sg-1969-0366	sg-1969	table-c	366	p78-c1-r1	character	f-u6da6			print	same
+sg-1969-0367	sg-1969	table-c	367	p78-c1-r2	character	f-u60af			print	same
+sg-1969-0368	sg-1969	table-c	368	p78-c1-r3	character	f-u5bbe			print	same
+sg-1969-0369	sg-1969	table-c	369	p78-c1-r4	character	f-u889c			print	same
+sg-1969-0370	sg-1969	table-c	370	p78-c1-r5	character	f-u32064			print	same
+sg-1969-0371	sg-1969	table-c	371	p78-c1-r6	character	f-u6073			print	same
+sg-1969-0372	sg-1969	table-c	372	p78-c1-r7	character	f-u5267			print	same
+sg-1969-0373	sg-1969	table-c	373	p78-c1-r8	character	f-u96be			print	same
+sg-1969-0374	sg-1969	table-c	374	p78-c2-r1	character	f-u63b7			print	same
+sg-1969-0375	sg-1969	table-c	375	p78-c2-r2	character	f-u636e			print	same
+sg-1969-0376	sg-1969	table-c	376	p78-c2-r3	character	f-u60aa			print	same
+sg-1969-0377	sg-1969	table-c	377	p78-c2-r4	character	f-u68a6			print	same
+sg-1969-0378	sg-1969	table-c	378	p78-c2-r5	character	f-u68c0			print	same
+sg-1969-0379	sg-1969	table-c	379	p78-c2-r6	character	f-u68b9			print	same
+sg-1969-0380	sg-1969	table-c	380	p78-c2-r7	character	f-u804b			print	same
+sg-1969-0381	sg-1969	table-c	381	p78-c2-r8	character	f-u8f85			print	same
+sg-1969-0382	sg-1969	table-c	382	p78-c2-r9	character	f-u8f86			print	same
+sg-1969-0383	sg-1969	table-c	383	p79-c1-r1	character	f-u5d2d			print	same
+sg-1969-0384	sg-1969	table-c	384	p79-c1-r2	character	f-u903b			print	same
+sg-1969-0385	sg-1969	table-c	385	p79-c1-r3	character	f-u8cad			print	same
+sg-1969-0386	sg-1969	table-c	386	p79-c1-r4	character	f-u77eb			print	same
+sg-1969-0387	sg-1969	table-c	387	p79-c1-r5	character	f-u7b3a			print	same
+sg-1969-0388	sg-1969	table-c	388	p79-c1-r6	character	f-u507f			print	same
+sg-1969-0389	sg-1969	table-c	389	p79-c1-r7	character	f-u8eaf			print	same
+sg-1969-0390	sg-1969	table-c	390	p79-c1-r8	character	f-u8845			print	same
+sg-1969-0391	sg-1969	table-c	391	p79-c1-r9	character	f-u730e			print	same
+sg-1969-0392	sg-1969	table-c	392	p79-c2-r1	character	f-u732b			print	same
+sg-1969-0393	sg-1969	table-c	393	p79-c2-r2	character	f-u75d2			print	same
+sg-1969-0394	sg-1969	table-c	394	p79-c2-r3	character	f-u76d6			print	same
+sg-1969-0395	sg-1969	table-c	395	p79-c2-r4	character	f-u65ad			print	same
+sg-1969-0396	sg-1969	table-c	396	p79-c2-r5	character	f-u517d			print	same
+sg-1969-0397	sg-1969	table-c	397	p79-c2-r6	character	f-u6e10			print	same
+sg-1969-0398	sg-1969	table-c	398	p79-c2-r7	character	f-u6e0a			print	same
+sg-1969-0399	sg-1969	table-c	399	p79-c2-r8	character	f-u6e17			print	same
+sg-1969-0400	sg-1969	table-c	400	p79-c2-r9	character	f-u60ed			print	same
+sg-1969-0401	sg-1969	table-c	401	p80-c1-r1	character	f-u60e7			print	same
+sg-1969-0402	sg-1969	table-c	402	p80-c1-r2	character	f-u60ca			print	same
+sg-1969-0403	sg-1969	table-c	403	p80-c1-r3	character	f-u60e8			print	same
+sg-1969-0404	sg-1969	table-c	404	p80-c1-r4	character	f-u7977			print	same
+sg-1969-0405	sg-1969	table-c	405	p80-c1-r5	character	f-u7978			print	same
+sg-1969-0406	sg-1969	table-c	406	p80-c1-r6	character	f-u2e5fb			print	same
+sg-1969-0407	sg-1969	table-c	407	p80-c1-r7	character	f-u5f39			print	same
+sg-1969-0408	sg-1969	table-c	408	p80-c1-r8	character	f-u9690			print	same
+sg-1969-0409	sg-1969	table-c	409	p80-c1-r9	character	f-u7c9b			print	same
+sg-1969-0410	sg-1969	table-c	410	p80-c2-r1	character	f-sg1969-lian			print	same
+sg-1969-0411	sg-1969	table-c	411	p80-c2-r2	character	f-sg1969-xian			print	same
+sg-1969-0412	sg-1969	table-c	412	p80-c2-r3	character	f-u7d4c			print	same
+sg-1969-0413	sg-1969	table-c	413	p80-c2-r4	character	f-u25fd7			print	same
+sg-1969-0414	sg-1969	table-c	414	p80-c2-r6	character	f-u743c			print	same
+sg-1969-0415	sg-1969	table-c	415	p80-c2-r7	character	f-u8d8b			print	same
+sg-1969-0416	sg-1969	table-c	416	p80-c2-r8	character	f-u2b77c			print	same
+sg-1969-0417	sg-1969	table-c	417	p80-c2-r9	character	f-u6401			print	same
+sg-1969-0418	sg-1969	table-c	418	p81-c1-r1	character	f-u8054			print	same
+sg-1969-0419	sg-1969	table-c	419	p81-c1-r2	character	f-u848b			print	same
+sg-1969-0420	sg-1969	table-c	420	p81-c1-r3	character	f-u8425			print	same
+sg-1969-0421	sg-1969	table-c	421	p81-c1-r4	character	f-u846f			print	same
+sg-1969-0422	sg-1969	table-c	422	p81-c1-r5	character	f-u786e			print	same
+sg-1969-0423	sg-1969	table-c	423	p81-c1-r6	character	f-u6682			print	same
+sg-1969-0424	sg-1969	table-c	424	p81-c1-r7	character	f-u8984			print	same
+sg-1969-0425	sg-1969	table-c	425	p81-c1-r8	character	f-u8f89			print	same
+sg-1969-0426	sg-1969	table-c	426	p81-c1-r9	character	f-u8f88			print	same
+sg-1969-0427	sg-1969	table-c	427	p81-c2-r1	character	f-u8df5			print	same
+sg-1969-0428	sg-1969	table-c	428	p81-c2-r2	character	f-u9221			print	same
+sg-1969-0429	sg-1969	table-c	429	p81-c2-r3	character	f-u7b51			print	same
+sg-1969-0430	sg-1969	table-c	430	p81-c2-r4	character	f-u60e9			print	same
+sg-1969-0431	sg-1969	table-c	431	p81-c2-r5	character	f-u91ca			print	same
+sg-1969-0432	sg-1969	table-c	432	p81-c2-r6	character	f-u814a			print	same
+sg-1969-0433	sg-1969	table-c	433	p81-c2-r7	character	f-u899a			print	same
+sg-1969-0434	sg-1969	table-c	434	p81-c2-r8	character	f-u88c5			print	same
+sg-1969-0435	sg-1969	table-c	435	p81-c2-r9	character	f-u86ee			print	same
+sg-1969-0436	sg-1969	table-c	436	p82-c1-r1	character	f-u75e8			print	same
+sg-1969-0437	sg-1969	table-c	437	p82-c1-r2	character	f-u5ec3			print	same
+sg-1969-0438	sg-1969	table-c	438	p82-c1-r3	character	f-u9614			print	same
+sg-1969-0439	sg-1969	table-c	439	p82-c1-r4	character	f-u7caa			print	same
+sg-1969-0440	sg-1969	table-c	440	p82-c1-r5	character	f-u6e7f			print	same
+sg-1969-0441	sg-1969	table-c	441	p82-c1-r6	character	f-u6e8c			print	same
+sg-1969-0442	sg-1969	table-c	442	p82-c1-r7	character	f-u6e7e			print	same
+sg-1969-0443	sg-1969	table-c	443	p82-c1-r8	character	f-u46ca			print	same
+sg-1969-0444	sg-1969	table-c	444	p82-c1-r9	character	f-u8a3c			print	same
+sg-1969-0445	sg-1969	table-c	445	p82-c2-r1	character	f-u8a33			print	same
+sg-1969-0446	sg-1969	table-c	446	p82-c2-r2	character	f-sg1969-jian			print	same
+sg-1969-0447	sg-1969	table-c	447	p82-c2-r3	character	f-u5c5e			print	same
+sg-1969-0448	sg-1969	table-c	448	p82-c2-r4	character	f-u5c61			print	same
+sg-1969-0449	sg-1969	table-c	449	p82-c2-r5	character	f-u8cce			print	same
+sg-1969-0450	sg-1969	table-c	450	p82-c2-r6	character	f-u89a7			print	same
+sg-1969-0451	sg-1969	table-c	451	p82-c2-r7	character	f-u7d75			print	same
+sg-1969-0452	sg-1969	table-c	452	p82-c2-r9	character	f-u6444			print	same
+sg-1969-0453	sg-1969	table-c	453	p83-c1-r1	character	f-u6446			print	same
+sg-1969-0454	sg-1969	table-c	454	p83-c1-r2	character	f-u644a			print	same
+sg-1969-0455	sg-1969	table-c	455	p83-c1-r3	character	f-u84dd			print	same
+sg-1969-0456	sg-1969	table-c	456	p83-c1-r4	character	f-u732e			print	same
+sg-1969-0457	sg-1969	table-c	457	p83-c1-r5	character	f-u697c			print	same
+sg-1969-0458	sg-1969	table-c	458	p83-c1-r6	character	f-u788d			print	same
+sg-1969-0459	sg-1969	table-c	459	p83-c1-r7	character	f-u8f91			print	same
+sg-1969-0460	sg-1969	table-c	460	p83-c1-r8	character	f-u8f93			print	same
+sg-1969-0461	sg-1969	table-c	461	p83-c1-r9	character	f-u9f84			print	same
+sg-1969-0462	sg-1969	table-c	462	p83-c2-r1	character	f-u92ad			print	same
+sg-1969-0463	sg-1969	table-c	463	p83-c2-r2	character	f-u9244			print	same
+sg-1969-0464	sg-1969	table-c	464	p83-c2-r3	character	f-u8f9e			print	same
+sg-1969-0465	sg-1969	table-c	465	p83-c2-r4	character	f-u7b79			print	same
+sg-1969-0466	sg-1969	table-c	466	p83-c2-r5	character	f-u7b7e			print	same
+sg-1969-0467	sg-1969	table-c	467	p83-c2-r6	character	f-u7b80			print	same
+sg-1969-0468	sg-1969	table-c	468	p83-c2-r7	character	f-u89e6			print	same
+sg-1969-0469	sg-1969	table-c	469	p83-c2-r8	character	f-u89e7			print	same
+sg-1969-0470	sg-1969	table-c	470	p83-c2-r9	character	f-u7cae			print	same
+sg-1969-0471	sg-1969	table-c	471	p84-c1-r1	character	f-u6570			print	same
+sg-1969-0472	sg-1969	table-c	472	p84-c1-r2	character	f-u6ee5			print	same
+sg-1969-0473	sg-1969	table-c	473	p84-c1-r3	character	f-u6ee8			print	same
+sg-1969-0474	sg-1969	table-c	474	p84-c1-r4	character	f-u6ee9			print	same
+sg-1969-0475	sg-1969	table-c	475	p84-c1-r5	character	f-u8a89			print	same
+sg-1969-0476	sg-1969	table-c	476	p84-c1-r6	character	f-u9cee			print	same
+sg-1969-0477	sg-1969	table-c	477	p84-c1-r7	character	f-u7d99			print	same
+sg-1969-0478	sg-1969	table-c	478	p84-c1-r9	character	f-u4525			print	same
+sg-1969-0479	sg-1969	table-c	479	p84-c2-r1	character	f-u981a			print	same
+sg-1969-0480	sg-1969	table-c	480	p84-c2-r2	character	f-u917f			print	same
+sg-1969-0481	sg-1969	table-c	481	p84-c2-r3	character	f-u613f			print	same
+sg-1969-0482	sg-1969	table-c	482	p84-c2-r4	character	f-u6ba1			print	same
+sg-1969-0483	sg-1969	table-c	483	p84-c2-r5	character	f-u8721			print	same
+sg-1969-0484	sg-1969	table-c	484	p84-c2-r6	character	f-u8747			print	same
+sg-1969-0485	sg-1969	table-c	485	p84-c2-r7	character	f-u7a33			print	same
+sg-1969-0486	sg-1969	table-c	486	p84-c2-r8	character	f-u8a8f			print	same
+sg-1969-0487	sg-1969	table-c	487	p84-c2-r9	character	f-u7e04			print	same
+sg-1969-0488	sg-1969	table-c	488	p85-c1-r1	character	f-sg1969-xu			print	same
+sg-1969-0489	sg-1969	table-c	489	p85-c1-r3	character	f-u806a			print	same
+sg-1969-0490	sg-1969	table-c	490	p85-c1-r4	character	f-u98d8			print	same
+sg-1969-0491	sg-1969	table-c	491	p85-c1-r5	character	f-u5631			print	same
+sg-1969-0492	sg-1969	table-c	492	p85-c1-r6	character	f-sg1969-shu			print	same
+sg-1969-0493	sg-1969	table-c	493	p85-c1-r7	character	f-sg1969-du			print	same
+sg-1969-0494	sg-1969	table-c	494	p85-c1-r9	character	f-sg1969-jiao			print	same
+sg-1969-0495	sg-1969	table-c	495	p85-c2-r1	character	f-u7bee			print	same
+sg-1969-0496	sg-1969	table-c	496	p85-c2-r3	character	f-sg1969-yan			print	same
+sg-1969-0497	sg-1969	table-c	497	p85-c2-r4	character	f-u7c18			print	same
+sg-1969-0498	sg-1969	table-c	498	p85-c2-r6	character	f-sg1969-lan			print	same
+sg-1969-0499	sg-1969	table-a-1st	499	p7-c2-r1	character	f-sg1969-tuan-1st	1969年7月初印本	1969年7月初印本甲表第7页作「⿴囗专」（见Unicode L2/26-014 Fig. 3及谢世涯1982年p. 388）；1969年9月重印改作「团」。	compilation	same
+sg-1976-chunping-0001	sg-1976-chunping	chunping-table-4	1	1	character	f-u4ea7		原表作「产°」	print	same
+sg-1976-chunping-0002	sg-1976-chunping	chunping-table-4	2	2-1	character	f-u31685			print	same
+sg-1976-chunping-0003	sg-1976-chunping	chunping-table-4	3	2-2	character	f-u31683			print	same
+sg-1976-chunping-0004	sg-1976-chunping	chunping-table-4	4	3	character	f-u539b		原表注「语文·86」	print	same
+sg-1976-chunping-0005	sg-1976-chunping	chunping-table-4	5	4	character	f-sg-cp-ting		原表作「⿰口厅°」	print	same
+sg-1976-chunping-0006	sg-1976-chunping	chunping-table-4	6	5	character	f-sg-cp-xia			print	same
+sg-1976-chunping-0007	sg-1976-chunping	chunping-table-4	7	6	character	f-u7c7b		原表作「类°（语文·547）」；大旁多一点作犬	print	same
+sg-1976-chunping-0008	sg-1976-chunping	chunping-table-4	8	7-1	character	f-sg-cp-deng			print	same
+sg-1976-chunping-0009	sg-1976-chunping	chunping-table-4	9	7-2	character	f-u44c1			print	same
+sg-1976-chunping-0010	sg-1976-chunping	chunping-table-4	10	8	character	f-sg-cp-deng			print	same
+sg-1976-chunping-0011	sg-1976-chunping	chunping-table-4	11	9	character	f-sg-l2-20-yi		L2/26-014 #20	print	same
+sg-1976-chunping-0012	sg-1976-chunping	chunping-table-4	12	10-1	character	f-u6001		第二形见L2/26-014 #21	print	same
+sg-1976-chunping-0013	sg-1976-chunping	chunping-table-4	13	10-2	character	f-sg-l2-21-xiang		第二形见L2/26-014 #21	print	same
+sg-1976-chunping-0014	sg-1976-chunping	chunping-table-4	14	11	character	f-u3901			print	same
+sg-1976-chunping-0015	sg-1976-chunping	chunping-table-4	15	12	character	f-u8fb9		原表注「日本·3右」；辶+刀作「边」形	print	same
+sg-1976-chunping-0016	sg-1976-chunping	chunping-table-4	16	13	character	f-sg-l2-47-yu		L2/26-014 #47	print	same
+sg-1976-chunping-0017	sg-1976-chunping	chunping-table-4	17	14	character	f-sg-cp-shu			print	same
+sg-1976-chunping-0018	sg-1976-chunping	chunping-table-4	18	15	character	f-sg-l2-50-zao		L2/26-014 #50	print	same
+sg-1976-chunping-0019	sg-1976-chunping	chunping-table-4	19	16	character	f-u4e34		左旁作竖画简写	print	same
+sg-1976-chunping-0020	sg-1976-chunping	chunping-table-4	20	17	character	f-sg-cp-yu		原表注「语文·5」	print	same
+sg-1976-chunping-0021	sg-1976-chunping	chunping-table-4	21	18-1	character	f-u7d72		原表列两手写简形	print	same
+sg-1976-chunping-0022	sg-1976-chunping	chunping-table-4	22	18-2	character	f-u4e1d		原表列两手写简形	print	same
+sg-1976-chunping-0023	sg-1976-chunping	chunping-table-4	23	19	character	f-u4e21		原表注「语文·6，日本·32左」	print	same
+sg-1976-chunping-0024	sg-1976-chunping	chunping-table-4	24	20-1	character	f-sg-cp-chu		原表注「语文·14」	print	same
+sg-1976-chunping-0025	sg-1976-chunping	chunping-table-4	25	20-2	character	f-u9f63		原表注「语文·14」	print	same
+sg-1976-chunping-0026	sg-1976-chunping	chunping-table-4	26	21	character	f-u5c06		原表注「语文·190」；左右偏旁皆简	print	same
+sg-1976-chunping-0027	sg-1976-chunping	chunping-table-4	27	22	character	f-sg-l2-13-quan		L2/26-014 #13	print	same
+sg-1976-chunping-0028	sg-1976-chunping	chunping-table-4	28	23	character	f-sg-cp-zhong			print	same
+sg-1976-chunping-0029	sg-1976-chunping	chunping-table-4	29	24	character	f-sg-l2-51-yun		L2/26-014 #51	print	same
+sg-1976-chunping-0030	sg-1976-chunping	chunping-table-4	30	25-1	character	f-u98e7		原表注「(411)」	print	same
+sg-1976-chunping-0031	sg-1976-chunping	chunping-table-4	31	25-2	character	f-u6b79		原表注「(411)」	print	same
+sg-1976-chunping-0032	sg-1976-chunping	chunping-table-4	32	26	character	f-u5199		原表作「写°」（多一横）	print	same
+sg-1976-chunping-0033	sg-1976-chunping	chunping-table-4	33	27	character	f-u82e6		原表注「△(379、380)」	print	same
+sg-1976-chunping-0034	sg-1976-chunping	chunping-table-4	34	28	character	f-u8fe0		原表注「语文·225」	print	same
+sg-1976-chunping-0035	sg-1976-chunping	chunping-table-4	35	29	character	f-u2cf65		原表作「𬽥°」	print	same
+sg-1976-chunping-0036	sg-1976-chunping	chunping-table-4	36	30	character	f-u9f50		原表注「汉语·553，语文·312」	print	same
+sg-1976-chunping-0037	sg-1976-chunping	chunping-table-4	37	31-1	character	f-u9648		第二形见L2/26-014 #53	print	same
+sg-1976-chunping-0038	sg-1976-chunping	chunping-table-4	38	31-2	character	f-sg-l2-53-sui		第二形见L2/26-014 #53	print	same
+sg-1976-chunping-0039	sg-1976-chunping	chunping-table-4	39	32-1	character	f-u8fbe		原表列两简写形（大/犬旁）	print	same
+sg-1976-chunping-0040	sg-1976-chunping	chunping-table-4	40	32-2	character	f-u8fd6		原表列两简写形（大/犬旁）	print	same
+sg-1976-chunping-0041	sg-1976-chunping	chunping-table-4	41	33	character	f-u8295			print	same
+sg-1976-chunping-0042	sg-1976-chunping	chunping-table-4	42	34	character	f-sg-cp-zui			print	same
+sg-1976-chunping-0043	sg-1976-chunping	chunping-table-4	43	35	character	f-u28941			print	same
+sg-1976-chunping-0044	sg-1976-chunping	chunping-table-4	44	36	character	f-u5188		原表正体列「仝（？）/同（衕）」，注「△(129)」	print	same
+sg-1976-chunping-0045	sg-1976-chunping	chunping-table-4	45	37	character	f-u90e8		原表注「△(33)」	print	same
+sg-1976-chunping-0046	sg-1976-chunping	chunping-table-4	46	38	character	f-u9f99		原表注「△（汉语·63、103、105）」	print	same
+sg-1976-chunping-0047	sg-1976-chunping	chunping-table-4	47	39	character	f-sg-l2-18-qing		L2/26-014 #18；原表注「语文·219」	print	same
+sg-1976-chunping-0048	sg-1976-chunping	chunping-table-4	48	40	character	f-u2849f			print	same
+sg-1976-chunping-0049	sg-1976-chunping	chunping-table-4	49	41-1	character	f-sg-l2-49-bian		第一形见L2/26-014 #49	print	same
+sg-1976-chunping-0050	sg-1976-chunping	chunping-table-4	50	41-2	character	f-u8fb9		第一形见L2/26-014 #49	print	same
+sg-1976-chunping-0051	sg-1976-chunping	chunping-table-4	51	42-1	character	f-u7ecf		原表注「日本·26右」	print	same
+sg-1976-chunping-0052	sg-1976-chunping	chunping-table-4	52	42-2	character	f-u7d4c		原表注「日本·26右」	print	same
+sg-1976-chunping-0053	sg-1976-chunping	chunping-table-4	53	43	character	f-u6c83		原表注「△」	print	same
+sg-1976-chunping-0054	sg-1976-chunping	chunping-table-4	54	44	character	f-sg-cp-dai			print	same
+sg-1976-chunping-0055	sg-1976-chunping	chunping-table-4	55	45	character	f-u4e01		原表作「丁°」	print	same
+sg-1976-chunping-0056	sg-1976-chunping	chunping-table-4	56	46-1	character	f-sg-l2-25-ti		第一形见L2/26-014 #25	print	same
+sg-1976-chunping-0057	sg-1976-chunping	chunping-table-4	57	46-2	character	f-sg-cp-ti2		第一形见L2/26-014 #25	print	same
+sg-1976-chunping-0058	sg-1976-chunping	chunping-table-4	58	47	character	f-u56d7			print	same
+sg-1976-chunping-0059	sg-1976-chunping	chunping-table-4	59	48	character	f-u23c9f			print	same
+sg-1976-chunping-0060	sg-1976-chunping	chunping-table-4	60	49	character	f-u6770			print	same
+sg-1976-chunping-0061	sg-1976-chunping	chunping-table-4	61	50	character	f-sg-cp-feng			print	same
+sg-1976-chunping-0062	sg-1976-chunping	chunping-table-4	62	51	character	f-u2c027			print	same
+sg-1976-chunping-0063	sg-1976-chunping	chunping-table-4	63	52	character	f-u30196			print	same
+sg-1976-chunping-0064	sg-1976-chunping	chunping-table-4	64	53-1	character	f-sg-l2-05-wo		第一形见L2/26-014 #5	print	same
+sg-1976-chunping-0065	sg-1976-chunping	chunping-table-4	65	53-2	character	f-sg-cp-wo2		第一形见L2/26-014 #5	print	same
+sg-1976-chunping-0066	sg-1976-chunping	chunping-table-4	66	54	character	f-u2da59			print	same
+sg-1976-chunping-0067	sg-1976-chunping	chunping-table-4	67	55	character	f-u827b			print	same
+sg-1976-chunping-0068	sg-1976-chunping	chunping-table-4	68	56	character	f-sg-l2-10-di		L2/26-014 #10	print	same
+sg-1976-chunping-0069	sg-1976-chunping	chunping-table-4	69	57	character	f-sg-l2-02-dian		L2/26-014 #2	print	same
+sg-1976-chunping-0070	sg-1976-chunping	chunping-table-4	70	58	character	f-sg-l2-03-hei		L2/26-014 #3	print	same
+sg-1976-chunping-0071	sg-1976-chunping	chunping-table-4	71	59	character	f-u9092		原表注「康熙·1196」	print	same
+sg-1976-chunping-0072	sg-1976-chunping	chunping-table-4	72	60	character	f-u8086		左旁简化手写形	print	same
+sg-1976-chunping-0073	sg-1976-chunping	chunping-table-4	73	61	character	f-u31f5a			print	same
+sg-1976-chunping-0074	sg-1976-chunping	chunping-table-4	74	62	character	f-sg1969-tuan-1st		L2/26-014 #14	print	same
+sg-1976-chunping-0075	sg-1976-chunping	chunping-table-4	75	63	character	f-sg1969-lian		L2/26-014 #33	print	same
+sg-1976-chunping-0076	sg-1976-chunping	chunping-table-4	76	64	character	f-u5968		原表作「奨°」	print	same
+sg-1976-chunping-0077	sg-1976-chunping	chunping-table-4	77	65	character	f-u8fbc		原表注「込，日本·右」	print	same
+sg-1976-chunping-0078	sg-1976-chunping	chunping-table-4	78	66	character	f-u91c8		原表注「日本·46右」	print	same
+sg-1976-chunping-0079	sg-1976-chunping	chunping-table-4	79	67	character	f-sg-cp-zheng			print	same
+sg-1976-chunping-0080	sg-1976-chunping	chunping-table-4	80	68	character	f-u3435			print	same
+sg-1976-chunping-0081	sg-1976-chunping	chunping-table-4	81	69	character	f-u5348		原表注「语文·217」	print	same
+sg-1976-chunping-0082	sg-1976-chunping	chunping-table-4	82	70	character	f-u21244		原表注「语文·136」	print	same
+sg-1976-chunping-0083	sg-1976-chunping	chunping-table-4	83	71	character	f-u6c52			print	same
+sg-1976-chunping-0084	sg-1976-chunping	chunping-table-4	84	72-1	character	f-sg-l2-43-gou		L2/26-014 #43、#45	print	same
+sg-1976-chunping-0085	sg-1976-chunping	chunping-table-4	85	72-2	character	f-sg-l2-45-gou		L2/26-014 #43、#45	print	same
+sg-1976-chunping-0086	sg-1976-chunping	chunping-table-4	86	73	character	f-u233e8		原表作「𣏨°」	print	same
+sg-1976-chunping-0087	sg-1976-chunping	chunping-table-4	87	74	character	f-u5e84			print	same
+sg-1976-chunping-0088	sg-1976-chunping	chunping-table-4	88	75	character	f-u5e84			print	same
+sg-1976-chunping-0089	sg-1976-chunping	chunping-table-4	89	76	character	f-sg-l2-18-qing		L2/26-014 #18（⿸广犬）	print	same
+sg-1976-chunping-0090	sg-1976-chunping	chunping-table-4	90	77	character	f-u6c17			print	same
+sg-1976-chunping-0091	sg-1976-chunping	chunping-table-4	91	78	character	f-u2d64f		原表作「𭙏°」	print	same
+sg-1976-chunping-0092	sg-1976-chunping	chunping-table-4	92	79	character	f-sg-l2-48-zhe		L2/26-014 #48	print	same
+sg-1976-chunping-0093	sg-1976-chunping	chunping-table-4	93	80	character	f-u2d4de			print	same
+sg-1976-chunping-0094	sg-1976-chunping	chunping-table-4	94	81	character	f-sg-l2-22-xi		L2/26-014 #22	print	same
+sg-1976-chunping-0095	sg-1976-chunping	chunping-table-4	95	82	character	f-u767e		原表正体列「面（䩂、麵、麪）」，注「语文·5」	print	same
+sg-1976-chunping-0096	sg-1976-chunping	chunping-table-4	96	83	character	f-u663c			print	same
+sg-1976-chunping-0097	sg-1976-chunping	chunping-table-4	97	84	character	f-u9963		原表作「饣°」	print	same
+sg-1976-chunping-0098	sg-1976-chunping	chunping-table-4	98	85	character	f-sg-cp-yan			print	same
+sg-1976-chunping-0099	sg-1976-chunping	chunping-table-4	99	86	character	f-u56f2		原表注「日本·53左」	print	same
+sg-1976-chunping-0100	sg-1976-chunping	chunping-table-4	100	87	character	f-u7d75		原表注「日本·22左」	print	same
+sg-1976-chunping-0101	sg-1976-chunping	chunping-table-4	101	88	character	f-sg-l2-30-jie		L2/26-014 #30	print	same
+sg-1976-chunping-0102	sg-1976-chunping	chunping-table-4	102	89	character	f-u83c5		原表注「△(194)」	print	same
+sg-1976-chunping-0103	sg-1976-chunping	chunping-table-4	103	90	character	f-u83a6		原表注「康熙·963」	print	same
+sg-1976-chunping-0104	sg-1976-chunping	chunping-table-4	104	91	character	f-u25b25		原表注「康熙·970」	print	same
+sg-1976-chunping-0105	sg-1976-chunping	chunping-table-4	105	92	character	f-u5bf9			print	same
+sg-1976-chunping-0106	sg-1976-chunping	chunping-table-4	106	93	character	f-u2b209		原表作「𫈉°」	print	same
+sg-1976-chunping-0107	sg-1976-chunping	chunping-table-4	107	94-1	character	f-u2b9c7			print	same
+sg-1976-chunping-0108	sg-1976-chunping	chunping-table-4	108	94-2	character	f-u4e47			print	same
+sg-1976-chunping-0109	sg-1976-chunping	chunping-table-4	109	95	character	f-u6274		原表注「康熙·347」	print	same
+sg-1976-chunping-0110	sg-1976-chunping	chunping-table-4	110	96	character	f-u8f70			print	same
+sg-1976-chunping-0111	sg-1976-chunping	chunping-table-4	111	97	character	f-sg-l2-54-yuan		L2/26-014 #54	print	same
+sg-1976-chunping-0112	sg-1976-chunping	chunping-table-4	112	98	character	f-sg-l2-08-xiang		L2/26-014 #8	print	same
+sg-1976-chunping-0113	sg-1976-chunping	chunping-table-4	113	99	character	f-u390f		原表注「康熙·308」	print	same
+sg-1976-chunping-0114	sg-1976-chunping	chunping-table-4	114	100	character	f-sg-l2-41-hu		L2/26-014 #41	print	same
+sg-1976-chunping-0115	sg-1976-chunping	chunping-table-4	115	101	character	f-u5e83		原表注「汉语·82、84、85、88」	print	same
+sg-1976-chunping-0116	sg-1976-chunping	chunping-table-4	116	102	character	f-sg-cp-shen		原表注「康熙·74」	print	same
+sg-1976-chunping-0117	sg-1976-chunping	chunping-table-4	117	103	character	f-u6c8f		原表注「△(340)」	print	same
+sg-1976-chunping-0118	sg-1976-chunping	chunping-table-4	118	104	character	f-sg-l2-24-shu		L2/26-014 #24	print	same
+sg-1976-chunping-0119	sg-1976-chunping	chunping-table-4	119	105	character	f-u20120			print	same
+sg-1976-chunping-0120	sg-1976-chunping	chunping-table-4	120	106	character	f-sg-l2-39-wei		L2/26-014 #39	print	same
+sg-1976-chunping-0121	sg-1976-chunping	chunping-table-4	121	107	character	f-sg-l2-06-shi		L2/26-014 #6	print	same
+sg-1976-chunping-0122	sg-1976-chunping	chunping-table-4	122	108	character	f-u53e6		原表注「△(269)」	print	same
+sg-1982-xieshiya-0001	sg-1982-xieshiya	p112	1	p112-L1-1	character	f-u31685			print	same
+sg-1982-xieshiya-0002	sg-1982-xieshiya	p112	2	p112-L1-2	character	f-u31683			print	same
+sg-1982-xieshiya-0003	sg-1982-xieshiya	p112	3	p112-L2-1	character	f-u2b9c7			print	same
+sg-1982-xieshiya-0004	sg-1982-xieshiya	p112	4	p112-L2-2	character	f-u4e47			print	same
+sg-1982-xieshiya-0005	sg-1982-xieshiya	p112	5	p112-L3-1	character	f-u6b79			print	same
+sg-1982-xieshiya-0006	sg-1982-xieshiya	p112	6	p112-L3-2	character	f-u98e7			print	same
+sg-1982-xieshiya-0007	sg-1982-xieshiya	p112	7	p112-L4-1	character	f-u6001		第二形见L2/26-014 #21	print	same
+sg-1982-xieshiya-0008	sg-1982-xieshiya	p112	8	p112-L4-2	character	f-sg-l2-21-xiang		第二形见L2/26-014 #21	print	same
+sg-1982-xieshiya-0009	sg-1982-xieshiya	p112	9	p112-L5	character	f-u767e			print	same
+sg-1982-xieshiya-0010	sg-1982-xieshiya	p112	10	p112-L6	character	f-u3901			print	same
+sg-1982-xieshiya-0011	sg-1982-xieshiya	p112	11	p112-L7	character	f-sg-cp-xia			print	same
+sg-1982-xieshiya-0012	sg-1982-xieshiya	p112	12	p112-L8	character	f-u8295			print	same
+sg-1982-xieshiya-0013	sg-1982-xieshiya	p112	13	p112-L9	character	f-u2c027			print	same
+sg-1982-xieshiya-0014	sg-1982-xieshiya	p112	14	p112-L10	character	f-sg-cp-zui			print	same
+sg-1982-xieshiya-0015	sg-1982-xieshiya	p112	15	p112-L11	character	f-u30196			print	same
+sg-1982-xieshiya-0016	sg-1982-xieshiya	p112	16	p112-L12	character	f-sg-l2-20-yi		L2/26-014 #20	print	same
+sg-1982-xieshiya-0017	sg-1982-xieshiya	p112	17	p112-R1	character	f-u6274			print	same
+sg-1982-xieshiya-0018	sg-1982-xieshiya	p112	18	p112-R2	character	f-u390f			print	same
+sg-1982-xieshiya-0019	sg-1982-xieshiya	p112	19	p112-R3	character	f-u2849f			print	same
+sg-1982-xieshiya-0020	sg-1982-xieshiya	p112	20	p112-R4	character	f-sg-cp-zheng			print	same
+sg-1982-xieshiya-0021	sg-1982-xieshiya	p112	21	p112-R5	character	f-sg-l2-47-yu		L2/26-014 #47	print	same
+sg-1982-xieshiya-0022	sg-1982-xieshiya	p112	22	p112-R6	character	f-u2da59			print	same
+sg-1982-xieshiya-0023	sg-1982-xieshiya	p112	23	p112-R7	character	f-sg-l2-37-yao		L2/26-014 #37	print	same
+sg-1982-xieshiya-0024	sg-1982-xieshiya	p112	24	p112-R8	character	f-u6c52			print	same
+sg-1982-xieshiya-0025	sg-1982-xieshiya	p112	25	p112-R9	character	f-u4ec3			print	same
+sg-1982-xieshiya-0026	sg-1982-xieshiya	p112	26	p112-R10	character	f-sg-xs-zhan			print	same
+sg-1982-xieshiya-0027	sg-1982-xieshiya	p112	27	p112-R11	character	f-u2d026			print	same
+sg-1982-xieshiya-0028	sg-1982-xieshiya	p112	28	p112-R12	character	f-sg-l2-12-yan		L2/26-014 #12	print	same
+sg-1982-xieshiya-0029	sg-1982-xieshiya	p113	29	p113-L1	character	f-sg-l2-08-xiang		L2/26-014 #8	print	same
+sg-1982-xieshiya-0030	sg-1982-xieshiya	p113	30	p113-L2-1	character	f-sg-l2-25-ti		第一形见L2/26-014 #25	print	same
+sg-1982-xieshiya-0031	sg-1982-xieshiya	p113	31	p113-L2-2	character	f-sg-cp-ti2		第一形见L2/26-014 #25	print	same
+sg-1982-xieshiya-0032	sg-1982-xieshiya	p113	32	p113-L3-1	character	f-sg-l2-53-sui		第一形见L2/26-014 #53	print	same
+sg-1982-xieshiya-0033	sg-1982-xieshiya	p113	33	p113-L3-2	character	f-u9648		第一形见L2/26-014 #53	print	same
+sg-1982-xieshiya-0034	sg-1982-xieshiya	p113	34	p113-L4	character	f-u83a6			print	same
+sg-1982-xieshiya-0035	sg-1982-xieshiya	p113	35	p113-L5	character	f-u2b209			print	same
+sg-1982-xieshiya-0036	sg-1982-xieshiya	p113	36	p113-L6	character	f-sg-l2-43-gou		L2/26-014 #43	print	same
+sg-1982-xieshiya-0037	sg-1982-xieshiya	p113	37	p113-R1	character	f-u23c9f			print	same
+sg-1982-xieshiya-0038	sg-1982-xieshiya	p113	38	p113-R2	character	f-u8fbc			print	same
+sg-1982-xieshiya-0039	sg-1982-xieshiya	p113	39	p113-R3	character	f-u91c8			print	same
+sg-1982-xieshiya-0040	sg-1982-xieshiya	p113	40	p113-R4	character	f-sg-l2-11-xie		L2/26-014 #11	print	same
+sg-1982-xieshiya-0041	sg-1982-xieshiya	p113	41	p113-R5	character	f-sg-l2-52-jian		L2/26-014 #52	print	same
+sg-1982-xieshiya-0042	sg-1982-xieshiya	p113	42	p113-R6	character	f-sg-l2-31-zu		L2/26-014 #31	print	same
+sg-1982-xieshiya-0043	sg-1982-xieshiya	p371	43	p371-r01	character	f-u83a6			print	same
+sg-1982-xieshiya-0044	sg-1982-xieshiya	p371	44	p371-r02	character	f-sg-l2-08-xiang		L2/26-014 #8	print	same
+sg-1982-xieshiya-0045	sg-1982-xieshiya	p371	45	p371-r03	character	f-sg-l2-26-xiang		L2/26-014 #26	print	same
+sg-1982-xieshiya-0046	sg-1982-xieshiya	p371	46	p371-r04	character	f-u5b88			print	same
+sg-1982-xieshiya-0047	sg-1982-xieshiya	p371	47	p371-r05-1	character	f-u31685			print	same
+sg-1982-xieshiya-0048	sg-1982-xieshiya	p371	48	p371-r05-2	character	f-u31683			print	same
+sg-1982-xieshiya-0049	sg-1982-xieshiya	p371	49	p371-r06	character	f-u98e7			print	same
+sg-1982-xieshiya-0050	sg-1982-xieshiya	p371	50	p371-r07	character	f-sg-l2-20-yi		L2/26-014 #20	print	same
+sg-1982-xieshiya-0051	sg-1982-xieshiya	p371	51	p371-r08	character	f-u6c85			print	same
+sg-1982-xieshiya-0052	sg-1982-xieshiya	p371	52	p371-r09	character	f-sg-l2-28-zheng		L2/26-014 #28	print	same
+sg-1982-xieshiya-0053	sg-1982-xieshiya	p371	53	p371-r10	character	f-sg-l2-37-yao		L2/26-014 #37	print	same
+sg-1982-xieshiya-0054	sg-1982-xieshiya	p371	54	p371-r11	character	f-sg-l2-09-jian		L2/26-014 #9	print	same
+sg-1982-xieshiya-0055	sg-1982-xieshiya	p371	55	p371-r12	character	f-sg-l2-52-jian		L2/26-014 #52	print	same
+sg-1982-xieshiya-0056	sg-1982-xieshiya	p372	56	p372-r01	character	f-sg-l2-17-mo		L2/26-014 #17	print	same
+sg-1982-xieshiya-0057	sg-1982-xieshiya	p372	57	p372-r02	character	f-sg-l2-46-liu		L2/26-014 #46	print	same
+sg-1982-xieshiya-0058	sg-1982-xieshiya	p372	58	p372-r03	character	f-u3435			print	same
+sg-1982-xieshiya-0059	sg-1982-xieshiya	p372	59	p372-r04	character	f-u2c027			print	same
+sg-1982-xieshiya-0060	sg-1982-xieshiya	p372	60	p372-r05	character	f-u7bf0			print	same
+sg-1982-xieshiya-0061	sg-1982-xieshiya	p372	61	p372-r06-1	character	f-u9648		第二形见L2/26-014 #53	print	same
+sg-1982-xieshiya-0062	sg-1982-xieshiya	p372	62	p372-r06-2	character	f-sg-l2-53-sui		第二形见L2/26-014 #53	print	same
+sg-1982-xieshiya-0063	sg-1982-xieshiya	p372	63	p372-r07	character	f-sg-cp-zui			print	same
+sg-1982-xieshiya-0064	sg-1982-xieshiya	p372	64	p372-r08	character	f-u8295			print	same
+sg-1982-xieshiya-0065	sg-1982-xieshiya	p372	65	p372-r09	character	f-u6274			print	same
+sg-1982-xieshiya-0066	sg-1982-xieshiya	p372	66	p372-r10	character	f-u23c9f			print	same
+sg-1982-xieshiya-0067	sg-1982-xieshiya	p372	67	p372-r11-1	character	f-u6001		第二形见L2/26-014 #21	print	same
+sg-1982-xieshiya-0068	sg-1982-xieshiya	p372	68	p372-r11-2	character	f-sg-l2-21-xiang		第二形见L2/26-014 #21	print	same
+sg-1982-xieshiya-0069	sg-1982-xieshiya	p372	69	p372-r12	character	f-u3c22			print	same
+sg-1982-xieshiya-0070	sg-1982-xieshiya	p372	70	p372-r13	character	f-sg-l2-36-zu		L2/26-014 #36	print	same
+sg-1982-xieshiya-0071	sg-1982-xieshiya	p372	71	p372-r14	character	f-sg-cp-dai			print	same
+sg-1982-xieshiya-0072	sg-1982-xieshiya	p372	72	p372-r15	character	f-u8fbc			print	same
+my-1981-0001	my-1981	appendix-c	1	p52-huo	character	f-my1981-huo		马来西亚1981年《简化汉字总表》C表甲（异体字整理表）第52页作「⿰哥旡」（中国1955年《第一批异体字整理表》作「旤」），见L2/26-014 Fig. 1–2	print	same

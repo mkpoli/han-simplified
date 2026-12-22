@@ -2771,5 +2771,759 @@
       1600,
       2069
     ]
+  },
+  {
+    "image_key": "pages/da3429b658f03ad713a751b6cc2028edcfc289cef39932bbd2c2f2461b2490fe",
+    "edition": "sg-1969-moe-1969",
+    "page": 1,
+    "sha256": "e83df0525713718bb8af9455df8fb9d7ff2a09902f0f712e55fb89be67b1ea5b",
+    "width": 1820,
+    "height": 1150,
+    "widths": [
+      320,
+      1600,
+      1820
+    ]
+  },
+  {
+    "image_key": "pages/3293f7977b434f325a9ae73835850f85c817566d4dccbd1b3a2c5e6bdea82ea0",
+    "edition": "sg-1969-moe-1969",
+    "page": 2,
+    "sha256": "330d4cad7c028b2b487ba551503ddee0fe0253025d5033234c1bab1d543ebb30",
+    "width": 1820,
+    "height": 1150,
+    "widths": [
+      320,
+      1600,
+      1820
+    ]
+  },
+  {
+    "image_key": "pages/b5f4de15ab2a9b16784fc31a2030e3e29a763997a1410713167ed0b8d819ab0a",
+    "edition": "sg-1969-moe-1969",
+    "page": 3,
+    "sha256": "004092ac8dee2c41fd2860816cf34560a4fd22d10acae774f5aea76cab121ae1",
+    "width": 1820,
+    "height": 1150,
+    "widths": [
+      320,
+      1600,
+      1820
+    ]
+  },
+  {
+    "image_key": "pages/8b4326d8f3d32e1a7d19903bd9072b1fb01bf62f349b10b4df622d6ff54365f6",
+    "edition": "sg-1969-moe-1969",
+    "page": 4,
+    "sha256": "59e13cb655f688a3e3ac0795815a32f563506fcf92d0edf6952bfad623da030e",
+    "width": 1820,
+    "height": 1150,
+    "widths": [
+      320,
+      1600,
+      1820
+    ]
+  },
+  {
+    "image_key": "pages/8c643061a83d90fa04ef8115080a7f6adc4b5680ab64f2b2923478853eb6727c",
+    "edition": "sg-1969-moe-1969",
+    "page": 5,
+    "sha256": "62bba9a001a8e89067dd614c5750f43349ed8123433b33dca94be15d6789c60e",
+    "width": 1820,
+    "height": 1150,
+    "widths": [
+      320,
+      1600,
+      1820
+    ]
+  },
+  {
+    "image_key": "pages/c6d4f21b3ab5ac3989e7f9cb2bc148dd044e45a538d81577df7279b7ac0d9d87",
+    "edition": "sg-1969-moe-1969",
+    "page": 6,
+    "sha256": "539fae111fd90218cf366425da0886ef7d1e4a15183c18ae9c57a27d31b7bfa0",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/f7bda2d8ede2fc478d23057b3395a5f07291530805af7a6955d96e5023d01387",
+    "edition": "sg-1969-moe-1969",
+    "page": 7,
+    "sha256": "02c2878d59a6b6eaae9513abfc51b94a2daafc9cb4adc617a3c3170c53ce1667",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/2dab0bdf00f6c7194f203f5355d619c6135a52200370a5467cace366f4d0a381",
+    "edition": "sg-1969-moe-1969",
+    "page": 8,
+    "sha256": "2491bf6190e94e12b74afdf93150fac0bd46ff50d47a39f94082bc52ae80f093",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/20236f13ca6598c7a07f9c89b120e6b30385d9e4afc9c2a695f80d840680d3f7",
+    "edition": "sg-1969-moe-1969",
+    "page": 9,
+    "sha256": "cee21e25b342ab4f7d552351d2fbd0009273d95cd45bd7de36ba73f6b4fae4f4",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/ac637545903d29a6c8e411d2db809c43ae5e7022fdd6731134716e4fbe96748d",
+    "edition": "sg-1969-moe-1969",
+    "page": 10,
+    "sha256": "46b7230d38bf7f708f9039c1e79035686868e9d85a9fbcee255385b5afe5d47b",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/9dbd45774f63d80619f10a3d744ffdac4201d6a01582b239c23e8679bdf4a2a5",
+    "edition": "sg-1969-moe-1969",
+    "page": 11,
+    "sha256": "886378aaa2c5c2aa9fdeb7f4ecfe8cd6dd91cb1f2669277b2ec5972c2ba4e4bf",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/cab1c307cbf5c573fcfbb8f2d4595f3fed8456fba3d61e23dbdfef7cfc362c9f",
+    "edition": "sg-1969-moe-1969",
+    "page": 12,
+    "sha256": "9498f4be1aa7c8f58f023932b4d443aa5ba6e6233a37fae4c2ca8bba21ac5989",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/4ddad8f4c887390a26d514f5e9071232374a531b51bae68bd272dd45c983558c",
+    "edition": "sg-1969-moe-1969",
+    "page": 13,
+    "sha256": "b7b0b8708c9128f3c28c193749701503b14f0277d70a720ae7762e7a2a91433c",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/6023d4bfcbf58989acfa303a7c1f836f588ee1c7cf76b9f9f6e45c78d21048cb",
+    "edition": "sg-1969-moe-1969",
+    "page": 14,
+    "sha256": "962ada6c8372438b286106ac3885847f8735e3286d48822b3708b268eb3b057a",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/3e056bf52c30afa66768917f89722fc0861ecda02d096244efdd9166198da642",
+    "edition": "sg-1969-moe-1969",
+    "page": 15,
+    "sha256": "80c594732f15e7a5bf8db225cb23c31495fbe7db0f48977f9a1f6995ceed9e84",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/e0c499be054a08afae7260a39e519f1198a2e71c917b9b0b03c661ff9850ba35",
+    "edition": "sg-1969-moe-1969",
+    "page": 16,
+    "sha256": "49b016f05fe2452ec27594313b5bd6d2a7606348bb8a67fa35b8a7f161fb7f2b",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/ffdf60940c28c1bd8a1000fd768df6e67e243bac9dff02baf9994ee06d52fe51",
+    "edition": "sg-1969-moe-1969",
+    "page": 17,
+    "sha256": "574eb726d7777a87e8dc90e5ffda7fb21794e51e44c120c9fa801799f5cf82cd",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/2a6796de036778bca6ed844f37d8ae37bb150f15bf038e3ed4331a262914818c",
+    "edition": "sg-1969-moe-1969",
+    "page": 18,
+    "sha256": "fa893218125025ab61538a3f9a934d896e055e5bec5c9bfb5586214dfd568007",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/37c42a96875b6f3d0ef9815079d28f9ab2cecea5879064ba8d1dc8b6752c90a0",
+    "edition": "sg-1969-moe-1969",
+    "page": 19,
+    "sha256": "7bee9233c1d2efad46c0b14ebff6d94e09a1d053894e544a937296009ffd524b",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/5119d98e51fe7e9ce8297e3c414438be474887ce2a61f2d3c62b41531deae899",
+    "edition": "sg-1969-moe-1969",
+    "page": 20,
+    "sha256": "9db5809df109b88472bfde56d616a3b1ebd3330366caf3f03d60d60ccbfa08f3",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/506629c60baf61cff040e93bec6b912ea3301dcf225a6586e39c7d93565266d6",
+    "edition": "sg-1969-moe-1969",
+    "page": 21,
+    "sha256": "775d340f9a30a31f9c633a48dac422022b8d1f409fe1a1f24d83da66876543ef",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/ce8cd8c11471ea1a4e63428955dabdb03b5223772c93ccee73413aa466b0ea25",
+    "edition": "sg-1969-moe-1969",
+    "page": 22,
+    "sha256": "ab623c9471780efe25b6278f64da08a6647a10e93528a7a1dafd4963c9cd8998",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/18d00f1323a5a28388ee047a1fe50c392ab0d2c940660c4bc8cfabd5d6b4eefa",
+    "edition": "sg-1969-moe-1969",
+    "page": 23,
+    "sha256": "8698b5153d0bf7b1e282fd5015c70cc415af73e3d505e25df13f01bcc071da04",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/387f7c74362b68016e6850f4ea6dc0e764f396f12fe3a951577cf42b0195f6f0",
+    "edition": "sg-1969-moe-1969",
+    "page": 24,
+    "sha256": "8498cba00f8e9e1b3432d954a306bcf892bf02dc3e28f4a0ac45b4253d888298",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/bcda230ec232e73fa6af8add7e2a42ff634173914f066662db3e437634918586",
+    "edition": "sg-1969-moe-1969",
+    "page": 25,
+    "sha256": "e94c4d5a8eedff7ee5a070ba6e6863abb0d4d3f58587d5a6feefd3ec0c769598",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/af8e1e98c6c7a5ba38794f6be634b1bd4b60f9038d52f304d0ba916cafcbefee",
+    "edition": "sg-1969-moe-1969",
+    "page": 26,
+    "sha256": "a551e41bbf180c6dfb234a11d3df963b639d2eaa0a10d611305dfbb54e49e653",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/7f200647ae555f7b1d0f5b10909feb5ed81e8c03950b797bfa1f1533c5259d8a",
+    "edition": "sg-1969-moe-1969",
+    "page": 27,
+    "sha256": "83307537349c4fc18777e1fd032e65dff8c579da0026a158e39c203c4310febc",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/36412007f7d5ac7c7c37cc148ae9561efb6a462c26614423193d908e8cd71805",
+    "edition": "sg-1969-moe-1969",
+    "page": 28,
+    "sha256": "ec94dc47020a7c5588455eb0dbb71d137e5f6ad4d6135c2f7732bd76adae5964",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/da032696f2f09c106448a7cc4e34ae4906a1f7aa0e435173c11ef1866ccc3d0f",
+    "edition": "sg-1969-moe-1969",
+    "page": 29,
+    "sha256": "26d4b85df47049ffa477829c164810bf840952bebdc6b3b2b166d454a068ddb0",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/1fbd3ca4aeae9a2a14752c4ce61121446eba3b7e2d272c69819cb51e9fc51ab3",
+    "edition": "sg-1969-moe-1969",
+    "page": 30,
+    "sha256": "6cbc06acb7690acef51de28f892b17f57010bda0d0385168c5bef09322c02391",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/4b7ae3778b8d6f8e934b4900dfce7ee3e7cb4cc617e71f08a97157c1c1815f00",
+    "edition": "sg-1969-moe-1969",
+    "page": 31,
+    "sha256": "d65ec48df075a760d02de228255141b43b672cd8a9ac6cbee2e54194e47e99f9",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/0f7cda4480140312de6892fe2d23043f7e086236783664a47686653ceccf649f",
+    "edition": "sg-1969-moe-1969",
+    "page": 32,
+    "sha256": "19cf5b442afc08c07aeee188c9f243812c70b154d6f6e283e5246008f67ba0e2",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/dcb680f98063c62d4e4e8e0a1c2ea2e913a035017ea44fa38c94969dde84a6a8",
+    "edition": "sg-1969-moe-1969",
+    "page": 33,
+    "sha256": "7925eb88c68aee008244be643b480e9188e062ec916b80ad5a5d7bfe74e5c53a",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/0c7bab3c955e3160aab4e17d864dbc343b8ecb39592de8b83d6f936fa44102ce",
+    "edition": "sg-1969-moe-1969",
+    "page": 34,
+    "sha256": "4758b1029923bdc88196851d60c9ceca7bb68463fd79584bf7639f7bc10046c8",
+    "width": 900,
+    "height": 1120,
+    "widths": [
+      320,
+      1600,
+      900
+    ]
+  },
+  {
+    "image_key": "pages/868a0355291a72a814d6b8c51a774accc6f2aadda29ef3c08944832a727a08e2",
+    "edition": "sg-1969-l2-26014",
+    "page": 1,
+    "sha256": "3007ccbb823497f4a6f6956db7fdb8b5293fd612fcde236a1b11f34ff7f51ff2",
+    "width": 713,
+    "height": 936,
+    "widths": [
+      320,
+      1600,
+      713
+    ]
+  },
+  {
+    "image_key": "pages/5ec8cd782316aa39f5fd03fea337084155e92b567f6448817e5e93fec1e69697",
+    "edition": "sg-1969-l2-26014",
+    "page": 2,
+    "sha256": "da2bf543dce6d55564941079fce9a28b3a54120fc811254d7b892c46eba282ec",
+    "width": 674,
+    "height": 930,
+    "widths": [
+      320,
+      1600,
+      674
+    ]
+  },
+  {
+    "image_key": "pages/83017b4d5ac5bfa040ce565709e65d65baa871042b20418bc055976c7cfa7c34",
+    "edition": "sg-1969-l2-26014",
+    "page": 3,
+    "sha256": "569f6d634168dc5ef0807f21c680da924f89ad255af130135db54d8c0684d0cd",
+    "width": 707,
+    "height": 930,
+    "widths": [
+      320,
+      1600,
+      707
+    ]
+  },
+  {
+    "image_key": "pages/317d644f43d106d96908e0d25274e1198b7b5deae23fba6fddb4690bbfc63ec7",
+    "edition": "sg-1969-l2-26014",
+    "page": 4,
+    "sha256": "96c74174f8226b4871a80506e81ab57004aa02a2be93fa500becaada994e4cda",
+    "width": 712,
+    "height": 931,
+    "widths": [
+      320,
+      1600,
+      712
+    ]
+  },
+  {
+    "image_key": "pages/c70ced2a807df41ea8491c64431054a4b5d51afd211c6e1f4b37708f59ecd729",
+    "edition": "sg-1969-l2-26014",
+    "page": 5,
+    "sha256": "6656ae2ff201444525cbd518f535267bc0b34359917da363911336583ae82e72",
+    "width": 695,
+    "height": 930,
+    "widths": [
+      320,
+      1600,
+      695
+    ]
+  },
+  {
+    "image_key": "pages/ce5efb8000754ec08450d60ddf6810889b8f15838582f8a0e66722d4beee4e92",
+    "edition": "sg-1969-l2-26014",
+    "page": 6,
+    "sha256": "1610476e4581a87c65c548818fa5eda7296554fda5c3ab81c1fd5bf3168edc8b",
+    "width": 705,
+    "height": 930,
+    "widths": [
+      320,
+      1600,
+      705
+    ]
+  },
+  {
+    "image_key": "pages/9de54ce39d784d113376cd79b70928d093887353d91d649c5b9ceb0dfe0ebdf3",
+    "edition": "sg-1969-l2-26014",
+    "page": 7,
+    "sha256": "4f6dd3e0b9a420a4b6c582618f8ac023612db100ca31a117e237c048c23ce8ec",
+    "width": 689,
+    "height": 931,
+    "widths": [
+      320,
+      1600,
+      689
+    ]
+  },
+  {
+    "image_key": "pages/c57af12d106a66cbdcc806c265ff7caa799f60eead504cc9e26816aa8fdcde3b",
+    "edition": "sg-1969-l2-26014",
+    "page": 8,
+    "sha256": "8cd76d1c516118d29a08bc1a83c960b180e87fc76efc2dc4090185eddd912e7d",
+    "width": 637,
+    "height": 931,
+    "widths": [
+      320,
+      1600,
+      637
+    ]
+  },
+  {
+    "image_key": "pages/46380a5a4e1b8d6f2ba7d69929a6361c1c2fa6c0d64fc824f400be0a2c08247b",
+    "edition": "sg-1969-l2-26014",
+    "page": 9,
+    "sha256": "eefeb5fbcf973224336eb1aa3640364b9ceb73cbc17f8ded3af3d07583eee01a",
+    "width": 711,
+    "height": 930,
+    "widths": [
+      320,
+      1600,
+      711
+    ]
+  },
+  {
+    "image_key": "pages/a569bca0edd75e0b43efadbfae487a5432e1a21e09255c1caae2dc6c8a5d2155",
+    "edition": "sg-1969-l2-26014",
+    "page": 10,
+    "sha256": "a893f7d51d9f6b0e99c7d5d0bd709bdbc558214c70ed31859f2f8454a2354708",
+    "width": 728,
+    "height": 930,
+    "widths": [
+      320,
+      1600,
+      728
+    ]
+  },
+  {
+    "image_key": "pages/022184c82debdd23822a531299f10c612b88b6f0f50c2d502abf07e989ded2e1",
+    "edition": "sg-1969-l2-26014",
+    "page": 11,
+    "sha256": "84684728fb153fcaa5ed6b757a3ced49963b862af8b8c76f247e410baaa4cb7f",
+    "width": 1268,
+    "height": 1541,
+    "widths": [
+      320,
+      1600,
+      1268
+    ]
+  },
+  {
+    "image_key": "pages/f50457e9c524049baeeca4d1e1a273fb9dc9fa669e38e3ae01c2821c42c2aff4",
+    "edition": "sg-1976-chunping-1976",
+    "page": 1,
+    "sha256": "37734c6e43620caffabec058b1c9518d4c2f3748bbfba5c8edb8332dc7144c09",
+    "width": 1269,
+    "height": 1716,
+    "widths": [
+      320,
+      1600,
+      1269
+    ]
+  },
+  {
+    "image_key": "pages/d005c65cfa6dca03c18e7bfcefac546d6bcd6ec7abf6dac6e88859e409496b60",
+    "edition": "sg-1976-chunping-1976",
+    "page": 2,
+    "sha256": "af45b9c0122764614145633c07fa8d4f12a4ef04d356025ece62e6a19d460b9d",
+    "width": 865,
+    "height": 1124,
+    "widths": [
+      320,
+      1600,
+      865
+    ]
+  },
+  {
+    "image_key": "pages/cc408efc05116b1c80793f002576be185c4fae0c3f3e06c2d1f5c6259f649e58",
+    "edition": "sg-1976-chunping-1976",
+    "page": 3,
+    "sha256": "c0858b20bdf59d6118e1d21d5a594f6895dfce4a2e7aef8c64d5aaf6d23ec542",
+    "width": 1269,
+    "height": 1681,
+    "widths": [
+      320,
+      1600,
+      1269
+    ]
+  },
+  {
+    "image_key": "pages/014ba2d8b6df1b5965a83e33cef13eda9791fd60f9256a768f24e6a46352c88b",
+    "edition": "sg-1976-chunping-1976",
+    "page": 4,
+    "sha256": "8b22f2d55fe6b72a9e04da2022a7924592595ebd8cff3a6c8e4c42d51b86121b",
+    "width": 1270,
+    "height": 1715,
+    "widths": [
+      320,
+      1600,
+      1270
+    ]
+  },
+  {
+    "image_key": "pages/37a1e6bbe414a9232563e73828061fe37fde70ef0abf5c8db6005c0c0be5910d",
+    "edition": "sg-1976-chunping-1976",
+    "page": 5,
+    "sha256": "db24ec86e1d7d0216b5ba20a26ecd3cf73acf8e1fd5c837d95db881c7c283ac5",
+    "width": 1268,
+    "height": 1602,
+    "widths": [
+      320,
+      1600,
+      1268
+    ]
+  },
+  {
+    "image_key": "pages/b5b93892628a7e1f8295381f3c58efd6205d184647d2647fd0e5a64399d5772d",
+    "edition": "sg-1976-chunping-1976",
+    "page": 6,
+    "sha256": "32451d0dbc6ad8e076610a916f5107d765431c31508a740125f5101b6eed9bf7",
+    "width": 1270,
+    "height": 1607,
+    "widths": [
+      320,
+      1600,
+      1270
+    ]
+  },
+  {
+    "image_key": "pages/bc2a383454bfb1a0e64fbc55bae8a755addca37769aed1c3b53df0a40bdbb9e7",
+    "edition": "sg-1976-chunping-1976",
+    "page": 7,
+    "sha256": "71bdb6419b59bb73320f24f06375f719fdd3a71ef62d4c05658bbff4544d3669",
+    "width": 1270,
+    "height": 992,
+    "widths": [
+      320,
+      1600,
+      1270
+    ]
+  },
+  {
+    "image_key": "pages/d3cc158884e618a7927b8d0984bd6a133562fc0d43bcc3819eea3a2e5e43589d",
+    "edition": "sg-1982-xieshiya-1982",
+    "page": 1,
+    "sha256": "ff55cb3bd4ae79f5fdf7839b25a7c65129528e3bbd76874086c007b5e670bf76",
+    "width": 1268,
+    "height": 1915,
+    "widths": [
+      320,
+      1600,
+      1268
+    ]
+  },
+  {
+    "image_key": "pages/cf801be829532958bb2207b54ddd3684f197160454b4fded63f7d97d2fef2097",
+    "edition": "sg-1982-xieshiya-1982",
+    "page": 2,
+    "sha256": "186d297837680481d3641a8c9be14daa805aaa7998ddc70748b9bbc1e2ca7ef1",
+    "width": 1269,
+    "height": 1944,
+    "widths": [
+      320,
+      1600,
+      1269
+    ]
+  },
+  {
+    "image_key": "pages/0ece86effe7ac2dd909fe7113a462d2b7df49c31d91c3d5adedbad01848a0689",
+    "edition": "sg-1982-xieshiya-1982",
+    "page": 3,
+    "sha256": "8cc7d2860a679f46853bea06a4a950aa3613cc0c77bd5107d1d9217e6079819e",
+    "width": 1268,
+    "height": 2020,
+    "widths": [
+      320,
+      1600,
+      1268
+    ]
+  },
+  {
+    "image_key": "pages/56ae64d23685029f378ef3f1d3d0fdc8c24aa1f4e5973cd06575b317ac198626",
+    "edition": "sg-1982-xieshiya-1982",
+    "page": 4,
+    "sha256": "640ea6b2c0c70afd9bcf884123f1eac1c72bbd7b8e49903b82aabcf6d0bb846b",
+    "width": 1269,
+    "height": 2002,
+    "widths": [
+      320,
+      1600,
+      1269
+    ]
+  },
+  {
+    "image_key": "pages/40bf5c5c7d10a569c1cd44ffe462ecb32283e8ac9d535a77b6eb9e031d11acea",
+    "edition": "my-1981-l2-26014",
+    "page": 1,
+    "sha256": "713dfa712acf487607f4ffdb9d3f8a8a2f78504b265cf0de6d82b95b213a3664",
+    "width": 852,
+    "height": 615,
+    "widths": [
+      320,
+      1600,
+      852
+    ]
+  },
+  {
+    "image_key": "pages/cb138af04ea6c7057a2b9165c3ae8369b53ec8f9a1b45168f53e911ed4f19567",
+    "edition": "my-1981-l2-26014",
+    "page": 2,
+    "sha256": "73d4335b4647d59e82f76fbfc799f9e0c2e3f865757faff6a84e594bee7cc038",
+    "width": 774,
+    "height": 1086,
+    "widths": [
+      320,
+      1600,
+      774
+    ]
   }
 ]

@@ -9,14 +9,14 @@ import {
 import { schemeLang } from './schema'
 
 describe('schemes index helpers', () => {
-  test('contains all 38 schemes grouped across five countries', () => {
-    expect(SCHEMES.length).toBe(38)
+  test('contains all 40 schemes grouped across five countries', () => {
+    expect(SCHEMES.length).toBe(40)
     const groups = groupSchemesByCountry(SCHEMES)
     expect(groups.map((g) => [g.country, g.schemes.length])).toEqual([
       ['cn', 21],
       ['jp', 11],
       ['kr', 2],
-      ['sg', 3],
+      ['sg', 5],
       ['my', 1],
     ])
   })
@@ -29,12 +29,13 @@ describe('schemes index helpers', () => {
   })
 
   test('filters by country and state', () => {
-    expect(filterSchemes(SCHEMES, { country: 'sg' }).length).toBe(3)
+    expect(filterSchemes(SCHEMES, { country: 'sg' }).length).toBe(5)
     const checked = filterSchemes(SCHEMES, { state: 'checked' })
     const transcribed = filterSchemes(SCHEMES, { state: 'transcribed' })
     const listed = filterSchemes(SCHEMES, { state: 'listed' })
     expect(checked.some((s) => s.id === 'cn-1977')).toBe(true)
-    expect(checked.length + transcribed.length + listed.length).toBe(38)
+    expect(checked.some((s) => s.id === 'sg-1969')).toBe(true)
+    expect(checked.length + transcribed.length + listed.length).toBe(40)
   })
 
   test('picks regional lang tags for each scheme', () => {

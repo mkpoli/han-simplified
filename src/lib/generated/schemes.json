@@ -61,7 +61,9 @@
     "body": "論語半月刊（第64期）",
     "adopted_on": "1935-05-01",
     "withdrawn_on": "",
-    "replaces": [],
+    "replaces": [
+      "cn-1934-lunyu-1"
+    ],
     "state": "checked"
   },
   {
@@ -499,5 +501,31 @@
     "withdrawn_on": "",
     "replaces": [],
     "state": "listed"
+  },
+  {
+    "id": "cn-1934-chenguangyao-900",
+    "country": "cn",
+    "year": 1934,
+    "title": "簡字九百個",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "陳光堯（《論語》半月刊第34期）",
+    "adopted_on": "1934-02-01",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "listed"
+  },
+  {
+    "id": "cn-1934-lunyu-1",
+    "country": "cn",
+    "year": 1934,
+    "title": "論語第一批簡字廿六個",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "論語半月刊（第55期）",
+    "adopted_on": "1934-12-16",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "checked"
   }
 ]

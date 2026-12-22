@@ -1,6 +1,7 @@
 <script lang="ts">
   import { goto, replaceState } from '$app/navigation'
   import { tick } from 'svelte'
+  import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import ZoomablePicture from '$lib/components/ZoomablePicture.svelte'
   import { sectionLabel } from '$lib/data/forms'
   import { schemeLang, type SightingRow } from '$lib/data/schema'
@@ -363,7 +364,7 @@
                                 {#if b.rendered.isEncoded}
                                   {b.rendered.text}
                                 {:else if b.rendered.ids}
-                                  <span class="ids-text">{b.rendered.ids}</span>
+                                  <IdsGlyph ids={b.rendered.ids} size={26} />
                                 {:else}
                                   <span class="photo-tag">{t('book.unencoded')}</span>
                                 {/if}
@@ -375,7 +376,7 @@
                             {#if item.formRendered.isEncoded}
                               <span class="han-glyph is-form">{item.formRendered.text}</span>
                             {:else if item.formRendered.ids}
-                              <span class="ids-text">{item.formRendered.ids}</span>
+                              <IdsGlyph ids={item.formRendered.ids} size={26} />
                             {:else}
                               <span class="photo-tag">{t('book.unencoded')}</span>
                             {/if}

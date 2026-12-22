@@ -1,5 +1,6 @@
 <script lang="ts">
   import GlyphCrop from '$lib/components/GlyphCrop.svelte'
+  import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import { sectionLabel } from '$lib/data/forms'
   import { schemeLang, type SchemeRow, type SchemeState } from '$lib/data/schema'
   import { href, t } from '$lib/t'
@@ -64,7 +65,7 @@
           <a class="glyph-link" href={charHref(data.rendered.text)}>{data.rendered.text}</a>
         </h1>
       {:else if data.rendered.ids}
-        <h1 class="form-ids-title">{data.rendered.ids}</h1>
+        <h1 class="form-ids-title"><IdsGlyph ids={data.rendered.ids} size={52} /></h1>
       {:else}
         <h1 class="form-id-title mono">{data.formId}</h1>
       {/if}
@@ -152,9 +153,13 @@
                               >
                                 {base.rendered.text}
                               </a>
+                            {:else if base.rendered.ids}
+                              <a class="form-link form-ids" href={formHref(base.formId)}>
+                                <IdsGlyph ids={base.rendered.ids} size={24} />
+                              </a>
                             {:else}
                               <a class="form-link form-ids" href={formHref(base.formId)}>
-                                {base.rendered.ids || base.formId}
+                                {base.formId}
                               </a>
                             {/if}
                           {/each}
@@ -168,9 +173,13 @@
                           >
                             {item.formRendered.text}
                           </a>
+                        {:else if item.formRendered.ids}
+                          <a class="form-link form-ids" href={formHref(item.entry.form)}>
+                            <IdsGlyph ids={item.formRendered.ids} size={28} />
+                          </a>
                         {:else}
                           <a class="form-link form-ids" href={formHref(item.entry.form)}>
-                            {item.formRendered.ids || t('book.unencoded')}
+                            {t('book.unencoded')}
                           </a>
                         {/if}
                       {/if}

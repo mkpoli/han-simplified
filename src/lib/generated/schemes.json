@@ -1,5 +1,31 @@
 [
   {
+    "id": "cn-1931-xuzemin",
+    "country": "cn",
+    "year": 1931,
+    "title": "常用簡字研究",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "徐則敏（國立中央大學教育學院）",
+    "adopted_on": "1931",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "listed"
+  },
+  {
+    "id": "cn-1933-quyuan",
+    "country": "cn",
+    "year": 1933,
+    "title": "俗字方案",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "曲元（《論語》半月刊第31期）",
+    "adopted_on": "1933-12-16",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "checked"
+  },
+  {
     "id": "cn-1934",
     "country": "cn",
     "year": 1934,
@@ -8,6 +34,19 @@
     "coverage": "diff",
     "body": "上海文化界",
     "adopted_on": "1935-02-24",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "checked"
+  },
+  {
+    "id": "cn-1935-lunyu-4",
+    "country": "cn",
+    "year": 1935,
+    "title": "論語第四批簡筆字卅個",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "論語半月刊（第67期）",
+    "adopted_on": "1935-06-16",
     "withdrawn_on": "",
     "replaces": [],
     "state": "checked"

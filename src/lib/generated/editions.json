@@ -142,5 +142,29 @@
     "retrieved_on": "2026-12-21",
     "sha256": "13cccf6cc82c820df33aa5fd0c01b1085c80b11fd5ef57b03156d834b563f37e",
     "note": "53-page colour scan of Xu Zemin's 1935 monograph on learning simplified characters"
+  },
+  {
+    "id": "cn-1934-chenguangyao-900-1934",
+    "scheme": "cn-1934-chenguangyao-900",
+    "title": "簡字九百個（《論語》半月刊第34期）",
+    "imprint": "《論語》半月刊第34期，1934年2月1日，pp. 512–515",
+    "holder": "Local scan copy",
+    "source_url": "",
+    "supplied_by": "渚",
+    "retrieved_on": "2026-12-22",
+    "sha256": "8a071a4abf55c840e12c0d32b8f09ba4535769b48a4be47b99d7421bddfb2e8b",
+    "note": "Bilevel scan, 4 pages (pp. 512–515): preface & 說明六條 (p. 512), handwritten 900-character table grouped by stroke count (pp. 513–514), 縮詞舉例 and 89 footnotes (pp. 514–515)"
+  },
+  {
+    "id": "cn-1934-lunyu-1-1934",
+    "scheme": "cn-1934-lunyu-1",
+    "title": "啓事（《論語》半月刊第55期）",
+    "imprint": "《論語》半月刊第55期，1934年12月16日，p. 317",
+    "holder": "Local scan copy",
+    "source_url": "",
+    "supplied_by": "渚",
+    "retrieved_on": "2026-12-22",
+    "sha256": "653c4f5f0dd3d715168eabdf1d38490e115a0614fa2500fa791ed2530cb3852c",
+    "note": "Bilevel scan, 1 page (p. 317); boxed notice announcing the first batch of 26 simplified characters"
   }
 ]

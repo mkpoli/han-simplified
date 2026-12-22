@@ -9,11 +9,11 @@ import {
 import { schemeLang } from './schema'
 
 describe('schemes index helpers', () => {
-  test('contains all 36 schemes grouped across five countries', () => {
-    expect(SCHEMES.length).toBe(36)
+  test('contains all 38 schemes grouped across five countries', () => {
+    expect(SCHEMES.length).toBe(38)
     const groups = groupSchemesByCountry(SCHEMES)
     expect(groups.map((g) => [g.country, g.schemes.length])).toEqual([
-      ['cn', 19],
+      ['cn', 21],
       ['jp', 11],
       ['kr', 2],
       ['sg', 3],
@@ -34,7 +34,7 @@ describe('schemes index helpers', () => {
     const transcribed = filterSchemes(SCHEMES, { state: 'transcribed' })
     const listed = filterSchemes(SCHEMES, { state: 'listed' })
     expect(checked.some((s) => s.id === 'cn-1977')).toBe(true)
-    expect(checked.length + transcribed.length + listed.length).toBe(36)
+    expect(checked.length + transcribed.length + listed.length).toBe(38)
   })
 
   test('picks regional lang tags for each scheme', () => {

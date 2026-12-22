@@ -206,5 +206,13 @@
     "printed": 106,
     "counted": 106,
     "note": "Verified on p. 794 of 論語半月刊第64期 (1935-05-01): 第一批 26 + 第二批 25 + 第三批 30 + 通行鉛字 25 = 106 entries."
+  },
+  {
+    "scheme": "cn-1934-lunyu-1",
+    "section": "",
+    "metric": "entries",
+    "printed": 26,
+    "counted": 26,
+    "note": "啓事稱「从本期起，本刊用簡字廿六亇」，實列26組（含興→㒷、個→亇），逐字核對第55期第317頁原刊。"
   }
 ]

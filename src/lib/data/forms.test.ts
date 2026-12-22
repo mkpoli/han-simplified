@@ -246,4 +246,18 @@ describe('cn-1977 dataset integrity', () => {
     expect(xuzemin?.state).toBe('listed')
     expect(dataset.pages.filter((p) => p.edition === 'cn-1935-xuzemin-1935').length).toBe(53)
   })
+
+  it('validates cn-1934-lunyu-1 (26 entries, 52 sightings) and cn-1934-chenguangyao-900 (4 pages)', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    const lunyu1 = dataset.schemes.find((s) => s.id === 'cn-1934-lunyu-1')
+    expect(lunyu1?.state).toBe('checked')
+    expect(dataset.entries.filter((e) => e.scheme === 'cn-1934-lunyu-1').length).toBe(26)
+    expect(dataset.sightings.filter((s) => s.edition === 'cn-1934-lunyu-1-1934').length).toBe(52)
+
+    const chen = dataset.schemes.find((s) => s.id === 'cn-1934-chenguangyao-900')
+    expect(chen?.state).toBe('listed')
+    expect(dataset.pages.filter((p) => p.edition === 'cn-1934-chenguangyao-900-1934').length).toBe(4)
+  })
 })

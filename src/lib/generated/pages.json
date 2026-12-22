@@ -2297,5 +2297,60 @@
     "width": 771,
     "height": 1101,
     "image_key": "pages/805401a04a7bdfd65d5b07875522789ceb61d29a56a88f5a1eb2152d33db8183"
+  },
+  {
+    "edition": "cn-1934-lunyu-1-1934",
+    "seq": 1,
+    "printed_label": "317",
+    "side": "full",
+    "raw_sha256": "8560e5cb6c6d53de0791c0e74c509282c109ee1dd352eb2e5b0593cbfbd6b385",
+    "transform": "none",
+    "width": 2167,
+    "height": 2950,
+    "image_key": "pages/8560e5cb6c6d53de0791c0e74c509282c109ee1dd352eb2e5b0593cbfbd6b385"
+  },
+  {
+    "edition": "cn-1934-chenguangyao-900-1934",
+    "seq": 1,
+    "printed_label": "512",
+    "side": "full",
+    "raw_sha256": "aef68311a4b5d213e23f5f050376984e7502bf9eac750595a18f3621de39c382",
+    "transform": "none",
+    "width": 2069,
+    "height": 2867,
+    "image_key": "pages/aef68311a4b5d213e23f5f050376984e7502bf9eac750595a18f3621de39c382"
+  },
+  {
+    "edition": "cn-1934-chenguangyao-900-1934",
+    "seq": 2,
+    "printed_label": "513",
+    "side": "full",
+    "raw_sha256": "7c638a2de1470a8199354564252b0a14fa3553bd2b0967426a251313508c2022",
+    "transform": "none",
+    "width": 2069,
+    "height": 2867,
+    "image_key": "pages/7c638a2de1470a8199354564252b0a14fa3553bd2b0967426a251313508c2022"
+  },
+  {
+    "edition": "cn-1934-chenguangyao-900-1934",
+    "seq": 3,
+    "printed_label": "514",
+    "side": "full",
+    "raw_sha256": "66242a602833acc7b4a09b06094326091e32315ea7b89d4f49caae6ed979482c",
+    "transform": "none",
+    "width": 2069,
+    "height": 2867,
+    "image_key": "pages/66242a602833acc7b4a09b06094326091e32315ea7b89d4f49caae6ed979482c"
+  },
+  {
+    "edition": "cn-1934-chenguangyao-900-1934",
+    "seq": 4,
+    "printed_label": "515",
+    "side": "full",
+    "raw_sha256": "1cc87cde71da4a9600e5f353ae85d85510427221af7daa84251f2a1222c5dc46",
+    "transform": "none",
+    "width": 2069,
+    "height": 2867,
+    "image_key": "pages/1cc87cde71da4a9600e5f353ae85d85510427221af7daa84251f2a1222c5dc46"
   }
 ]

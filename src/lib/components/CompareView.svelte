@@ -13,9 +13,8 @@
   } from '$lib/data/compare'
   import type { SchemeBundle } from '$lib/data/forms'
   import { schemeLang } from '$lib/data/schema'
-  import { SCHEME_BY_ID } from '$lib/data/schemes'
+  import { AVAILABLE_SCHEME_IDS, SCHEME_BY_ID } from '$lib/data/schemes'
   import {
-    ACTIVE_SCHEME_IDS,
     VIEW_MODES,
     type HeadSummary,
     type HeadsPayload,
@@ -110,7 +109,7 @@
           value={leftId}
           onchange={(e) => navigatePair((e.currentTarget as HTMLSelectElement).value, rightId)}
         >
-          {#each ACTIVE_SCHEME_IDS as sid (sid)}
+          {#each AVAILABLE_SCHEME_IDS as sid (sid)}
             {@const sch = SCHEME_BY_ID.get(sid)}
             <option value={sid}>{sch ? `${sch.year} ${sch.title}` : sid}</option>
           {/each}
@@ -128,7 +127,7 @@
           value={rightId}
           onchange={(e) => navigatePair(leftId, (e.currentTarget as HTMLSelectElement).value)}
         >
-          {#each ACTIVE_SCHEME_IDS as sid (sid)}
+          {#each AVAILABLE_SCHEME_IDS as sid (sid)}
             {@const sch = SCHEME_BY_ID.get(sid)}
             <option value={sid}>{sch ? `${sch.year} ${sch.title}` : sid}</option>
           {/each}

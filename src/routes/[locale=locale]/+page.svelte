@@ -6,16 +6,23 @@
   import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import type { SchemeBundle } from '$lib/data/forms'
   import { schemeLang } from '$lib/data/schema'
-  import { SCHEME_BY_ID } from '$lib/data/schemes'
+  import {
+    AVAILABLE_SCHEME_IDS,
+    AVAILABLE_SCHEMES,
+    kindBadgeClass,
+    SCHEME_BY_ID,
+  } from '$lib/data/schemes'
   import {
     COLUMN_PRESETS,
     TABLE_FILTERS,
     VIEW_MODES,
+    detectPreset,
     indexSchemeBundle,
     matchesSearchQuery,
     matchesTableFilter,
     resolveCell,
     schemesForPreset,
+    serializeColsParam,
     type ColumnPreset,
     type HeadSummary,
     type SchemeIndex,
@@ -28,7 +35,7 @@
   let { data } = $props()
 
   // svelte-ignore state_referenced_locally
-  let preset = $state<ColumnPreset>(data.preset)
+  let selectedCols = $state<string[]>([...data.cols])
   // svelte-ignore state_referenced_locally
   let filter = $state<TableFilter>(data.filter)
   // svelte-ignore state_referenced_locally
@@ -41,6 +48,8 @@
   let searchIndex = $state<SearchIndexPayload | null>(data.initialSearchIndex)
   let loadingSearch = $state(false)
   let colsMenuEl = $state<HTMLDivElement | undefined>(undefined)
+  let selectAllEl = $state<HTMLInputElement | undefined>(undefined)
+  let lastToggledIdx = $state<number | null>(null)
 
   // Virtual scroll state
   const ROW_HEIGHT = 60
@@ -50,7 +59,7 @@
   let viewportHeight = $state(680)
 
   $effect(() => {
-    preset = data.preset
+    selectedCols = [...data.cols]
     filter = data.filter
     view = data.view
     query = data.q
@@ -62,7 +71,17 @@
     if (data.initialSearchIndex) searchIndex = data.initialSearchIndex
   })
 
-  const visibleCols = $derived(schemesForPreset(preset))
+  const visibleCols = $derived(selectedCols)
+  const selectedSet = $derived(new Set(selectedCols))
+  const activePreset = $derived(detectPreset(selectedCols))
+  const allSelected = $derived(selectedCols.length === AVAILABLE_SCHEME_IDS.length)
+  const someSelected = $derived(
+    selectedCols.length > 0 && selectedCols.length < AVAILABLE_SCHEME_IDS.length,
+  )
+
+  $effect(() => {
+    if (selectAllEl) selectAllEl.indeterminate = someSelected
+  })
 
   const indexes = $derived.by(() => {
     const map = new Map<string, SchemeIndex>()
@@ -120,8 +139,10 @@
   function syncUrl() {
     if (typeof window === 'undefined') return
     const url = new URL(window.location.href)
-    if (preset === 'all') url.searchParams.delete('cols')
-    else url.searchParams.set('cols', preset)
+    const serializedCols = serializeColsParam(selectedCols)
+    if (serializedCols === null) url.searchParams.delete('cols')
+    else url.searchParams.set('cols', serializedCols)
+    url.searchParams.delete('dicts')
     if (filter === 'all') url.searchParams.delete('filter')
     else url.searchParams.set('filter', filter)
     if (view === 'both') url.searchParams.delete('view')
@@ -135,13 +156,49 @@
     }
   }
 
-  function setPreset(next: ColumnPreset) {
-    preset = next
-    colsMenuEl?.hidePopover?.()
+  function applyCols(nextCols: string[]) {
+    selectedCols = nextCols
     if (scrollerEl) scrollerEl.scrollTop = 0
     scrollTop = 0
-    void ensureSchemeBundles(schemesForPreset(next))
+    void ensureSchemeBundles(nextCols)
     syncUrl()
+  }
+
+  function setPreset(next: ColumnPreset) {
+    lastToggledIdx = null
+    applyCols(schemesForPreset(next))
+  }
+
+  function toggleAllCols() {
+    lastToggledIdx = null
+    if (allSelected) {
+      applyCols(schemesForPreset('all'))
+    } else {
+      applyCols([...AVAILABLE_SCHEME_IDS])
+    }
+  }
+
+  function toggleSchemeCol(index: number, checked: boolean, shiftKey: boolean) {
+    const nextSet = new Set(selectedCols)
+    if (shiftKey && lastToggledIdx !== null) {
+      const lo = Math.min(lastToggledIdx, index)
+      const hi = Math.max(lastToggledIdx, index)
+      for (let i = lo; i <= hi; i++) {
+        const sid = AVAILABLE_SCHEME_IDS[i]
+        if (!sid) continue
+        if (checked) nextSet.add(sid)
+        else nextSet.delete(sid)
+      }
+    } else {
+      const sid = AVAILABLE_SCHEME_IDS[index]
+      if (sid) {
+        if (checked) nextSet.add(sid)
+        else nextSet.delete(sid)
+      }
+    }
+    lastToggledIdx = index
+    const ordered = AVAILABLE_SCHEME_IDS.filter((id) => nextSet.has(id))
+    applyCols(ordered)
   }
 
   function setFilter(next: TableFilter) {
@@ -167,11 +224,8 @@
   function clearAll() {
     query = ''
     filter = 'all'
-    preset = 'all'
-    void ensureSchemeBundles(schemesForPreset('all'))
-    if (scrollerEl) scrollerEl.scrollTop = 0
-    scrollTop = 0
-    syncUrl()
+    lastToggledIdx = null
+    applyCols(schemesForPreset('all'))
   }
 
   function onScroll() {
@@ -187,13 +241,15 @@
     const s = SCHEME_BY_ID.get(id)
     if (!s) return { year: id, tag: '', isWithdrawn: false }
     const tag =
-      s.country === 'jp'
-        ? t('country.jp')
-        : s.kind === 'draft'
-          ? t('scheme.kind.draft')
-          : s.kind === 'withdrawn'
-            ? t('scheme.kind.withdrawn')
-            : ''
+      s.kind === 'dictionary'
+        ? t('scheme.kind.dictionary')
+        : s.country !== 'cn'
+          ? t(`country.${s.country}`)
+          : s.kind === 'draft'
+            ? t('scheme.kind.draft')
+            : s.kind === 'withdrawn'
+              ? t('scheme.kind.withdrawn')
+              : ''
     return { year: String(s.year), tag, isWithdrawn: s.kind === 'withdrawn' }
   }
 
@@ -261,22 +317,70 @@
             aria-controls="cols-preset-menu"
           >
             <span class="muted small">{t('table.columns')}</span>
-            <span>{t(`table.preset.${preset}`)}</span>
+            <span>
+              {activePreset === 'custom'
+                ? t('table.columnsCustom', { n: visibleCols.length })
+                : t(`table.preset.${activePreset}`)}
+            </span>
             <span aria-hidden="true">▾</span>
           </button>
           <div id="cols-preset-menu" class="preset-menu" popover="auto" bind:this={colsMenuEl}>
-            {#each COLUMN_PRESETS as p (p)}
-              <button
-                type="button"
-                class="preset-item"
-                class:is-current={preset === p}
-                aria-pressed={preset === p}
-                onclick={() => setPreset(p)}
-              >
-                <span>{t(`table.preset.${p}`)}</span>
-                {#if preset === p}<span aria-hidden="true">✓</span>{/if}
-              </button>
-            {/each}
+            <div class="menu-section">
+              <span class="menu-heading">{t('table.presets')}</span>
+              <div class="preset-chips" role="group" aria-label={t('table.presets')}>
+                {#each COLUMN_PRESETS as p (p)}
+                  <button
+                    type="button"
+                    class="preset-chip"
+                    class:is-current={activePreset === p}
+                    aria-pressed={activePreset === p}
+                    onclick={() => setPreset(p)}
+                  >
+                    {t(`table.preset.${p}`)}
+                  </button>
+                {/each}
+              </div>
+            </div>
+
+            <div class="menu-section menu-section--list">
+              <label class="col-option col-option--all">
+                <input
+                  type="checkbox"
+                  class="col-check"
+                  checked={allSelected}
+                  bind:this={selectAllEl}
+                  onchange={toggleAllCols}
+                />
+                <span class="col-option__label">{t('table.selectAll')}</span>
+                <span class="col-option__count mono">
+                  {selectedCols.length}/{AVAILABLE_SCHEME_IDS.length}
+                </span>
+              </label>
+
+              <div class="col-list" role="group" aria-label={t('table.schemes')}>
+                {#each AVAILABLE_SCHEMES as sch, idx (sch.id)}
+                  {@const isChecked = selectedSet.has(sch.id)}
+                  <label class="col-option" class:is-selected={isChecked}>
+                    <input
+                      type="checkbox"
+                      class="col-check"
+                      checked={isChecked}
+                      onclick={(e) => {
+                        const input = e.currentTarget as HTMLInputElement
+                        toggleSchemeCol(idx, input.checked, e.shiftKey)
+                      }}
+                    />
+                    <span class="col-option__year mono">{sch.year}</span>
+                    <span class="col-option__title" lang={schemeLang(sch)}>{sch.title}</span>
+                    {#if sch.kind === 'dictionary' || sch.kind === 'withdrawn'}
+                      <span class={kindBadgeClass(sch.kind)}>{t(`scheme.kind.${sch.kind}`)}</span>
+                    {:else if sch.country !== 'cn'}
+                      <span class="ga-badge">{t(`country.${sch.country}`)}</span>
+                    {/if}
+                  </label>
+                {/each}
+              </div>
+            </div>
           </div>
         </div>
 
@@ -535,8 +639,10 @@
   }
 
   .preset-menu {
-    min-inline-size: 190px;
-    padding: 6px;
+    inline-size: min(360px, calc(100dvw - 2rem));
+    max-block-size: min(72dvh, 540px);
+    overflow: auto;
+    padding: 8px;
     border: 1px solid var(--line);
     border-radius: var(--ga-radius-md);
     background: var(--surface);
@@ -550,35 +656,176 @@
       margin: 0;
       margin-block-start: 4px;
       position-anchor: --cols-preset-btn;
-      position-area: block-end span-inline-end;
+      position-area: block-end span-inline-start;
       position-try-fallbacks: flip-block, flip-inline;
     }
   }
 
-  .preset-item {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    inline-size: 100%;
-    min-block-size: 36px;
-    padding: 6px 10px;
-    border: 0;
-    border-radius: var(--ga-radius-xs);
-    background: transparent;
-    color: var(--ink);
-    font-size: 13px;
-    cursor: pointer;
-    text-align: start;
+  .menu-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+    padding-block: 4px;
   }
 
-  .preset-item:hover {
+  .menu-section--list {
+    margin-block-start: 6px;
+    padding-block-start: 8px;
+    border-block-start: 1px solid var(--line);
+    gap: 2px;
+  }
+
+  .menu-heading {
+    padding-inline: 4px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 550;
+  }
+
+  .preset-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .preset-chip {
+    min-block-size: 32px;
+    padding: 4px 10px;
+    border: 1px solid var(--line);
+    border-radius: var(--ga-radius-sm);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 12px;
+    cursor: pointer;
+  }
+
+  .preset-chip:hover {
+    border-color: var(--line-strong);
+  }
+
+  .preset-chip.is-current {
+    border-color: var(--accent);
+    background: var(--accent-light);
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .col-list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  .col-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-inline-size: 0;
+    inline-size: 100%;
+    min-block-size: 44px;
+    padding: 4px 8px;
+    border-radius: var(--ga-radius-xs);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .col-option:hover {
     background: var(--surface-sunken);
   }
 
-  .preset-item.is-current {
-    color: var(--accent);
-    font-weight: 600;
+  .col-option--all {
+    font-weight: 550;
+    border-block-end: 1px solid var(--line);
+    border-radius: 0;
+    margin-block-end: 2px;
+  }
+
+  .col-option__label {
+    font-size: 13px;
+  }
+
+  .col-option__count {
+    margin-inline-start: auto;
+    color: var(--muted);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .col-option__year {
+    flex: none;
+    color: var(--muted);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .col-option__title {
+    min-inline-size: 0;
+    flex: 1 1 auto;
+    font-size: 13px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .col-check {
+    --checkbox-size: 18px;
+    --checkbox-icon-size: 12px;
+    --icon-check: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><polyline points='20 6 9 17 4 12'></polyline></svg>");
+    --icon-dash: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'><line x1='5' y1='12' x2='19' y2='12'></line></svg>");
+
+    appearance: none;
+    flex: none;
+    display: inline-grid;
+    place-content: center;
+    inline-size: var(--checkbox-size);
+    block-size: var(--checkbox-size);
+    margin: 0;
+    border: 1.5px solid var(--line-strong);
+    border-radius: 4px;
+    background: var(--surface);
+    cursor: pointer;
+  }
+
+  .col-check::before {
+    content: '';
+    inline-size: var(--checkbox-icon-size);
+    block-size: var(--checkbox-icon-size);
+    background-color: var(--on-color);
+    mask: var(--checkbox-icon) no-repeat center / contain;
+    scale: 0;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .col-check::before {
+      transition: scale 120ms ease;
+    }
+  }
+
+  .col-check:checked {
+    --checkbox-icon: var(--icon-check);
+    border-color: var(--accent-solid);
+    background: var(--accent-solid);
+  }
+
+  .col-check:indeterminate {
+    --checkbox-icon: var(--icon-dash);
+    border-color: var(--accent-solid);
+    background: var(--accent-solid);
+  }
+
+  .col-check:is(:checked, :indeterminate)::before {
+    scale: 1;
+  }
+
+  .col-check:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  @media (forced-colors: active) {
+    .col-check::before {
+      background-color: CanvasText;
+    }
   }
 
   .segmented {

@@ -3,12 +3,15 @@ import { readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import type { SchemeBundle } from './forms'
 import {
+  detectPreset,
   indexSchemeBundle,
   matchesSearchQuery,
   matchesTableFilter,
   normalizeReading,
+  parseColsParam,
   resolveCell,
   schemesForPreset,
+  serializeColsParam,
   type HeadsPayload,
   type SearchIndexPayload,
 } from './table'
@@ -62,5 +65,32 @@ describe('comparison table logic', () => {
     expect(matchesSearchQuery(cang, allCols, indexes, '䒙', null)).toBe(true)
     expect(matchesSearchQuery(cang, allCols, indexes, 'cang', searchIdx)).toBe(true)
     expect(matchesSearchQuery(cang, allCols, indexes, '艹上', searchIdx)).toBe(true)
+  })
+
+  it('parses and serializes preset and custom column lists including optional schemes and dictionaries', () => {
+    expect(parseColsParam(null)).toEqual({
+      preset: 'all',
+      cols: ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'],
+    })
+    expect(parseColsParam('cn')).toEqual({
+      preset: 'cn',
+      cols: ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977'],
+    })
+
+    const custom = parseColsParam('cn-1964,sg-1969,cn-1936-dict,unknown,sg-1969', [
+      'cn-1964',
+      'sg-1969',
+      'cn-1936-dict',
+    ])
+    expect(custom).toEqual({
+      preset: 'custom',
+      cols: ['cn-1964', 'sg-1969', 'cn-1936-dict'],
+    })
+
+    expect(detectPreset(['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'])).toBe('all')
+    expect(detectPreset(['cn-1964', 'sg-1969'])).toBe('custom')
+    expect(serializeColsParam(['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'])).toBeNull()
+    expect(serializeColsParam(['jp-1949'])).toBe('jp')
+    expect(serializeColsParam(['cn-1964', 'sg-1969'])).toBe('cn-1964,sg-1969')
   })
 })

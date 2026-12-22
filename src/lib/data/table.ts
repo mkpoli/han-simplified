@@ -1,7 +1,7 @@
 import { primaryEditionOf, pagesOfEdition } from './books'
 import { renderForm, type RenderedForm, type SchemeBundle } from './forms'
 import type { EntryRow, FormRow, HeadRow, PageRow, SightingRow } from './schema'
-import { SCHEME_BY_ID } from './schemes'
+import { AVAILABLE_SCHEME_IDS, SCHEME_BY_ID } from './schemes'
 
 export interface HeadSummary {
   id: string
@@ -49,6 +49,55 @@ export function schemesForPreset(preset: ColumnPreset): string[] {
     default:
       return [...ACTIVE_SCHEME_IDS]
   }
+}
+
+function sameIdList(a: readonly string[], b: readonly string[]): boolean {
+  if (a.length !== b.length) return false
+  for (let i = 0; i < a.length; i++) {
+    if (a[i] !== b[i]) return false
+  }
+  return true
+}
+
+export function detectPreset(cols: readonly string[]): ColumnPreset | 'custom' {
+  for (const preset of COLUMN_PRESETS) {
+    if (preset === 'cn-jp') continue
+    if (sameIdList(cols, schemesForPreset(preset))) return preset
+  }
+  return 'custom'
+}
+
+export function parseColsParam(
+  value: string | null,
+  availableIds: readonly string[] = AVAILABLE_SCHEME_IDS,
+): { preset: ColumnPreset | 'custom'; cols: string[] } {
+  if (!value) {
+    return { preset: 'all', cols: schemesForPreset('all') }
+  }
+  if (COLUMN_PRESETS.includes(value as ColumnPreset)) {
+    const preset = value as ColumnPreset
+    return { preset, cols: schemesForPreset(preset) }
+  }
+  const allowed = new Set(availableIds)
+  const seen = new Set<string>()
+  const cols: string[] = []
+  for (const raw of value.split(',')) {
+    const id = raw.trim()
+    if (!id || !allowed.has(id) || seen.has(id)) continue
+    seen.add(id)
+    cols.push(id)
+  }
+  if (cols.length === 0) {
+    return { preset: 'all', cols: schemesForPreset('all') }
+  }
+  return { preset: detectPreset(cols), cols }
+}
+
+export function serializeColsParam(cols: readonly string[]): string | null {
+  const preset = detectPreset(cols)
+  if (preset === 'all') return null
+  if (preset !== 'custom') return preset
+  return cols.join(',')
 }
 
 export function parsePreset(value: string | null): ColumnPreset {

@@ -6,6 +6,7 @@ import {
   compareClusterHeight,
   compareNodeY,
   filterCompareClusters,
+  isActiveScheme,
 } from './compare'
 import type { SchemeBundle } from './forms'
 import type { HeadsPayload } from './table'
@@ -66,5 +67,13 @@ describe('scheme comparison graph clustering', () => {
     expect(compareNodeY(0, 3, 144)).toBe(24)
     expect(compareNodeY(1, 3, 144)).toBe(72)
     expect(compareNodeY(2, 3, 144)).toBe(120)
+  })
+
+  test('accepts all transcribed schemes and dictionaries in compare routes', () => {
+    expect(isActiveScheme('cn-1964')).toBe(true)
+    expect(isActiveScheme('sg-1969')).toBe(true)
+    expect(isActiveScheme('cn-1933-quyuan')).toBe(true)
+    expect(isActiveScheme('cn-1936-dict', ['cn-1936-dict'])).toBe(true)
+    expect(isActiveScheme('unknown-scheme')).toBe(false)
   })
 })

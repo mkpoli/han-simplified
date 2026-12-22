@@ -1,25 +1,23 @@
 import type { SchemeBundle } from '$lib/data/forms'
 import {
+  parseColsParam,
   parseFilter,
-  parsePreset,
   parseView,
-  schemesForPreset,
   type HeadsPayload,
   type SearchIndexPayload,
 } from '$lib/data/table'
 import type { PageLoad } from './$types'
 
 export const load: PageLoad = async ({ url, fetch }) => {
-  const preset = parsePreset(url.searchParams.get('cols'))
+  const { cols } = parseColsParam(url.searchParams.get('cols'))
   const filter = parseFilter(url.searchParams.get('filter'))
   const view = parseView(url.searchParams.get('view'))
   const q = url.searchParams.get('q') ?? ''
-  const visibleCols = schemesForPreset(preset)
 
   const [headsRes, searchRes, ...schemeResponses] = await Promise.all([
     fetch('/data/heads.json'),
     q.trim() ? fetch('/data/search-index.json') : Promise.resolve(null),
-    ...visibleCols.map((id) => fetch(`/data/scheme-${id}.json`)),
+    ...cols.map((id) => fetch(`/data/scheme-${id}.json`)),
   ])
 
   const heads: HeadsPayload = headsRes.ok
@@ -30,10 +28,10 @@ export const load: PageLoad = async ({ url, fetch }) => {
     searchRes && searchRes.ok ? ((await searchRes.json()) as SearchIndexPayload) : null
 
   const bundles: Record<string, SchemeBundle> = {}
-  for (let i = 0; i < visibleCols.length; i++) {
+  for (let i = 0; i < cols.length; i++) {
     const res = schemeResponses[i]
     if (res.ok) {
-      bundles[visibleCols[i]] = (await res.json()) as SchemeBundle
+      bundles[cols[i]] = (await res.json()) as SchemeBundle
     }
   }
 
@@ -41,7 +39,7 @@ export const load: PageLoad = async ({ url, fetch }) => {
     heads,
     bundles,
     initialSearchIndex,
-    preset,
+    cols,
     filter,
     view,
     q,

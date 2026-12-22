@@ -3,7 +3,8 @@
   import { editionGlyphRotation } from '$lib/crop'
   import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import { sectionLabel } from '$lib/data/forms'
-  import { schemeLang, type SchemeRow, type SchemeState } from '$lib/data/schema'
+  import { schemeLang, type SchemeState } from '$lib/data/schema'
+  import { kindBadgeClass } from '$lib/data/schemes'
   import { href, t } from '$lib/t'
 
   let { data } = $props()
@@ -12,12 +13,6 @@
     if (state === 'checked') return 'ga-badge ga-badge--checked'
     if (state === 'transcribed') return 'ga-badge ga-badge--transcribed'
     return 'ga-badge ga-badge--listed'
-  }
-
-  function kindBadgeClass(kind: SchemeRow['kind']): string {
-    if (kind === 'withdrawn') return 'ga-badge ga-badge--wrong'
-    if (kind === 'adopted') return 'ga-badge ga-badge--live'
-    return 'ga-badge'
   }
 
   function charHref(ch: string): string {

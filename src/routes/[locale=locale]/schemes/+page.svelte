@@ -6,7 +6,6 @@
     SCHEME_STATES,
     schemeLang,
     type Country,
-    type SchemeRow,
     type SchemeState,
   } from '$lib/data/schema'
   import {
@@ -14,6 +13,7 @@
     groupSchemesByCountry,
     isCountry,
     isSchemeState,
+    kindBadgeClass,
     REPLACED_BY,
     SCHEME_BY_ID,
     SCHEMES,
@@ -65,12 +65,6 @@
     if (state === 'checked') return 'ga-badge ga-badge--checked'
     if (state === 'transcribed') return 'ga-badge ga-badge--transcribed'
     return 'ga-badge ga-badge--listed'
-  }
-
-  function kindBadgeClass(kind: SchemeRow['kind']): string {
-    if (kind === 'withdrawn') return 'ga-badge ga-badge--wrong'
-    if (kind === 'adopted') return 'ga-badge ga-badge--live'
-    return 'ga-badge'
   }
 
   function schemeRefHref(id: string): string {
@@ -193,7 +187,7 @@
                       <dl class="dates">
                         {#if scheme.adopted_on}
                           <div class="meta-item">
-                            <dt>{scheme.kind === 'civic' ? t('scheme.publishedOn') : t('scheme.adoptedOn')}</dt>
+                            <dt>{scheme.kind === 'civic' || scheme.kind === 'dictionary' ? t('scheme.publishedOn') : t('scheme.adoptedOn')}</dt>
                             <dd class="mono">{scheme.adopted_on}</dd>
                           </div>
                         {/if}

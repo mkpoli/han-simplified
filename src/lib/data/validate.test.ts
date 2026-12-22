@@ -118,4 +118,13 @@ describe('validator invariants', () => {
     expect(errors.some((e) => e.includes('cannot cite edition "ed-64"'))).toBe(true)
     expect(errors.some((e) => e.includes('no matching entry_base'))).toBe(true)
   })
+
+  test('accepts dictionary scheme kind in schemes.tsv', () => {
+    const raw = emptyTables()
+    raw.schemes +=
+      'cn-1936-sample-dict\tcn\t1936\t簡體字典示例\tdictionary\tdiff\t編者\t1936\t\t\tlisted\n'
+    const { dataset, errors } = validateTables(raw)
+    expect(errors).toEqual([])
+    expect(dataset.schemes[0]?.kind).toBe('dictionary')
+  })
 })

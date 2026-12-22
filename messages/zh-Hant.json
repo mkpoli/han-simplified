@@ -31,6 +31,8 @@
   "scheme.kind.withdrawn": "廢止",
   "scheme.kind.draft": "草案",
   "scheme.kind.civic": "民間",
+  "scheme.kind.dictionary": "字典",
+  "scheme.showDictionaries": "顯示字典",
   "scheme.coverage.diff": "僅收改動",
   "scheme.coverage.inventory": "全表",
   "scheme.adoptedOn": "公布",

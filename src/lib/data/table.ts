@@ -1,7 +1,7 @@
 import { primaryEditionOf, pagesOfEdition } from './books'
 import { renderForm, type RenderedForm, type SchemeBundle } from './forms'
-import type { EntryRow, FormRow, HeadRow, PageRow, SightingRow } from './schema'
-import { SCHEME_BY_ID } from './schemes'
+import type { EntryRow, FormRow, HeadRow, PageRow, SchemeRow, SightingRow } from './schema'
+import { ACTIVE_DICTIONARY_IDS, SCHEME_BY_ID } from './schemes'
 
 export interface HeadSummary {
   id: string
@@ -36,19 +36,45 @@ export type TableFilter = (typeof TABLE_FILTERS)[number]
 export const VIEW_MODES = ['photo', 'type', 'both'] as const
 export type ViewMode = (typeof VIEW_MODES)[number]
 
-export function schemesForPreset(preset: ColumnPreset): string[] {
-  switch (preset) {
-    case 'cn':
-      return ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977']
-    case 'jp':
-      return ['jp-1949']
-    case 'drafts':
-      return ['cn-1935', 'cn-1977']
-    case 'cn-jp':
-    case 'all':
-    default:
-      return [...ACTIVE_SCHEME_IDS]
-  }
+export interface PresetOptions {
+  includeDictionaries?: boolean
+  dictionaryIds?: readonly string[]
+  schemesById?: ReadonlyMap<string, SchemeRow>
+}
+
+export function schemesForPreset(preset: ColumnPreset, options: PresetOptions = {}): string[] {
+  const base = (() => {
+    switch (preset) {
+      case 'cn':
+        return ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977']
+      case 'jp':
+        return ['jp-1949']
+      case 'drafts':
+        return ['cn-1935', 'cn-1977']
+      case 'cn-jp':
+      case 'all':
+      default:
+        return [...ACTIVE_SCHEME_IDS]
+    }
+  })()
+
+  if (!options.includeDictionaries) return base
+
+  const dictIds = options.dictionaryIds ?? ACTIVE_DICTIONARY_IDS
+  if (dictIds.length === 0) return base
+
+  const lookup = options.schemesById ?? SCHEME_BY_ID
+  const extras = dictIds.filter((id) => {
+    if (base.includes(id)) return false
+    const scheme = lookup.get(id)
+    if (!scheme) return preset === 'all' || preset === 'drafts'
+    if (preset === 'cn') return scheme.country === 'cn'
+    if (preset === 'jp') return scheme.country === 'jp'
+    if (preset === 'cn-jp') return scheme.country === 'cn' || scheme.country === 'jp'
+    return true
+  })
+
+  return [...base, ...extras]
 }
 
 export function parsePreset(value: string | null): ColumnPreset {

@@ -1,4 +1,5 @@
 import type { SchemeBundle } from '$lib/data/forms'
+import { parseIncludeDictionaries } from '$lib/data/schemes'
 import {
   parseFilter,
   parsePreset,
@@ -11,10 +12,11 @@ import type { PageLoad } from './$types'
 
 export const load: PageLoad = async ({ url, fetch }) => {
   const preset = parsePreset(url.searchParams.get('cols'))
+  const includeDictionaries = parseIncludeDictionaries(url.searchParams.get('dicts'))
   const filter = parseFilter(url.searchParams.get('filter'))
   const view = parseView(url.searchParams.get('view'))
   const q = url.searchParams.get('q') ?? ''
-  const visibleCols = schemesForPreset(preset)
+  const visibleCols = schemesForPreset(preset, { includeDictionaries })
 
   const [headsRes, searchRes, ...schemeResponses] = await Promise.all([
     fetch('/data/heads.json'),
@@ -42,6 +44,7 @@ export const load: PageLoad = async ({ url, fetch }) => {
     bundles,
     initialSearchIndex,
     preset,
+    includeDictionaries,
     filter,
     view,
     q,

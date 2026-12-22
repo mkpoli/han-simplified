@@ -1,9 +1,11 @@
 <script lang="ts">
-  import { goto } from '$app/navigation'
+  import { goto, replaceState } from '$app/navigation'
+  import DictionaryToggle from '$lib/components/DictionaryToggle.svelte'
   import GlyphCrop from '$lib/components/GlyphCrop.svelte'
   import { editionGlyphRotation } from '$lib/crop'
   import {
     COMPARE_FILTERS,
+    availableCompareSchemes,
     buildCompareClusters,
     compareClusterHeight,
     compareNodeY,
@@ -13,9 +15,8 @@
   } from '$lib/data/compare'
   import type { SchemeBundle } from '$lib/data/forms'
   import { schemeLang } from '$lib/data/schema'
-  import { SCHEME_BY_ID } from '$lib/data/schemes'
+  import { ACTIVE_DICTIONARY_IDS, SCHEME_BY_ID } from '$lib/data/schemes'
   import {
-    ACTIVE_SCHEME_IDS,
     VIEW_MODES,
     type HeadSummary,
     type HeadsPayload,
@@ -32,6 +33,7 @@
     initialFilter: CompareFilter
     initialView: ViewMode
     initialQuery: string
+    initialIncludeDictionaries?: boolean
   }
 
   let {
@@ -43,6 +45,7 @@
     initialFilter,
     initialView,
     initialQuery,
+    initialIncludeDictionaries = false,
   }: Props = $props()
 
   // svelte-ignore state_referenced_locally
@@ -51,14 +54,19 @@
   let view = $state<ViewMode>(initialView)
   // svelte-ignore state_referenced_locally
   let query = $state(initialQuery)
+  // svelte-ignore state_referenced_locally
+  let includeDictionaries = $state<boolean>(initialIncludeDictionaries)
   let limit = $state(60)
 
   $effect(() => {
     filter = initialFilter
     view = initialView
     query = initialQuery
+    includeDictionaries = initialIncludeDictionaries
     limit = 60
   })
+
+  const selectableSchemes = $derived(availableCompareSchemes(includeDictionaries))
 
   const leftScheme = $derived(SCHEME_BY_ID.get(leftId))
   const rightScheme = $derived(SCHEME_BY_ID.get(rightId))
@@ -74,11 +82,25 @@
     if (filter !== 'complex') params.set('filter', filter)
     if (view !== 'type') params.set('view', view)
     if (query.trim()) params.set('q', query.trim())
+    if (includeDictionaries) params.set('dicts', '1')
     const qs = params.toString()
     void goto(href(`/compare/${nextLeft}/${nextRight}${qs ? `?${qs}` : ''}`), {
       keepFocus: true,
       noScroll: true,
     })
+  }
+
+  function setIncludeDictionaries(next: boolean) {
+    includeDictionaries = next
+    if (typeof window === 'undefined') return
+    const url = new URL(window.location.href)
+    if (next) url.searchParams.set('dicts', '1')
+    else url.searchParams.delete('dicts')
+    try {
+      replaceState(url, {})
+    } catch {
+      // ignore during hydration
+    }
   }
 
   function swapPair() {
@@ -110,7 +132,7 @@
           value={leftId}
           onchange={(e) => navigatePair((e.currentTarget as HTMLSelectElement).value, rightId)}
         >
-          {#each ACTIVE_SCHEME_IDS as sid (sid)}
+          {#each selectableSchemes as sid (sid)}
             {@const sch = SCHEME_BY_ID.get(sid)}
             <option value={sid}>{sch ? `${sch.year} ${sch.title}` : sid}</option>
           {/each}
@@ -128,12 +150,18 @@
           value={rightId}
           onchange={(e) => navigatePair(leftId, (e.currentTarget as HTMLSelectElement).value)}
         >
-          {#each ACTIVE_SCHEME_IDS as sid (sid)}
+          {#each selectableSchemes as sid (sid)}
             {@const sch = SCHEME_BY_ID.get(sid)}
             <option value={sid}>{sch ? `${sch.year} ${sch.title}` : sid}</option>
           {/each}
         </select>
       </label>
+
+      <DictionaryToggle
+        checked={includeDictionaries}
+        count={ACTIVE_DICTIONARY_IDS.length}
+        onchange={setIncludeDictionaries}
+      />
 
       <div class="segmented" role="group" aria-label={t('table.view')}>
         {#each VIEW_MODES as mode (mode)}

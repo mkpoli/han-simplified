@@ -1,21 +1,41 @@
 <script lang="ts">
+  import { goto } from '$app/navigation'
+  import { page } from '$app/state'
+  import DictionaryToggle from '$lib/components/DictionaryToggle.svelte'
   import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import { sectionLabel } from '$lib/data/forms'
-  import { schemeLang, type SchemeRow, type SchemeState } from '$lib/data/schema'
+  import { schemeLang, type SchemeState } from '$lib/data/schema'
+  import {
+    isDictionaryScheme,
+    kindBadgeClass,
+    parseIncludeDictionaries,
+  } from '$lib/data/schemes'
   import { href, t } from '$lib/t'
 
   let { data } = $props()
+
+  const includeDictionaries = $derived(
+    parseIncludeDictionaries(page.url.searchParams.get('dicts')),
+  )
+  const dictionaryCount = $derived(
+    new Set(
+      data.profiles.flatMap((p) =>
+        p.appearances.filter((a) => isDictionaryScheme(a.scheme)).map((a) => a.scheme.id),
+      ),
+    ).size,
+  )
+
+  function toggleDictionaries(next: boolean) {
+    const url = new URL(page.url)
+    if (next) url.searchParams.set('dicts', '1')
+    else url.searchParams.delete('dicts')
+    void goto(`${url.pathname}${url.search}`, { keepFocus: true, noScroll: true })
+  }
 
   function stateBadgeClass(state: SchemeState): string {
     if (state === 'checked') return 'ga-badge ga-badge--checked'
     if (state === 'transcribed') return 'ga-badge ga-badge--transcribed'
     return 'ga-badge ga-badge--listed'
-  }
-
-  function kindBadgeClass(kind: SchemeRow['kind']): string {
-    if (kind === 'withdrawn') return 'ga-badge ga-badge--wrong'
-    if (kind === 'adopted') return 'ga-badge ga-badge--live'
-    return 'ga-badge'
   }
 
   function charHref(ch: string): string {
@@ -53,6 +73,13 @@
           {/each}
         </div>
       {/if}
+      {#if dictionaryCount > 0}
+        <DictionaryToggle
+          checked={includeDictionaries}
+          count={dictionaryCount}
+          onchange={toggleDictionaries}
+        />
+      {/if}
     </div>
   </header>
 
@@ -81,7 +108,7 @@
         {/if}
 
         <div class="scheme-grid">
-          {#each profile.appearances as appearance (appearance.scheme.id)}
+          {#each profile.appearances.filter((a) => includeDictionaries || !isDictionaryScheme(a.scheme)) as appearance (appearance.scheme.id)}
             {@const scheme = appearance.scheme}
             {@const lang = schemeLang(scheme)}
             <article class="scheme-card">

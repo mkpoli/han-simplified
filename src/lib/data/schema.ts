@@ -1,7 +1,7 @@
 export const COUNTRIES = ['cn', 'jp', 'kr', 'sg', 'my'] as const
 export type Country = (typeof COUNTRIES)[number]
 
-export const SCHEME_KINDS = ['adopted', 'withdrawn', 'draft', 'civic'] as const
+export const SCHEME_KINDS = ['adopted', 'withdrawn', 'draft', 'civic', 'dictionary'] as const
 export type SchemeKind = (typeof SCHEME_KINDS)[number]
 
 export const SCHEME_COVERAGES = ['diff', 'inventory'] as const

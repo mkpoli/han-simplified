@@ -1,6 +1,7 @@
 import { error } from '@sveltejs/kit'
 import { parseCompareFilter } from '$lib/data/compare'
 import type { SchemeBundle } from '$lib/data/forms'
+import { parseIncludeDictionaries } from '$lib/data/schemes'
 import { parseView, type HeadsPayload } from '$lib/data/table'
 import type { PageLoad } from './$types'
 
@@ -26,5 +27,6 @@ export const load: PageLoad = async ({ url, fetch }) => {
     filter: parseCompareFilter(url.searchParams.get('filter')),
     view: parseView(url.searchParams.get('view') ?? 'type'),
     q: url.searchParams.get('q') ?? '',
+    includeDictionaries: parseIncludeDictionaries(url.searchParams.get('dicts')),
   }
 }

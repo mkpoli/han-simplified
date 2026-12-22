@@ -164,6 +164,10 @@ a {
   color: var(--muted);
   background: var(--surface-sunken);
 }
+.ga-badge--dictionary {
+  color: var(--tag-region-ink);
+  background: var(--tag-region-bg);
+}
 .ga-menu__label {
   font-size: 12px;
 }

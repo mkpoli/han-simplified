@@ -1,12 +1,13 @@
 <script lang="ts">
   import { replaceState } from '$app/navigation'
   import { onMount, untrack } from 'svelte'
+  import DictionaryToggle from '$lib/components/DictionaryToggle.svelte'
   import GlyphCrop from '$lib/components/GlyphCrop.svelte'
   import { editionGlyphRotation } from '$lib/crop'
   import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import type { SchemeBundle } from '$lib/data/forms'
   import { schemeLang } from '$lib/data/schema'
-  import { SCHEME_BY_ID } from '$lib/data/schemes'
+  import { ACTIVE_DICTIONARY_IDS, SCHEME_BY_ID } from '$lib/data/schemes'
   import {
     COLUMN_PRESETS,
     TABLE_FILTERS,
@@ -30,6 +31,8 @@
   // svelte-ignore state_referenced_locally
   let preset = $state<ColumnPreset>(data.preset)
   // svelte-ignore state_referenced_locally
+  let includeDictionaries = $state<boolean>(data.includeDictionaries)
+  // svelte-ignore state_referenced_locally
   let filter = $state<TableFilter>(data.filter)
   // svelte-ignore state_referenced_locally
   let view = $state<ViewMode>(data.view)
@@ -51,6 +54,7 @@
 
   $effect(() => {
     preset = data.preset
+    includeDictionaries = data.includeDictionaries
     filter = data.filter
     view = data.view
     query = data.q
@@ -62,7 +66,7 @@
     if (data.initialSearchIndex) searchIndex = data.initialSearchIndex
   })
 
-  const visibleCols = $derived(schemesForPreset(preset))
+  const visibleCols = $derived(schemesForPreset(preset, { includeDictionaries }))
 
   const indexes = $derived.by(() => {
     const map = new Map<string, SchemeIndex>()
@@ -122,6 +126,8 @@
     const url = new URL(window.location.href)
     if (preset === 'all') url.searchParams.delete('cols')
     else url.searchParams.set('cols', preset)
+    if (includeDictionaries) url.searchParams.set('dicts', '1')
+    else url.searchParams.delete('dicts')
     if (filter === 'all') url.searchParams.delete('filter')
     else url.searchParams.set('filter', filter)
     if (view === 'both') url.searchParams.delete('view')
@@ -140,7 +146,15 @@
     colsMenuEl?.hidePopover?.()
     if (scrollerEl) scrollerEl.scrollTop = 0
     scrollTop = 0
-    void ensureSchemeBundles(schemesForPreset(next))
+    void ensureSchemeBundles(schemesForPreset(next, { includeDictionaries }))
+    syncUrl()
+  }
+
+  function setIncludeDictionaries(next: boolean) {
+    includeDictionaries = next
+    if (scrollerEl) scrollerEl.scrollTop = 0
+    scrollTop = 0
+    void ensureSchemeBundles(schemesForPreset(preset, { includeDictionaries: next }))
     syncUrl()
   }
 
@@ -168,7 +182,8 @@
     query = ''
     filter = 'all'
     preset = 'all'
-    void ensureSchemeBundles(schemesForPreset('all'))
+    includeDictionaries = false
+    void ensureSchemeBundles(schemesForPreset('all', { includeDictionaries: false }))
     if (scrollerEl) scrollerEl.scrollTop = 0
     scrollTop = 0
     syncUrl()
@@ -187,13 +202,15 @@
     const s = SCHEME_BY_ID.get(id)
     if (!s) return { year: id, tag: '', isWithdrawn: false }
     const tag =
-      s.country === 'jp'
-        ? t('country.jp')
-        : s.kind === 'draft'
-          ? t('scheme.kind.draft')
-          : s.kind === 'withdrawn'
-            ? t('scheme.kind.withdrawn')
-            : ''
+      s.kind === 'dictionary'
+        ? t('scheme.kind.dictionary')
+        : s.country === 'jp'
+          ? t('country.jp')
+          : s.kind === 'draft'
+            ? t('scheme.kind.draft')
+            : s.kind === 'withdrawn'
+              ? t('scheme.kind.withdrawn')
+              : ''
     return { year: String(s.year), tag, isWithdrawn: s.kind === 'withdrawn' }
   }
 
@@ -279,6 +296,12 @@
             {/each}
           </div>
         </div>
+
+        <DictionaryToggle
+          checked={includeDictionaries}
+          count={ACTIVE_DICTIONARY_IDS.length}
+          onchange={setIncludeDictionaries}
+        />
 
         <div class="segmented" role="group" aria-label={t('table.view')}>
           {#each VIEW_MODES as mode (mode)}

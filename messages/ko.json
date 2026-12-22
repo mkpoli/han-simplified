@@ -31,6 +31,8 @@
   "scheme.kind.withdrawn": "폐지",
   "scheme.kind.draft": "시안",
   "scheme.kind.civic": "민간",
+  "scheme.kind.dictionary": "자전",
+  "scheme.showDictionaries": "자전 표시",
   "scheme.coverage.diff": "변경자만 수록",
   "scheme.coverage.inventory": "전체 목록",
   "scheme.adoptedOn": "공포",

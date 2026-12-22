@@ -31,6 +31,8 @@
   "scheme.kind.withdrawn": "Withdrawn",
   "scheme.kind.draft": "Draft",
   "scheme.kind.civic": "Civic",
+  "scheme.kind.dictionary": "Dictionary",
+  "scheme.showDictionaries": "Dictionaries",
   "scheme.coverage.diff": "Changes only",
   "scheme.coverage.inventory": "Full inventory",
   "scheme.adoptedOn": "Adopted",

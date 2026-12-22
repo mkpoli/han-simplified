@@ -31,6 +31,8 @@
   "scheme.kind.withdrawn": "Đã bãi bỏ",
   "scheme.kind.draft": "Dự thảo",
   "scheme.kind.civic": "Dân sự",
+  "scheme.kind.dictionary": "Từ điển",
+  "scheme.showDictionaries": "Hiển thị từ điển",
   "scheme.coverage.diff": "Chỉ chữ đổi",
   "scheme.coverage.inventory": "Toàn bộ bảng chữ",
   "scheme.adoptedOn": "Ban hành",

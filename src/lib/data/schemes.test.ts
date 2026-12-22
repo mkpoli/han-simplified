@@ -2,11 +2,14 @@ import { describe, expect, test } from 'bun:test'
 import {
   filterSchemes,
   groupSchemesByCountry,
+  isDictionaryScheme,
+  kindBadgeClass,
+  parseIncludeDictionaries,
   REPLACED_BY,
   SCHEME_BY_ID,
   SCHEMES,
 } from './schemes'
-import { schemeLang } from './schema'
+import { schemeLang, type SchemeRow } from './schema'
 
 describe('schemes index helpers', () => {
   test('contains all 40 schemes grouped across five countries', () => {
@@ -44,5 +47,35 @@ describe('schemes index helpers', () => {
     expect(schemeLang({ country: 'jp', year: 1949 })).toBe('ja')
     expect(schemeLang({ country: 'kr', year: 1967 })).toBe('ko')
     expect(schemeLang({ country: 'sg', year: 1969 })).toBe('zh-Hans')
+  })
+
+  test('hides dictionary schemes by default and includes them when toggled on', () => {
+    const sampleDict: SchemeRow = {
+      id: 'cn-1936-sample-dict',
+      country: 'cn',
+      year: 1936,
+      title: '簡體字典示例',
+      kind: 'dictionary',
+      coverage: 'diff',
+      body: '編者',
+      adopted_on: '1936',
+      withdrawn_on: '',
+      replaces: [],
+      state: 'listed',
+    }
+    const combined = [...SCHEMES, sampleDict]
+
+    expect(isDictionaryScheme(sampleDict)).toBe(true)
+    expect(kindBadgeClass('dictionary')).toBe('ga-badge ga-badge--dictionary')
+    expect(parseIncludeDictionaries(null)).toBe(false)
+    expect(parseIncludeDictionaries('0')).toBe(false)
+    expect(parseIncludeDictionaries('1')).toBe(true)
+    expect(parseIncludeDictionaries('true')).toBe(true)
+
+    const hidden = filterSchemes(combined, { country: 'cn' })
+    expect(hidden.some((s) => s.id === sampleDict.id)).toBe(false)
+
+    const shown = filterSchemes(combined, { country: 'cn', includeDictionaries: true })
+    expect(shown.some((s) => s.id === sampleDict.id)).toBe(true)
   })
 })

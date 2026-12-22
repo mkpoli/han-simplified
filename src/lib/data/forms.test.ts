@@ -166,4 +166,22 @@ describe('cn-1977 dataset integrity', () => {
     expect(iter).toBeDefined()
     expect(formById.get(iter!.form)?.codepoint).toBe('U+3005')
   })
+
+  it('validates 1930s civic lists from issue #3133 (cn-1935-lunyu-4, cn-1933-quyuan, cn-1931-xuzemin, cn-1934 Shenbao edition)', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    expect(dataset.schemes.find((s) => s.id === 'cn-1935-lunyu-4')?.state).toBe('checked')
+    expect(dataset.entries.filter((e) => e.scheme === 'cn-1935-lunyu-4').length).toBe(30)
+    expect(dataset.sightings.filter((s) => s.edition === 'cn-1935-lunyu-4-1935').length).toBe(60)
+
+    expect(dataset.schemes.find((s) => s.id === 'cn-1933-quyuan')?.state).toBe('checked')
+    expect(dataset.entries.filter((e) => e.scheme === 'cn-1933-quyuan').length).toBe(300)
+    expect(dataset.sightings.filter((s) => s.edition === 'cn-1933-quyuan-1933').length).toBe(600)
+
+    expect(dataset.schemes.find((s) => s.id === 'cn-1931-xuzemin')?.state).toBe('listed')
+    expect(dataset.pages.filter((p) => p.edition === 'cn-1931-xuzemin-1931').length).toBe(60)
+
+    expect(dataset.editions.filter((e) => e.scheme === 'cn-1934').length).toBe(2)
+  })
 })

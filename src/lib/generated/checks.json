@@ -174,5 +174,21 @@
     "printed": 300,
     "counted": 300,
     "note": "Preface states 先选出手头常用的三百个字来作為第一期推行的字彙; verified across pp. 3–4 (78+78+78+65 character pairs + 叠字→々)."
+  },
+  {
+    "scheme": "cn-1935-lunyu-4",
+    "section": "",
+    "metric": "entries",
+    "printed": 30,
+    "counted": 30,
+    "note": "Boxed notice titled 論語第四批簡筆字卅個 on p. 925 of 論語半月刊第67期 (1935-06-16); all 30 pairs boxed and verified."
+  },
+  {
+    "scheme": "cn-1933-quyuan",
+    "section": "",
+    "metric": "entries",
+    "printed": 300,
+    "counted": 300,
+    "note": "Postscript states 上面三百个俗字; verified across pp. 306–307 (84+92+92+32 = 300 main pairs, with parenthetical analogical/variant notes in footnotes)."
   }
 ]

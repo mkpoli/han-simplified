@@ -88,6 +88,13 @@ const SECTION_LABELS: Record<string, string> = {
   'table-2': '手頭字第一期字彙（二）',
   'table-3': '手頭字第一期字彙（三）',
   'table-4': '手頭字第一期字彙（四）',
+  // cn-1935-lunyu-4
+  'batch-4': '第四批簡筆字卅個',
+  // cn-1933-quyuan
+  'p1-top': '第306頁 上欄',
+  'p1-bot': '第306頁 下欄',
+  'p2-top': '第307頁 上欄',
+  'p2-bot': '第307頁 下欄',
 }
 
 export function sectionLabel(section: string): string {

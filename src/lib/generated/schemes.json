@@ -39,6 +39,19 @@
     "state": "checked"
   },
   {
+    "id": "cn-1934-xuzemin-550",
+    "country": "cn",
+    "year": 1934,
+    "title": "550俗字表",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "徐則敏（《論語》半月刊第43–45期）",
+    "adopted_on": "1934-07-16",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "checked"
+  },
+  {
     "id": "cn-1935-lunyu-4",
     "country": "cn",
     "year": 1935,

@@ -190,5 +190,13 @@
     "printed": 300,
     "counted": 300,
     "note": "Postscript states 上面三百个俗字; verified across pp. 306–307 (84+92+92+32 = 300 main pairs, with parenthetical analogical/variant notes in footnotes)."
+  },
+  {
+    "scheme": "cn-1934-xuzemin-550",
+    "section": "",
+    "metric": "entries",
+    "printed": 550,
+    "counted": 560,
+    "note": "標題作「550俗字表」（第1007頁誤作「500楷字對照表」），實排28欄×20行共560組；第26欄18–20行「達/過/遠」與第28欄10行「國（誤作花）」依原表手寫字校注。"
   }
 ]

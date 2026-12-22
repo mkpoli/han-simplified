@@ -1604,5 +1604,104 @@
     "width": 849,
     "height": 1234,
     "image_key": "pages/d98cd1ad2f7bd361511eea903ba14b808d34d38ed300b032e74d3f7bb39bce12"
+  },
+  {
+    "edition": "cn-1934-xuzemin-550-1934",
+    "seq": 1,
+    "printed_label": "43:916",
+    "side": "full",
+    "raw_sha256": "bcdaa6a7bf5b8d3e29d839c839353c59507bae3db84cb23275b5b779672a7067",
+    "transform": "none",
+    "width": 2069,
+    "height": 2867,
+    "image_key": "pages/bcdaa6a7bf5b8d3e29d839c839353c59507bae3db84cb23275b5b779672a7067"
+  },
+  {
+    "edition": "cn-1934-xuzemin-550-1934",
+    "seq": 2,
+    "printed_label": "43:917",
+    "side": "full",
+    "raw_sha256": "17244040d43083394ef4aaed042ae51a2c8a59c6c63e36ffa6267b6a257c7191",
+    "transform": "none",
+    "width": 2069,
+    "height": 2867,
+    "image_key": "pages/17244040d43083394ef4aaed042ae51a2c8a59c6c63e36ffa6267b6a257c7191"
+  },
+  {
+    "edition": "cn-1934-xuzemin-550-1934",
+    "seq": 3,
+    "printed_label": "43:918",
+    "side": "full",
+    "raw_sha256": "a1411d721cb742ab2bdf9a16097206f221e11a716841f383fd12c75c4baabfa7",
+    "transform": "none",
+    "width": 2069,
+    "height": 2867,
+    "image_key": "pages/a1411d721cb742ab2bdf9a16097206f221e11a716841f383fd12c75c4baabfa7"
+  },
+  {
+    "edition": "cn-1934-xuzemin-550-1934",
+    "seq": 4,
+    "printed_label": "44:962",
+    "side": "full",
+    "raw_sha256": "996e455b5611e735c2022d2852ad100be821f1c03f2c30fa83fae5e6218835c6",
+    "transform": "none",
+    "width": 2046,
+    "height": 2859,
+    "image_key": "pages/996e455b5611e735c2022d2852ad100be821f1c03f2c30fa83fae5e6218835c6"
+  },
+  {
+    "edition": "cn-1934-xuzemin-550-1934",
+    "seq": 5,
+    "printed_label": "44:963",
+    "side": "full",
+    "raw_sha256": "9c2711d9f40c5849fcecd70b056e98e0e69b53af54621d012c07bdd9dcab48cb",
+    "transform": "none",
+    "width": 2046,
+    "height": 2859,
+    "image_key": "pages/9c2711d9f40c5849fcecd70b056e98e0e69b53af54621d012c07bdd9dcab48cb"
+  },
+  {
+    "edition": "cn-1934-xuzemin-550-1934",
+    "seq": 6,
+    "printed_label": "44:964",
+    "side": "full",
+    "raw_sha256": "52370c8139c6f5e50aeff12346e1eb5d6751baaef49f458a423dd023b583e6a5",
+    "transform": "none",
+    "width": 2046,
+    "height": 2859,
+    "image_key": "pages/52370c8139c6f5e50aeff12346e1eb5d6751baaef49f458a423dd023b583e6a5"
+  },
+  {
+    "edition": "cn-1934-xuzemin-550-1934",
+    "seq": 7,
+    "printed_label": "45:1005",
+    "side": "full",
+    "raw_sha256": "b1582f95345d6e75e144666d4b94933c908dcb02c110d6d4e97158c60b719ead",
+    "transform": "none",
+    "width": 2046,
+    "height": 2859,
+    "image_key": "pages/b1582f95345d6e75e144666d4b94933c908dcb02c110d6d4e97158c60b719ead"
+  },
+  {
+    "edition": "cn-1934-xuzemin-550-1934",
+    "seq": 8,
+    "printed_label": "45:1006",
+    "side": "full",
+    "raw_sha256": "4d217d2c093a1e13303f46b61cdc4584482883fd4a3975739cff18edab4dba8c",
+    "transform": "none",
+    "width": 2046,
+    "height": 2859,
+    "image_key": "pages/4d217d2c093a1e13303f46b61cdc4584482883fd4a3975739cff18edab4dba8c"
+  },
+  {
+    "edition": "cn-1934-xuzemin-550-1934",
+    "seq": 9,
+    "printed_label": "45:1007",
+    "side": "full",
+    "raw_sha256": "676c80fdbc9b59d379f23c000cb18b34385f6073d5b38a5595e0af990053dfeb",
+    "transform": "none",
+    "width": 2046,
+    "height": 2859,
+    "image_key": "pages/676c80fdbc9b59d379f23c000cb18b34385f6073d5b38a5595e0af990053dfeb"
   }
 ]

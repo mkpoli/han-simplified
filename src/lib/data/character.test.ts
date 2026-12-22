@@ -4,9 +4,11 @@ import { resolve } from 'node:path'
 import {
   buildHeadAppearances,
   collectSchemeIds,
+  findFormPreview,
   formatCodepoints,
   normalizeCharParam,
   resolveHeadsForChar,
+  resolveHeadsForForm,
   type HeadsPayload,
 } from './character'
 import type { SchemeBundle } from './forms'
@@ -62,5 +64,28 @@ describe('character lookup helpers', () => {
     const cn1964 = appearances.find((a) => a.scheme.id === 'cn-1964')
     expect(cn1964).toBeDefined()
     expect(cn1964?.entries[0]?.formRendered.text).toBe('发')
+  })
+
+  test('resolveHeadsForForm resolves unencoded heads, unencoded forms, and ignores inherited keys', () => {
+    const unencHead = resolveHeadsForForm(headsPayload, 'f-cn1977-446')
+    expect(unencHead.map((h) => h.id)).toEqual(['h-cn1977-446'])
+
+    const unencForm = resolveHeadsForForm(headsPayload, 'f-cn1935-001')
+    expect(unencForm.length).toBeGreaterThan(0)
+
+    expect(resolveHeadsForForm(headsPayload, 'constructor')).toEqual([])
+    expect(resolveHeadsForForm(headsPayload, '__proto__')).toEqual([])
+    expect(resolveHeadsForForm(headsPayload, 'f-nonexistent')).toEqual([])
+  })
+
+  test('findFormPreview returns form metadata and scan crop for unencoded forms', () => {
+    const heads = resolveHeadsForForm(headsPayload, 'f-cn1977-446')
+    const bundles = new Map<string, SchemeBundle>()
+    for (const sid of collectSchemeIds(heads)) {
+      bundles.set(sid, loadJson<SchemeBundle>(`scheme-${sid}.json`))
+    }
+    const preview = findFormPreview('f-cn1977-446', bundles)
+    expect(preview.form?.id).toBe('f-cn1977-446')
+    expect(preview.crop).not.toBeNull()
   })
 })

@@ -2004,5 +2004,707 @@
       320,
       1600
     ]
+  },
+  {
+    "image_key": "pages/8ed167724878d8dd23c31a74d24177740de6bcd18ff10155144e66f6f31195d3",
+    "edition": "cn-1935-lunyu-1-3-1935",
+    "page": 1,
+    "sha256": "46d40e6afd02edad7a05f5a2085419ee8944cd7a247ca5855933e03e852babd9",
+    "width": 2168,
+    "height": 2951,
+    "widths": [
+      320,
+      1600,
+      2168
+    ]
+  },
+  {
+    "image_key": "pages/51d8fd0ac800a62165bbe3dfd5952567b7789ae440b985c6b2b713908c4fbb70",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 1,
+    "sha256": "60828656d8164e71311862b41b980abf4bac59615387a08e6476e65a0d61d0cd",
+    "width": 788,
+    "height": 1101,
+    "widths": [
+      320,
+      1600,
+      788
+    ]
+  },
+  {
+    "image_key": "pages/458269035945d2c8e4a671aa4e2898aed8f22c72035d9fc30edb6a1232e4b5a8",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 2,
+    "sha256": "2baa267c7281e70b01f0cf94ab5a07e2ec871350e8fad9bc0cb6a95f4c5fd2cb",
+    "width": 762,
+    "height": 1066,
+    "widths": [
+      320,
+      1600,
+      762
+    ]
+  },
+  {
+    "image_key": "pages/949fec367d45fe806409067e1a7e636a222aa55bfa81381d22acfd61127af024",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 3,
+    "sha256": "ca5d0d57f10ef942bc701d515c597620d18a0734c2e5787826f09660d625a5c9",
+    "width": 658,
+    "height": 1000,
+    "widths": [
+      320,
+      1600,
+      658
+    ]
+  },
+  {
+    "image_key": "pages/df9f9f770572ea2b0c11904f5da901ccc3d188f1416c07c2350dab7fc6b58a27",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 4,
+    "sha256": "b1bb758ed8551c970c2e6fd915738cc1a2aaccbd2b6ff040a77188db24d70a68",
+    "width": 636,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      636
+    ]
+  },
+  {
+    "image_key": "pages/257d914f33fae77ba5eeaa0af64d5cd7b7975fc4f8ca5032abcbcfe42a5901cc",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 5,
+    "sha256": "2572690e8b532dbf40a7dad050b877eb575c64403efd155629cf7456937574a1",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/5d92143618c517fd6ad93a58161cb7080152b162dba893951de8e72c7e820b59",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 6,
+    "sha256": "0c4bd11b0415af9f774cead4ffb8a8c7a0bfc46ee328b8539b9dabb235e3c015",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/96f8c2da064c53ed7456da6b4a8c0d4fceceb7e2321b79641f3b5ce9b43ef7e6",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 7,
+    "sha256": "449cfbd43cee2076145d94ebf113dbbe360bc2bcd81141dde620c5a57d77a21a",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/d28c00f17c15bc357827e039d6a49a3403fc4706967bee9b2fc62cbc329b7d52",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 8,
+    "sha256": "f439531eb9bf95b83c299b01adb390d7c60df10aa8778189165cf5ebf3674ca0",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/8f85e3aa42022fe21bb82565e33eb0f3f9a8e89a3c7a8a5edf03efbd0d4d1ba5",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 9,
+    "sha256": "845b2004e1d539b784b0944d7a8d782b718ac66937cd0567021072c3a5531578",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/d4075b17b63619e777f0858dbba5d440f4547ff03ee1e49734dc33b6ee035812",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 10,
+    "sha256": "ac6ad9ff131bd74aab5d737b195e316756f6f0e95061505db6b5bd5de4c64531",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/75b95763c1a3dbaced6f716db2cd3c36a50f16d2627f4bdb4fa95fc7e138b182",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 11,
+    "sha256": "25e2a9b2ab5f72e9f11d8a606bc519337b7417bb0eddf2dc146f9d1632761e30",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/f69dcb623c81049364b70ae561aaa6d6b4032404014b57c67b15f8893657ffac",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 12,
+    "sha256": "708a3869e1755730818cfae9963db214c65e9481fd08f34b61eff06a1ba6a35e",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/1c89ca29e312d41cfa4586b55c0e1251642fac04f664434b05bb1387b58c05d2",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 13,
+    "sha256": "a66059904afcd65aed269fae7ee95cf45b1847f4a435296f19c309e44d55faa3",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/16c898f57d7fc5d91676d9d5c87ef571479d96e2f1a9cfbbaed4d160bc3ad9a4",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 14,
+    "sha256": "8789e9256ac1e7add3bf0369746ad6198b367be9b6221ae21d767058d0f73c74",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/fd1188eb23818a983cf1f5f2a4fae6360d763d328328ddc19097567b3bee52d3",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 15,
+    "sha256": "81c7d262e19cb7c67683eb697962ddffd02bf1192ae4711e946feb09918c60a4",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/b731552046ea0721d021b7d896fe40c96cb79c846c63948e0d402a66b3e7bb09",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 16,
+    "sha256": "63d75922755a4050ea01fecf5ec75da6730bf719602b00d2d294dac1302222bd",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/ec951c64bcbf39d38aefe67b1aa6397ba88c92cf0418ec1b3f85b0a932c9171a",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 17,
+    "sha256": "c9012e8b860c09688571c9c55cc6103599f94f9cbc5a82b1fd7f1b77eccfcc09",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/e03d19381acc9bc33e2a26dcbeb5ca99176818163c11c150515aaf3fe15e3cfc",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 18,
+    "sha256": "2f756729f8a5e355af3cc7135b870ca949eee3706ccee5a1916873f82530bd43",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/e895301c9b9c6aec99cac9ba71cdeb6ad11690738f89703a66a5a2000e2a6f04",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 19,
+    "sha256": "da0696c8e2af8e228aa00ada3785365b6c566304d0b8802d552813fc8b3cf0fe",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/5820ea796b2393f9b57fc03b562bacb525dde212a457e118a06f2ada94646428",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 20,
+    "sha256": "d024648730d8fc050bbc382a7c31cec12a93cf31966d80464f07744bd9724eb1",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/42265e5800a37315d9a9f027162560408d60f243ebf8e5f30adedbdaddbfdacd",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 21,
+    "sha256": "3c7cb1d08666628614818f322f3754ed1d3d5dda224acf1d8c03c959c535f321",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/c5759f0a1877c39fa0fe157ed10413543587f781d70d1f8b241d89a77f0f98ef",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 22,
+    "sha256": "7c4e17583f27248472cd1f3eea9aea84292576091b35c5636c896e2707e62611",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/e846f7c0ee033cfe2ee94031cf15d8746a0a94052b4fbb6819a459c738ac9934",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 23,
+    "sha256": "30179ce2b52891806faf3dac623a92ea95d803ade92d72b1a9708fed0f8418c5",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/dc9b67446caf0ced9ec5d2229654068aea79fc85785bc3dc4213d05c7be0d03b",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 24,
+    "sha256": "7d82db80349be6ae9c5e31db05e6ebfdd21d7c40e73135306f9e6d4f6b7bec78",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/cd6adc4703c06448286e327413b767c987116f0c2c999f74ed32128186dd0ac8",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 25,
+    "sha256": "5b2e3b8bbc8446542e99322d3786ba6235d7d5aec8c47b6d16dd1441bfd9ebe8",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/8aa6aeb11c7e82cbba20c01a798543ba3eec14efdf4137242592b60dc09a05d1",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 26,
+    "sha256": "be268d3ad426c8253595300b0fec69dfbb182d309783427f5b5cb0929eea16a7",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/7328ed571c9ea6d87badd052ab1d7466fbab405ebf3b815d9a6c3d4725ffa99a",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 27,
+    "sha256": "30c78985ce0b443b0cc5122bbfb9b952d42021985f8837a52c4ce6cfad8bfd25",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/bd9ecc45c62d692c8c4feacf2c545d9822685813806f12fd2ec17e8c6ee2a479",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 28,
+    "sha256": "8d5891a05d137c686e1a25f92aa7cdf94c85e5389a7e6969374940c2b742837f",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/5e468f6afd6e42ef843e6e4d1ede80a4cdacaebaf768d193bdeaca6ec3453e2c",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 29,
+    "sha256": "5000f0c5f8c86ea15ac3d099a4bfb59e65dec4eea5c59749550941b5bd10c807",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/ffca8ec0e7d3cb1fd5cbe87eb939df16b7140de0a47ea95f387c3d01e3aaefcf",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 30,
+    "sha256": "59e8b0ca607759f80b3ace94a7f3b10e381ea398559f65c4641b13be5151c216",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/10a9981e2536c1d926bbe5adac837f7324d23def9d969ee062c4f21250ea40db",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 31,
+    "sha256": "4551dd66868ac393835e0da7544081f5071939f5da84358f43b253710c73f317",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/62c6826b0354438f969e70c3abf7c56f68ecdf29994f4805c985346f28bf0f0f",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 32,
+    "sha256": "062404c652d35dbd7b483bea9f2a2199c735b9e4f9a27e13719aaedd395be33b",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/dbe84bb4205ffd61e2ff700a763b90d411bc3cf32b9f768d68ce5e362276828c",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 33,
+    "sha256": "3d14e4159b7fb3dd2f1400f54701f5dd461c3b2deec707c6a7f339906cc16ccc",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/9a9f89a8e4d8721c4e12a17e2b8f3c82aa76640062a599a006e7e757a86470cf",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 34,
+    "sha256": "0422af6002798287c3d4e64015f538a65af14e52cfc8342f193b68dcd3107592",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/22ff451ab91322715fb530ae2d4031b392bba9f1f85dcb4abdf10f648117294d",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 35,
+    "sha256": "d820de536c79d5fdcb9f9703a112c1ef803e049d8d818f38ed8ffd767ed8a176",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/c0884d52df435673c2b5ca0c0ec08af6582afe2b1ca572facb4b0dc967b90f76",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 36,
+    "sha256": "7dd79e42b6803b50e9be0b742aeae183a72330e297ab559194961168da74c2b6",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/ae746d7b46a1b07d326a84eb4bed4e45414bf272ae8567980c81aca07736ff8d",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 37,
+    "sha256": "f04f7e478169c1ae22c9b9c4169b0cb56e7c925c341fc55d053ec33428b9a779",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/c4f0d9a86f1474ed668959c0978d8c5b7c0e120e0c8fd9478692b1c7380ac3e5",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 38,
+    "sha256": "4a4f23a0329dadde50ba955c1408fa18705c46405068219aa7fdd46e3ee26121",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/25dff399e806acf69dcb772620a70d2b7db4ef2e7e1463f21591df4182386b23",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 39,
+    "sha256": "cc67101c826953f26b92f3374b18a2fe49bb137b27832913da04d6ca3d606793",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/04442fb0904e62fce2920677588add690840876927236d1ef2d6dc44c1b45ff5",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 40,
+    "sha256": "d92cd88dcdc3013ea457460a8ab9e3da3352567abc4d89c9fc1b894f39461bfd",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/aade52d24a6e34da67c50ff0b80342772889f606865190775d56f94394e145be",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 41,
+    "sha256": "ae753f7e4f7fb5d6fd2548c3db4f9fdfd9b7939c0e9341b7cf6fe618174a5dc0",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/18c71aa69b1cefd8cf13f90d995b364a88a5d55f3d569e7f385b2cd5d69d865b",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 42,
+    "sha256": "4286b9ab8ba2146fb16ba652f1adf1c14ad8fb15f0a2b5cf92bb6ee7cfbad3a7",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/859c3b3af3c849351879ae346cb25e713c599d01e5201d0c4dfa635eb62fefa8",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 43,
+    "sha256": "ddea1e3442615a7172ffde4d590d190ff6dd52f9ef0ef405f7d6aac0ee750804",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/b68e4fa8533cbac1834838ce191c79c77c28a2e8d0ad504fbdccff8c208d813a",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 44,
+    "sha256": "252cfb72452f037ddc3aa2b547b010d7be1d2f94766df65763815cf3d4c48333",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/9f9d24c4986173f79f8292825c18a124f837ffc6ef0d489c65e038e436081f38",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 45,
+    "sha256": "c547ec74ced5094de9a92bc4c72b6be6c4a18b3ebfc0464381d9c38cb159da1c",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/926084f9e187b3a6a07de98a2fa88aa4c3ed4f694453920b96ca5e14f146ad39",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 46,
+    "sha256": "bacabc1b074b24c735c9c4863281f7043baf8b05c8a9b186a56d56c40e72c2ea",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/ab4928839be9a557380511617c2c86e85ca5f53460646cb4d31d31e900ac5301",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 47,
+    "sha256": "2dde2478911613f74674f1c313e63204fe8e735f8ae2e14ed57044fb66308843",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/fa3ec232919d54f3ec14c56798c0589855b816690ebe4f4497490c369ae9d9aa",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 48,
+    "sha256": "54b3526fd993a332fec3ef747a36a75f390717cd92f78ca2d2fb2abd56da3f45",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/644f2da2641617b40a75ebd05a69153b1c66da59c95cdb05262e8f93920b0396",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 49,
+    "sha256": "8de70699ce270f1ea8ed0acf95d38d76d623d4935b0c9c48f0b2a2d450a9e327",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/c3fbef76842eac81cda09d105112472c617d6675f697dbd57b9b072b983b6b8e",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 50,
+    "sha256": "85b619242c49a077a0ba4682b47c69ed6f498230110c1a8c0e699f2a64503b08",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/282bf2e26c6bb1299a1f1a10db3741a2a277bee581a0412bb521b857d47a84e3",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 51,
+    "sha256": "30c23d0736009e9b6b6330802a97fcd4081a8be6799a91b3d3cb5e92018c34b8",
+    "width": 680,
+    "height": 1031,
+    "widths": [
+      320,
+      1600,
+      680
+    ]
+  },
+  {
+    "image_key": "pages/d5947b1cf6b8bb06027f2dffcf5eba5fc7e43882b7bf1626dbf5f26863662a1a",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 52,
+    "sha256": "36e2bf72e17c3b72c33c8dd5db699afdbc8cecad48981964d9333124a6de869f",
+    "width": 715,
+    "height": 1054,
+    "widths": [
+      320,
+      1600,
+      715
+    ]
+  },
+  {
+    "image_key": "pages/805401a04a7bdfd65d5b07875522789ceb61d29a56a88f5a1eb2152d33db8183",
+    "edition": "cn-1935-xuzemin-1935",
+    "page": 53,
+    "sha256": "bda353233f37c0d330aa93563ccbed8ffe7a86576190d25ca7ecdad3c7e84ef8",
+    "width": 771,
+    "height": 1101,
+    "widths": [
+      320,
+      1600,
+      771
+    ]
   }
 ]

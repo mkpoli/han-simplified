@@ -224,4 +224,26 @@ describe('cn-1977 dataset integrity', () => {
     expect(baseByEntry.get(yuan!.id)).toContain('U+9060')
     expect(formById.get(yuan!.form)?.codepoint).toBe('U+8FDC')
   })
+
+  it('validates cn-1935-lunyu-1-3 (106 entries, 212 sightings across 4 sections) and cn-1935-xuzemin (53 pages)', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    const lunyu = dataset.schemes.find((s) => s.id === 'cn-1935-lunyu-1-3')
+    expect(lunyu?.state).toBe('checked')
+
+    const entries = dataset.entries.filter((e) => e.scheme === 'cn-1935-lunyu-1-3')
+    expect(entries.length).toBe(106)
+    expect(entries.filter((e) => e.section === 'batch-1').length).toBe(26)
+    expect(entries.filter((e) => e.section === 'batch-2').length).toBe(25)
+    expect(entries.filter((e) => e.section === 'batch-3').length).toBe(30)
+    expect(entries.filter((e) => e.section === 'existing-type').length).toBe(25)
+
+    const sightings = dataset.sightings.filter((s) => s.edition === 'cn-1935-lunyu-1-3-1935')
+    expect(sightings.length).toBe(212)
+
+    const xuzemin = dataset.schemes.find((s) => s.id === 'cn-1935-xuzemin')
+    expect(xuzemin?.state).toBe('listed')
+    expect(dataset.pages.filter((p) => p.edition === 'cn-1935-xuzemin-1935').length).toBe(53)
+  })
 })

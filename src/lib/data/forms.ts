@@ -88,6 +88,11 @@ const SECTION_LABELS: Record<string, string> = {
   'table-2': '手頭字第一期字彙（二）',
   'table-3': '手頭字第一期字彙（三）',
   'table-4': '手頭字第一期字彙（四）',
+  // cn-1935-lunyu-1-3
+  'batch-1': '第一批',
+  'batch-2': '第二批',
+  'batch-3': '第三批',
+  'existing-type': '通行鉛字',
   // cn-1935-lunyu-4
   'batch-4': '第四批簡筆字卅個',
   // cn-1933-quyuan

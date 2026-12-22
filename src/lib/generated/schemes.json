@@ -52,6 +52,19 @@
     "state": "checked"
   },
   {
+    "id": "cn-1935-lunyu-1-3",
+    "country": "cn",
+    "year": 1935,
+    "title": "論語實行簡筆字啓事（第一至三批）",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "論語半月刊（第64期）",
+    "adopted_on": "1935-05-01",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "checked"
+  },
+  {
     "id": "cn-1935-lunyu-4",
     "country": "cn",
     "year": 1935,
@@ -63,6 +76,19 @@
     "withdrawn_on": "",
     "replaces": [],
     "state": "checked"
+  },
+  {
+    "id": "cn-1935-xuzemin",
+    "country": "cn",
+    "year": 1935,
+    "title": "怎樣學簡字",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "徐則敏",
+    "adopted_on": "1935-07",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "listed"
   },
   {
     "id": "cn-1935",

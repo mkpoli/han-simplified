@@ -78,7 +78,7 @@ function makeFormNode(
   const bases = side.bundle.bases[entry.id] ?? []
   const unchanged = side.isInventory && bases.length === 0
   const sightings = side.bundle.sightings[entry.id] ?? []
-  const sighting = sightings.find((s) => s.role === 'form') ?? sightings[0] ?? null
+  const sighting = sightings.find((s) => s.role === 'form') ?? null
   const page = sighting ? (side.pageBySeq.get(sighting.page) ?? null) : null
   return {
     formId,

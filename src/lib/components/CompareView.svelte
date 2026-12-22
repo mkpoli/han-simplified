@@ -4,8 +4,9 @@
   import {
     COMPARE_FILTERS,
     buildCompareClusters,
+    compareClusterHeight,
+    compareNodeY,
     filterCompareClusters,
-    type CompareCluster,
     type CompareFilter,
     type CompareFormNode,
   } from '$lib/data/compare'
@@ -96,16 +97,6 @@
       ? href(`/char/${encodeURIComponent(node.rendered.text)}`)
       : href(`/form/${encodeURIComponent(node.formId)}`)
   }
-
-  function nodeY(index: number, count: number, height: number): number {
-    if (count <= 1) return height / 2
-    return ((index + 0.5) / count) * height
-  }
-
-  function clusterSvgHeight(c: CompareCluster): number {
-    const maxN = Math.max(c.leftNodes.length, c.headNodes.length, c.rightNodes.length, 1)
-    return Math.max(64, maxN * 48)
-  }
 </script>
 
 <div class="page stack compare-page">
@@ -195,47 +186,48 @@
   {:else}
     <div class="cluster-grid">
       {#each visible as cluster (cluster.id)}
-        {@const h = clusterSvgHeight(cluster)}
-        <article class="cluster-card">
-          <div class="col col-left">
-            <span class="col-cap mono">{leftScheme?.year ?? leftId}</span>
-            <div class="node-stack" style:min-block-size="{h}px">
-              {#each cluster.leftNodes as node (node.formId)}
-                {@const link = nodeHref(leftId, node)}
-                {#if node.absent}
-                  <span class="node is-absent" title={t('table.notListed')}>·</span>
-                {:else if link}
-                  <a class="node is-left" href={link} lang={leftLang} title={node.condition || node.footnote || undefined}>
-                    {#if (view === 'photo' || view === 'both') && node.sighting && node.page}
-                      <GlyphCrop
-                        imageKey={node.page.image_key}
-                        pageWidth={node.page.width}
-                        pageHeight={node.page.height}
-                        x={node.sighting.x}
-                        y={node.sighting.y}
-                        w={node.sighting.w}
-                        h={node.sighting.h}
-                        alt={node.rendered.text || node.rendered.ids || node.formId}
-                        height={30}
-                      />
-                    {/if}
-                    {#if view === 'type' || view === 'both' || !node.sighting}
-                      <span class="glyph">{node.rendered.text || node.rendered.ids || t('book.unencoded')}</span>
-                    {/if}
-                  </a>
-                {:else}
-                  <span class="node is-left" lang={leftLang}>
-                    {node.rendered.text || node.rendered.ids || t('book.unencoded')}
-                  </span>
-                {/if}
-              {/each}
-            </div>
+        {@const h = compareClusterHeight(cluster)}
+        <article class="cluster-card" style:--stack-h="{h}px">
+          <span class="col-cap col-left mono">{leftScheme?.year ?? leftId}</span>
+          <span class="col-cap col-mid">{t('char.head')}</span>
+          <span class="col-cap col-right mono">{rightScheme?.year ?? rightId}</span>
+
+          <div class="node-stack col-left" style:--rows={cluster.leftNodes.length}>
+            {#each cluster.leftNodes as node (node.formId)}
+              {@const link = nodeHref(leftId, node)}
+              {#if node.absent}
+                <span class="node is-absent" title={t('table.notListed')}>·</span>
+              {:else if link}
+                <a class="node is-left" href={link} lang={leftLang} title={node.condition || node.footnote || undefined}>
+                  {#if (view === 'photo' || view === 'both') && node.sighting && node.page}
+                    <GlyphCrop
+                      imageKey={node.page.image_key}
+                      pageWidth={node.page.width}
+                      pageHeight={node.page.height}
+                      x={node.sighting.x}
+                      y={node.sighting.y}
+                      w={node.sighting.w}
+                      h={node.sighting.h}
+                      alt={node.rendered.text || node.rendered.ids || node.formId}
+                      height={30}
+                    />
+                  {/if}
+                  {#if view === 'type' || view === 'both' || !node.sighting}
+                    <span class="glyph">{node.rendered.text || node.rendered.ids || t('book.unencoded')}</span>
+                  {/if}
+                </a>
+              {:else}
+                <span class="node is-left" lang={leftLang}>
+                  {node.rendered.text || node.rendered.ids || t('book.unencoded')}
+                </span>
+              {/if}
+            {/each}
           </div>
 
-          <svg class="edges" viewBox={`0 0 64 ${h}`} width="64" height={h} aria-hidden="true">
+          <svg class="edges edges-left" viewBox={`0 0 64 ${h}`} preserveAspectRatio="none" aria-hidden="true">
             {#each cluster.leftEdges as e, i (`l-${i}`)}
-              {@const y1 = nodeY(e.fromIdx, cluster.leftNodes.length, h)}
-              {@const y2 = nodeY(e.toIdx, cluster.headNodes.length, h)}
+              {@const y1 = compareNodeY(e.fromIdx, cluster.leftNodes.length, h)}
+              {@const y2 = compareNodeY(e.toIdx, cluster.headNodes.length, h)}
               {@const isAbsent = cluster.leftNodes[e.fromIdx]?.absent}
               <path
                 d={`M 0 ${y1} C 32 ${y1}, 32 ${y2}, 64 ${y2}`}
@@ -244,25 +236,23 @@
                 class:edge-same={e.sameForm}
                 class:edge-absent={isAbsent}
                 class:edge-limited={e.limited}
+                vector-effect="non-scaling-stroke"
               />
             {/each}
           </svg>
 
-          <div class="col col-mid">
-            <span class="col-cap">{t('char.head')}</span>
-            <div class="node-stack" style:min-block-size="{h}px">
-              {#each cluster.headNodes as head (head.id)}
-                <a class="node is-head" href={headHref(head)} lang="zh-Hant">
-                  <span class="glyph">{head.text || head.ids || head.form}</span>
-                </a>
-              {/each}
-            </div>
+          <div class="node-stack col-mid" style:--rows={cluster.headNodes.length}>
+            {#each cluster.headNodes as head (head.id)}
+              <a class="node is-head" href={headHref(head)} lang="zh-Hant">
+                <span class="glyph">{head.text || head.ids || head.form}</span>
+              </a>
+            {/each}
           </div>
 
-          <svg class="edges" viewBox={`0 0 64 ${h}`} width="64" height={h} aria-hidden="true">
+          <svg class="edges edges-right" viewBox={`0 0 64 ${h}`} preserveAspectRatio="none" aria-hidden="true">
             {#each cluster.rightEdges as e, i (`r-${i}`)}
-              {@const y1 = nodeY(e.fromIdx, cluster.headNodes.length, h)}
-              {@const y2 = nodeY(e.toIdx, cluster.rightNodes.length, h)}
+              {@const y1 = compareNodeY(e.fromIdx, cluster.headNodes.length, h)}
+              {@const y2 = compareNodeY(e.toIdx, cluster.rightNodes.length, h)}
               {@const isAbsent = cluster.rightNodes[e.toIdx]?.absent}
               <path
                 d={`M 0 ${y1} C 32 ${y1}, 32 ${y2}, 64 ${y2}`}
@@ -271,43 +261,41 @@
                 class:edge-same={e.sameForm}
                 class:edge-absent={isAbsent}
                 class:edge-limited={e.limited}
+                vector-effect="non-scaling-stroke"
               />
             {/each}
           </svg>
 
-          <div class="col col-right">
-            <span class="col-cap mono">{rightScheme?.year ?? rightId}</span>
-            <div class="node-stack" style:min-block-size="{h}px">
-              {#each cluster.rightNodes as node (node.formId)}
-                {@const link = nodeHref(rightId, node)}
-                {#if node.absent}
-                  <span class="node is-absent" title={t('table.notListed')}>·</span>
-                {:else if link}
-                  <a class="node is-right" href={link} lang={rightLang} title={node.condition || node.footnote || undefined}>
-                    {#if (view === 'photo' || view === 'both') && node.sighting && node.page}
-                      <GlyphCrop
-                        imageKey={node.page.image_key}
-                        pageWidth={node.page.width}
-                        pageHeight={node.page.height}
-                        x={node.sighting.x}
-                        y={node.sighting.y}
-                        w={node.sighting.w}
-                        h={node.sighting.h}
-                        alt={node.rendered.text || node.rendered.ids || node.formId}
-                        height={30}
-                      />
-                    {/if}
-                    {#if view === 'type' || view === 'both' || !node.sighting}
-                      <span class="glyph">{node.rendered.text || node.rendered.ids || t('book.unencoded')}</span>
-                    {/if}
-                  </a>
-                {:else}
-                  <span class="node is-right" lang={rightLang}>
-                    {node.rendered.text || node.rendered.ids || t('book.unencoded')}
-                  </span>
-                {/if}
-              {/each}
-            </div>
+          <div class="node-stack col-right" style:--rows={cluster.rightNodes.length}>
+            {#each cluster.rightNodes as node (node.formId)}
+              {@const link = nodeHref(rightId, node)}
+              {#if node.absent}
+                <span class="node is-absent" title={t('table.notListed')}>·</span>
+              {:else if link}
+                <a class="node is-right" href={link} lang={rightLang} title={node.condition || node.footnote || undefined}>
+                  {#if (view === 'photo' || view === 'both') && node.sighting && node.page}
+                    <GlyphCrop
+                      imageKey={node.page.image_key}
+                      pageWidth={node.page.width}
+                      pageHeight={node.page.height}
+                      x={node.sighting.x}
+                      y={node.sighting.y}
+                      w={node.sighting.w}
+                      h={node.sighting.h}
+                      alt={node.rendered.text || node.rendered.ids || node.formId}
+                      height={30}
+                    />
+                  {/if}
+                  {#if view === 'type' || view === 'both' || !node.sighting}
+                    <span class="glyph">{node.rendered.text || node.rendered.ids || t('book.unencoded')}</span>
+                  {/if}
+                </a>
+              {:else}
+                <span class="node is-right" lang={rightLang}>
+                  {node.rendered.text || node.rendered.ids || t('book.unencoded')}
+                </span>
+              {/if}
+            {/each}
           </div>
         </article>
       {/each}
@@ -403,33 +391,56 @@
 
   .cluster-card {
     display: grid;
-    grid-template-columns: 1fr 64px 1fr 64px 1fr;
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(2rem, 3.5rem)
+      minmax(2.6rem, max-content)
+      minmax(2rem, 3.5rem)
+      minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    row-gap: 0.35rem;
     align-items: center;
+    justify-items: center;
     border: 1px solid var(--border);
     border-radius: var(--radius-md, 6px);
     background: var(--surface);
     padding: 0.75rem 0.65rem;
   }
 
-  .col {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.35rem;
-  }
-
   .col-cap {
+    grid-row: 1;
     font-size: 0.7rem;
     color: var(--muted);
+    line-height: 1.2;
+  }
+
+  .col-left {
+    grid-column: 1;
+  }
+
+  .edges-left {
+    grid-column: 2;
+  }
+
+  .col-mid {
+    grid-column: 3;
+  }
+
+  .edges-right {
+    grid-column: 4;
+  }
+
+  .col-right {
+    grid-column: 5;
   }
 
   .node-stack {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-    align-items: center;
-    gap: 0.35rem;
+    grid-row: 2;
+    display: grid;
+    grid-template-rows: repeat(var(--rows, 1), minmax(0, 1fr));
+    place-items: center;
     inline-size: 100%;
+    block-size: var(--stack-h);
   }
 
   .node {
@@ -438,6 +449,7 @@
     justify-content: center;
     gap: 0.3rem;
     min-inline-size: 2.3rem;
+    max-inline-size: 100%;
     min-block-size: 2.2rem;
     padding: 0.15rem 0.4rem;
     border: 1px solid var(--border);
@@ -446,7 +458,8 @@
     color: var(--ink);
     text-decoration: none;
     font-size: 1.25rem;
-    line-height: 1.1;
+    line-height: 1;
+    white-space: nowrap;
   }
 
   a.node:hover {
@@ -464,9 +477,11 @@
   }
 
   .edges {
+    grid-row: 2;
     display: block;
-    align-self: end;
-    margin-block-end: 0.1rem;
+    inline-size: 100%;
+    block-size: var(--stack-h);
+    align-self: center;
     overflow: visible;
   }
 

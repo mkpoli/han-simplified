@@ -1,7 +1,12 @@
 import { describe, expect, test } from 'bun:test'
 import { readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
-import { buildCompareClusters, filterCompareClusters } from './compare'
+import {
+  buildCompareClusters,
+  compareClusterHeight,
+  compareNodeY,
+  filterCompareClusters,
+} from './compare'
 import type { SchemeBundle } from './forms'
 import type { HeadsPayload } from './table'
 
@@ -44,5 +49,22 @@ describe('scheme comparison graph clustering', () => {
     expect(bothDiffer.length).toBeGreaterThan(complex.length)
     expect(faOnly.length).toBe(1)
     expect(faOnly[0].headNodes.map((h) => h.text).sort()).toEqual(['發', '髮'])
+  })
+
+  test('computes uniform track heights and vertical centers matching equal grid bands', () => {
+    const clusters = buildCompareClusters(heads, cn1964, jp1949)
+    const threeHead = clusters.find((c) => c.headNodes.length === 3)
+    const twoHead = clusters.find((c) => c.headNodes.length === 2 && c.leftNodes.length <= 2 && c.rightNodes.length <= 2)
+    expect(threeHead).toBeDefined()
+    expect(twoHead).toBeDefined()
+
+    expect(compareClusterHeight(threeHead!)).toBe(144)
+    expect(compareClusterHeight(twoHead!)).toBe(96)
+    expect(compareNodeY(0, 1, 96)).toBe(48)
+    expect(compareNodeY(0, 2, 96)).toBe(24)
+    expect(compareNodeY(1, 2, 96)).toBe(72)
+    expect(compareNodeY(0, 3, 144)).toBe(24)
+    expect(compareNodeY(1, 3, 144)).toBe(72)
+    expect(compareNodeY(2, 3, 144)).toBe(120)
   })
 })

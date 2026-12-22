@@ -1896,5 +1896,113 @@
       1600,
       849
     ]
+  },
+  {
+    "image_key": "pages/bcdaa6a7bf5b8d3e29d839c839353c59507bae3db84cb23275b5b779672a7067",
+    "edition": "cn-1934-xuzemin-550-1934",
+    "page": 1,
+    "sha256": "2a887f66e2913af1aa9fe99ccbb1def8f3b8a875a913502522001ae4a274dcc0",
+    "width": 2069,
+    "height": 2867,
+    "widths": [
+      320,
+      1600
+    ]
+  },
+  {
+    "image_key": "pages/17244040d43083394ef4aaed042ae51a2c8a59c6c63e36ffa6267b6a257c7191",
+    "edition": "cn-1934-xuzemin-550-1934",
+    "page": 2,
+    "sha256": "febdbb27a4c3e8528180b1443bb3d36f1d8aad875fbd6accb857a2ccc5fdad45",
+    "width": 2069,
+    "height": 2867,
+    "widths": [
+      320,
+      1600
+    ]
+  },
+  {
+    "image_key": "pages/a1411d721cb742ab2bdf9a16097206f221e11a716841f383fd12c75c4baabfa7",
+    "edition": "cn-1934-xuzemin-550-1934",
+    "page": 3,
+    "sha256": "a30fe3902260b3a82a1834927dcb3be7d0374e821ad13122ed63a8f39898b933",
+    "width": 2069,
+    "height": 2867,
+    "widths": [
+      320,
+      1600
+    ]
+  },
+  {
+    "image_key": "pages/996e455b5611e735c2022d2852ad100be821f1c03f2c30fa83fae5e6218835c6",
+    "edition": "cn-1934-xuzemin-550-1934",
+    "page": 4,
+    "sha256": "9f840cf68054fc6370288a92867d1e9f4281a12548930e00b622a3e2f819eb4a",
+    "width": 2046,
+    "height": 2859,
+    "widths": [
+      320,
+      1600
+    ]
+  },
+  {
+    "image_key": "pages/9c2711d9f40c5849fcecd70b056e98e0e69b53af54621d012c07bdd9dcab48cb",
+    "edition": "cn-1934-xuzemin-550-1934",
+    "page": 5,
+    "sha256": "58dd01e071522f49f04459ff4da3ce8f277ada5a5a01c824802342e024dfb5cf",
+    "width": 2046,
+    "height": 2859,
+    "widths": [
+      320,
+      1600
+    ]
+  },
+  {
+    "image_key": "pages/52370c8139c6f5e50aeff12346e1eb5d6751baaef49f458a423dd023b583e6a5",
+    "edition": "cn-1934-xuzemin-550-1934",
+    "page": 6,
+    "sha256": "d0bbd2d13ece5f03453ac2d72df02ba12e147c1c8909941e5c8ab349d9c1a094",
+    "width": 2046,
+    "height": 2859,
+    "widths": [
+      320,
+      1600
+    ]
+  },
+  {
+    "image_key": "pages/b1582f95345d6e75e144666d4b94933c908dcb02c110d6d4e97158c60b719ead",
+    "edition": "cn-1934-xuzemin-550-1934",
+    "page": 7,
+    "sha256": "bed4ff416d315ede041563c0d6966bc1a0156739a420f05cdc4b7bf5c5df0a92",
+    "width": 2046,
+    "height": 2859,
+    "widths": [
+      320,
+      1600
+    ]
+  },
+  {
+    "image_key": "pages/4d217d2c093a1e13303f46b61cdc4584482883fd4a3975739cff18edab4dba8c",
+    "edition": "cn-1934-xuzemin-550-1934",
+    "page": 8,
+    "sha256": "e5b19f25ddfcf2384ad22bf3e3507881ba1d0f6bcdd12b03a78a46b22c852714",
+    "width": 2046,
+    "height": 2859,
+    "widths": [
+      320,
+      1600
+    ]
+  },
+  {
+    "image_key": "pages/676c80fdbc9b59d379f23c000cb18b34385f6073d5b38a5595e0af990053dfeb",
+    "edition": "cn-1934-xuzemin-550-1934",
+    "page": 9,
+    "sha256": "42de18ba8129c5c126dd86b278a86c310281925e7bb5af138ea971d4ad37045b",
+    "width": 2046,
+    "height": 2859,
+    "widths": [
+      320,
+      1600
+    ]
   }
 ]

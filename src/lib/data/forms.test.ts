@@ -184,4 +184,44 @@ describe('cn-1977 dataset integrity', () => {
 
     expect(dataset.editions.filter((e) => e.scheme === 'cn-1934').length).toBe(2)
   })
+
+  it('validates cn-1934-xuzemin-550 (560 entries, 1,120 sightings, 9 pages, printed misprints noted)', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    const scheme = dataset.schemes.find((s) => s.id === 'cn-1934-xuzemin-550')
+    expect(scheme?.state).toBe('checked')
+
+    const pages = dataset.pages.filter((p) => p.edition === 'cn-1934-xuzemin-550-1934')
+    expect(pages.length).toBe(9)
+
+    const entries = dataset.entries.filter((e) => e.scheme === 'cn-1934-xuzemin-550')
+    expect(entries.length).toBe(560)
+    expect(entries.filter((e) => e.section === 'p1005').length).toBe(280)
+    expect(entries.filter((e) => e.section === 'p1006').length).toBe(280)
+
+    const sightings = dataset.sightings.filter((s) => s.edition === 'cn-1934-xuzemin-550-1934')
+    expect(sightings.length).toBe(1120)
+
+    const formById = new Map(dataset.forms.map((f) => [f.id, f]))
+    const baseByEntry = new Map<string, string[]>()
+    for (const b of dataset.entry_bases) {
+      const list = baseByEntry.get(b.entry) ?? []
+      list.push(formById.get(b.form)?.codepoint ?? '')
+      baseByEntry.set(b.entry, list)
+    }
+
+    // Col 28 row 10: 國->国 (p. 1007 misprinted 花)
+    const guo = entries.find((e) => e.printed_row === 'c28-r10')
+    expect(guo).toBeDefined()
+    expect(baseByEntry.get(guo!.id)).toContain('U+570B')
+    expect(formById.get(guo!.form)?.codepoint).toBe('U+56FD')
+    expect(guo!.footnote).toContain('花')
+
+    // Col 26 rows 18-20: 遠->远, 達->达, 過->过 (p. 1007 shifted 達/過/遠)
+    const yuan = entries.find((e) => e.printed_row === 'c26-r18')
+    expect(yuan).toBeDefined()
+    expect(baseByEntry.get(yuan!.id)).toContain('U+9060')
+    expect(formById.get(yuan!.form)?.codepoint).toBe('U+8FDC')
+  })
 })

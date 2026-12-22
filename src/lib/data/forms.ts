@@ -95,6 +95,9 @@ const SECTION_LABELS: Record<string, string> = {
   'p1-bot': '第306頁 下欄',
   'p2-top': '第307頁 上欄',
   'p2-bot': '第307頁 下欄',
+  // cn-1934-xuzemin-550
+  p1005: '第1005頁 俗字表（一）',
+  p1006: '第1006頁 俗字表（二）',
 }
 
 export function sectionLabel(section: string): string {

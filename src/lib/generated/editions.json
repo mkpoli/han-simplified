@@ -106,5 +106,17 @@
     "retrieved_on": "2026-12-21",
     "sha256": "ebd6e74eea3c17e44073de2a3ae212d2e8eeb09597f6470dbd9b3320fca5b1d0",
     "note": "Greyscale scan, 1 page (p. 925); boxed 30-character list at top-left"
+  },
+  {
+    "id": "cn-1934-xuzemin-550-1934",
+    "scheme": "cn-1934-xuzemin-550",
+    "title": "550俗字表（《論語》半月刊第43–45期）",
+    "imprint": "《論語》半月刊第43期（1934-06-16，pp. 916–918）、第44期（1934-07-01，pp. 962–964）、第45期（1934-07-16，pp. 1005–1007）",
+    "holder": "Local scan copy",
+    "source_url": "",
+    "supplied_by": "渚",
+    "retrieved_on": "2026-12-22",
+    "sha256": "9e907a63a19a29e11976fe148a715f609459f2bff23ea78b0b13f3439a84abbc",
+    "note": "Bilevel scans, 9 pages across 3 issues: essay & classification (pp. 916–918, 962–964), handwritten 550俗字表 (pp. 1005–1006, 28×20 = 560 cells), and printed 500楷字對照表 (p. 1007, misprinted 500 for 550/560)"
   }
 ]

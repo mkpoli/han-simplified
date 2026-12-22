@@ -1,5 +1,6 @@
 <script lang="ts">
   import GlyphCrop from '$lib/components/GlyphCrop.svelte'
+  import { editionGlyphRotation } from '$lib/crop'
   import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import { sectionLabel } from '$lib/data/forms'
   import { schemeLang, type SchemeRow, type SchemeState } from '$lib/data/schema'
@@ -55,6 +56,7 @@
           h={data.crop.sighting.h}
           alt={displayLabel}
           height={64}
+          rotate={editionGlyphRotation(data.crop.sighting.edition)}
         />
       </div>
     {/if}

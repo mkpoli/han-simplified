@@ -2,6 +2,7 @@
   import { replaceState } from '$app/navigation'
   import { onMount, untrack } from 'svelte'
   import GlyphCrop from '$lib/components/GlyphCrop.svelte'
+  import { editionGlyphRotation } from '$lib/crop'
   import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import type { SchemeBundle } from '$lib/data/forms'
   import { schemeLang } from '$lib/data/schema'
@@ -425,6 +426,7 @@
                                 h={item.sighting.h}
                                 alt={item.rendered.text || item.rendered.ids || head.text}
                                 height={36}
+                                rotate={editionGlyphRotation(item.sighting.edition)}
                               />
                             {:else if view === 'photo' && !item.hasFormPhoto}
                               <span class="no-scan-wrap">

@@ -1,15 +1,17 @@
 import { describe, expect, it } from 'bun:test'
 import { readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
-import type { SchemeRow } from './schema'
 import type { SchemeBundle } from './forms'
 import {
+  detectPreset,
   indexSchemeBundle,
   matchesSearchQuery,
   matchesTableFilter,
   normalizeReading,
+  parseColsParam,
   resolveCell,
   schemesForPreset,
+  serializeColsParam,
   type HeadsPayload,
   type SearchIndexPayload,
 } from './table'
@@ -65,65 +67,30 @@ describe('comparison table logic', () => {
     expect(matchesSearchQuery(cang, allCols, indexes, '艹上', searchIdx)).toBe(true)
   })
 
-  it('appends active dictionary columns to presets only when includeDictionaries is enabled', () => {
-    const cnDict: SchemeRow = {
-      id: 'cn-1936-dict',
-      country: 'cn',
-      year: 1936,
-      title: '簡體字典',
-      kind: 'dictionary',
-      coverage: 'diff',
-      body: '編者',
-      adopted_on: '1936',
-      withdrawn_on: '',
-      replaces: [],
-      state: 'checked',
-    }
-    const jpDict: SchemeRow = {
-      id: 'jp-1950-dict',
-      country: 'jp',
-      year: 1950,
-      title: '略字辞典',
-      kind: 'dictionary',
-      coverage: 'diff',
-      body: '編者',
-      adopted_on: '1950',
-      withdrawn_on: '',
-      replaces: [],
-      state: 'checked',
-    }
-    const schemesById = new Map<string, SchemeRow>([
-      [cnDict.id, cnDict],
-      [jpDict.id, jpDict],
-    ])
-    const dictIds = [cnDict.id, jpDict.id]
+  it('parses and serializes preset and custom column lists including optional schemes and dictionaries', () => {
+    expect(parseColsParam(null)).toEqual({
+      preset: 'all',
+      cols: ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'],
+    })
+    expect(parseColsParam('cn')).toEqual({
+      preset: 'cn',
+      cols: ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977'],
+    })
 
-    expect(schemesForPreset('all', { includeDictionaries: false, dictionaryIds: dictIds, schemesById })).toEqual([
-      'cn-1934',
-      'cn-1935',
+    const custom = parseColsParam('cn-1964,sg-1969,cn-1936-dict,unknown,sg-1969', [
       'cn-1964',
-      'cn-1977',
-      'jp-1949',
-    ])
-    expect(schemesForPreset('all', { includeDictionaries: true, dictionaryIds: dictIds, schemesById })).toEqual([
-      'cn-1934',
-      'cn-1935',
-      'cn-1964',
-      'cn-1977',
-      'jp-1949',
-      'cn-1936-dict',
-      'jp-1950-dict',
-    ])
-    expect(schemesForPreset('cn', { includeDictionaries: true, dictionaryIds: dictIds, schemesById })).toEqual([
-      'cn-1934',
-      'cn-1935',
-      'cn-1964',
-      'cn-1977',
+      'sg-1969',
       'cn-1936-dict',
     ])
-    expect(schemesForPreset('jp', { includeDictionaries: true, dictionaryIds: dictIds, schemesById })).toEqual([
-      'jp-1949',
-      'jp-1950-dict',
-    ])
+    expect(custom).toEqual({
+      preset: 'custom',
+      cols: ['cn-1964', 'sg-1969', 'cn-1936-dict'],
+    })
+
+    expect(detectPreset(['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'])).toBe('all')
+    expect(detectPreset(['cn-1964', 'sg-1969'])).toBe('custom')
+    expect(serializeColsParam(['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'])).toBeNull()
+    expect(serializeColsParam(['jp-1949'])).toBe('jp')
+    expect(serializeColsParam(['cn-1964', 'sg-1969'])).toBe('cn-1964,sg-1969')
   })
 })

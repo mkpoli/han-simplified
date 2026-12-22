@@ -1,7 +1,7 @@
 import { primaryEditionOf, pagesOfEdition } from './books'
 import { renderForm, type RenderedForm, type SchemeBundle } from './forms'
-import type { EntryRow, FormRow, HeadRow, PageRow, SchemeRow, SightingRow } from './schema'
-import { ACTIVE_DICTIONARY_IDS, SCHEME_BY_ID } from './schemes'
+import type { EntryRow, FormRow, HeadRow, PageRow, SightingRow } from './schema'
+import { AVAILABLE_SCHEME_IDS, SCHEME_BY_ID } from './schemes'
 
 export interface HeadSummary {
   id: string
@@ -36,45 +36,68 @@ export type TableFilter = (typeof TABLE_FILTERS)[number]
 export const VIEW_MODES = ['photo', 'type', 'both'] as const
 export type ViewMode = (typeof VIEW_MODES)[number]
 
-export interface PresetOptions {
-  includeDictionaries?: boolean
-  dictionaryIds?: readonly string[]
-  schemesById?: ReadonlyMap<string, SchemeRow>
+export function schemesForPreset(preset: ColumnPreset): string[] {
+  switch (preset) {
+    case 'cn':
+      return ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977']
+    case 'jp':
+      return ['jp-1949']
+    case 'drafts':
+      return ['cn-1935', 'cn-1977']
+    case 'cn-jp':
+    case 'all':
+    default:
+      return [...ACTIVE_SCHEME_IDS]
+  }
 }
 
-export function schemesForPreset(preset: ColumnPreset, options: PresetOptions = {}): string[] {
-  const base = (() => {
-    switch (preset) {
-      case 'cn':
-        return ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977']
-      case 'jp':
-        return ['jp-1949']
-      case 'drafts':
-        return ['cn-1935', 'cn-1977']
-      case 'cn-jp':
-      case 'all':
-      default:
-        return [...ACTIVE_SCHEME_IDS]
-    }
-  })()
+function sameIdList(a: readonly string[], b: readonly string[]): boolean {
+  if (a.length !== b.length) return false
+  for (let i = 0; i < a.length; i++) {
+    if (a[i] !== b[i]) return false
+  }
+  return true
+}
 
-  if (!options.includeDictionaries) return base
+export function detectPreset(cols: readonly string[]): ColumnPreset | 'custom' {
+  for (const preset of COLUMN_PRESETS) {
+    if (preset === 'cn-jp') continue
+    if (sameIdList(cols, schemesForPreset(preset))) return preset
+  }
+  return 'custom'
+}
 
-  const dictIds = options.dictionaryIds ?? ACTIVE_DICTIONARY_IDS
-  if (dictIds.length === 0) return base
+export function parseColsParam(
+  value: string | null,
+  availableIds: readonly string[] = AVAILABLE_SCHEME_IDS,
+): { preset: ColumnPreset | 'custom'; cols: string[] } {
+  if (!value) {
+    return { preset: 'all', cols: schemesForPreset('all') }
+  }
+  if (COLUMN_PRESETS.includes(value as ColumnPreset)) {
+    const preset = value as ColumnPreset
+    return { preset, cols: schemesForPreset(preset) }
+  }
+  const allowed = new Set(availableIds)
+  const seen = new Set<string>()
+  const cols: string[] = []
+  for (const raw of value.split(',')) {
+    const id = raw.trim()
+    if (!id || !allowed.has(id) || seen.has(id)) continue
+    seen.add(id)
+    cols.push(id)
+  }
+  if (cols.length === 0) {
+    return { preset: 'all', cols: schemesForPreset('all') }
+  }
+  return { preset: detectPreset(cols), cols }
+}
 
-  const lookup = options.schemesById ?? SCHEME_BY_ID
-  const extras = dictIds.filter((id) => {
-    if (base.includes(id)) return false
-    const scheme = lookup.get(id)
-    if (!scheme) return preset === 'all' || preset === 'drafts'
-    if (preset === 'cn') return scheme.country === 'cn'
-    if (preset === 'jp') return scheme.country === 'jp'
-    if (preset === 'cn-jp') return scheme.country === 'cn' || scheme.country === 'jp'
-    return true
-  })
-
-  return [...base, ...extras]
+export function serializeColsParam(cols: readonly string[]): string | null {
+  const preset = detectPreset(cols)
+  if (preset === 'all') return null
+  if (preset !== 'custom') return preset
+  return cols.join(',')
 }
 
 export function parsePreset(value: string | null): ColumnPreset {

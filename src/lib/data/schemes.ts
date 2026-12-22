@@ -18,15 +18,18 @@ export function isDictionaryScheme(scheme: Pick<SchemeRow, 'kind'>): boolean {
   return scheme.kind === 'dictionary'
 }
 
-export const DICTIONARY_SCHEMES: readonly SchemeRow[] = SCHEMES.filter(isDictionaryScheme)
-
-export const ACTIVE_DICTIONARY_IDS: readonly string[] = DICTIONARY_SCHEMES.filter(
+/** Schemes with transcribed or checked data bundles, ordered by country then year. */
+export const AVAILABLE_SCHEMES: readonly SchemeRow[] = SCHEMES.filter(
   (s) => s.state !== 'listed',
-).map((s) => s.id)
+).sort((a, b) => {
+  const ca = COUNTRIES.indexOf(a.country)
+  const cb = COUNTRIES.indexOf(b.country)
+  if (ca !== cb) return ca - cb
+  if (a.year !== b.year) return a.year - b.year
+  return a.id.localeCompare(b.id)
+})
 
-export function parseIncludeDictionaries(value: string | null | undefined): boolean {
-  return value === '1' || value === 'true'
-}
+export const AVAILABLE_SCHEME_IDS: readonly string[] = AVAILABLE_SCHEMES.map((s) => s.id)
 
 export function kindBadgeClass(kind: SchemeKind): string {
   if (kind === 'withdrawn') return 'ga-badge ga-badge--wrong'
@@ -57,14 +60,9 @@ export function isSchemeState(value: string | null | undefined): value is Scheme
 
 export function filterSchemes(
   schemes: readonly SchemeRow[],
-  options: {
-    country?: Country | null
-    state?: SchemeState | null
-    includeDictionaries?: boolean
-  },
+  options: { country?: Country | null; state?: SchemeState | null },
 ): SchemeRow[] {
   return schemes.filter((s) => {
-    if (!options.includeDictionaries && isDictionaryScheme(s)) return false
     if (options.country && s.country !== options.country) return false
     if (options.state && s.state !== options.state) return false
     return true

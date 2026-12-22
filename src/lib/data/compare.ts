@@ -1,8 +1,8 @@
 import { pagesOfEdition, primaryEditionOf } from './books'
 import { renderForm, type RenderedForm, type SchemeBundle } from './forms'
 import type { EntryRow, PageRow, SightingRow } from './schema'
-import { ACTIVE_DICTIONARY_IDS, SCHEME_BY_ID } from './schemes'
-import { ACTIVE_SCHEME_IDS, type HeadSummary, type HeadsPayload } from './table'
+import { AVAILABLE_SCHEME_IDS, SCHEME_BY_ID } from './schemes'
+import { type HeadSummary, type HeadsPayload } from './table'
 
 export const COMPARE_FILTERS = ['complex', 'both-differ', 'differs'] as const
 export type CompareFilter = (typeof COMPARE_FILTERS)[number]
@@ -26,24 +26,11 @@ export function parseCompareFilter(value: string | null): CompareFilter {
   return COMPARE_FILTERS.includes(value as CompareFilter) ? (value as CompareFilter) : 'complex'
 }
 
-export function availableCompareSchemes(
-  includeDictionaries: boolean,
-  dictionaryIds: readonly string[] = ACTIVE_DICTIONARY_IDS,
-): string[] {
-  if (!includeDictionaries || dictionaryIds.length === 0) return [...ACTIVE_SCHEME_IDS]
-  const out: string[] = [...ACTIVE_SCHEME_IDS]
-  for (const id of dictionaryIds) {
-    if (!out.includes(id)) out.push(id)
-  }
-  return out
-}
-
 export function isActiveScheme(
   id: string | undefined,
-  dictionaryIds: readonly string[] = ACTIVE_DICTIONARY_IDS,
+  availableIds: readonly string[] = AVAILABLE_SCHEME_IDS,
 ): boolean {
-  if (!id) return false
-  return (ACTIVE_SCHEME_IDS as readonly string[]).includes(id) || dictionaryIds.includes(id)
+  return Boolean(id && availableIds.includes(id))
 }
 
 export interface CompareFormNode {

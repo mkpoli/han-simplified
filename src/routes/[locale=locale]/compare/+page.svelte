@@ -19,5 +19,4 @@
   initialFilter={data.filter}
   initialView={data.view}
   initialQuery={data.q}
-  initialIncludeDictionaries={data.includeDictionaries}
 />

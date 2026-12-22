@@ -1,10 +1,10 @@
 import { describe, expect, test } from 'bun:test'
 import {
+  AVAILABLE_SCHEME_IDS,
   filterSchemes,
   groupSchemesByCountry,
   isDictionaryScheme,
   kindBadgeClass,
-  parseIncludeDictionaries,
   REPLACED_BY,
   SCHEME_BY_ID,
   SCHEMES,
@@ -49,7 +49,7 @@ describe('schemes index helpers', () => {
     expect(schemeLang({ country: 'sg', year: 1969 })).toBe('zh-Hans')
   })
 
-  test('hides dictionary schemes by default and includes them when toggled on', () => {
+  test('keeps dictionary schemes visible in schemes catalog and exposes all non-listed schemes', () => {
     const sampleDict: SchemeRow = {
       id: 'cn-1936-sample-dict',
       country: 'cn',
@@ -67,15 +67,12 @@ describe('schemes index helpers', () => {
 
     expect(isDictionaryScheme(sampleDict)).toBe(true)
     expect(kindBadgeClass('dictionary')).toBe('ga-badge ga-badge--dictionary')
-    expect(parseIncludeDictionaries(null)).toBe(false)
-    expect(parseIncludeDictionaries('0')).toBe(false)
-    expect(parseIncludeDictionaries('1')).toBe(true)
-    expect(parseIncludeDictionaries('true')).toBe(true)
-
-    const hidden = filterSchemes(combined, { country: 'cn' })
-    expect(hidden.some((s) => s.id === sampleDict.id)).toBe(false)
-
-    const shown = filterSchemes(combined, { country: 'cn', includeDictionaries: true })
-    expect(shown.some((s) => s.id === sampleDict.id)).toBe(true)
+    expect(filterSchemes(combined, { country: 'cn' }).some((s) => s.id === sampleDict.id)).toBe(
+      true,
+    )
+    expect(AVAILABLE_SCHEME_IDS).toContain('cn-1933-quyuan')
+    expect(AVAILABLE_SCHEME_IDS).toContain('sg-1969')
+    expect(AVAILABLE_SCHEME_IDS).toContain('my-1981')
+    expect(AVAILABLE_SCHEME_IDS.length).toBe(14)
   })
 })

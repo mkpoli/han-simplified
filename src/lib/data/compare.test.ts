@@ -2,7 +2,6 @@ import { describe, expect, test } from 'bun:test'
 import { readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import {
-  availableCompareSchemes,
   buildCompareClusters,
   compareClusterHeight,
   compareNodeY,
@@ -70,24 +69,11 @@ describe('scheme comparison graph clustering', () => {
     expect(compareNodeY(2, 3, 144)).toBe(120)
   })
 
-  test('includes dictionary schemes in compare pickers only when toggled on', () => {
-    const dictIds = ['cn-1936-dict']
-    expect(availableCompareSchemes(false, dictIds)).toEqual([
-      'cn-1934',
-      'cn-1935',
-      'cn-1964',
-      'cn-1977',
-      'jp-1949',
-    ])
-    expect(availableCompareSchemes(true, dictIds)).toEqual([
-      'cn-1934',
-      'cn-1935',
-      'cn-1964',
-      'cn-1977',
-      'jp-1949',
-      'cn-1936-dict',
-    ])
-    expect(isActiveScheme('cn-1936-dict', dictIds)).toBe(true)
-    expect(isActiveScheme('cn-1936-dict', [])).toBe(false)
+  test('accepts all transcribed schemes and dictionaries in compare routes', () => {
+    expect(isActiveScheme('cn-1964')).toBe(true)
+    expect(isActiveScheme('sg-1969')).toBe(true)
+    expect(isActiveScheme('cn-1933-quyuan')).toBe(true)
+    expect(isActiveScheme('cn-1936-dict', ['cn-1936-dict'])).toBe(true)
+    expect(isActiveScheme('unknown-scheme')).toBe(false)
   })
 })

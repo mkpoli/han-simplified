@@ -1,7 +1,5 @@
 <script lang="ts">
-  import { goto } from '$app/navigation'
   import { page } from '$app/state'
-  import DictionaryToggle from '$lib/components/DictionaryToggle.svelte'
   import { pageCountOfScheme } from '$lib/data/books'
   import {
     COUNTRIES,
@@ -11,13 +9,11 @@
     type SchemeState,
   } from '$lib/data/schema'
   import {
-    DICTIONARY_SCHEMES,
     filterSchemes,
     groupSchemesByCountry,
     isCountry,
     isSchemeState,
     kindBadgeClass,
-    parseIncludeDictionaries,
     REPLACED_BY,
     SCHEME_BY_ID,
     SCHEMES,
@@ -34,55 +30,35 @@
       ? (page.url.searchParams.get('state') as SchemeState)
       : null,
   )
-  const includeDictionaries = $derived(
-    parseIncludeDictionaries(page.url.searchParams.get('dicts')),
-  )
 
   const filtered = $derived(
-    filterSchemes(SCHEMES, {
-      country: activeCountry,
-      state: activeState,
-      includeDictionaries,
-    }),
+    filterSchemes(SCHEMES, { country: activeCountry, state: activeState }),
   )
   const visibleIds = $derived(new Set(filtered.map((s) => s.id)))
   const groups = $derived(groupSchemesByCountry(filtered))
 
   const countryCounts = $derived(
     Object.fromEntries(
-      COUNTRIES.map((c) => [
-        c,
-        filterSchemes(SCHEMES, { country: c, state: activeState, includeDictionaries }).length,
-      ]),
+      COUNTRIES.map((c) => [c, filterSchemes(SCHEMES, { country: c, state: activeState }).length]),
     ) as Record<Country, number>,
   )
   const stateCounts = $derived(
     Object.fromEntries(
       SCHEME_STATES.map((st) => [
         st,
-        filterSchemes(SCHEMES, { country: activeCountry, state: st, includeDictionaries }).length,
+        filterSchemes(SCHEMES, { country: activeCountry, state: st }).length,
       ]),
     ) as Record<SchemeState, number>,
   )
 
-  function filterUrl(next: {
-    country?: Country | null
-    state?: SchemeState | null
-    dicts?: boolean
-  }): string {
+  function filterUrl(next: { country?: Country | null; state?: SchemeState | null }): string {
     const params = new URLSearchParams()
     const c = next.country !== undefined ? next.country : activeCountry
     const st = next.state !== undefined ? next.state : activeState
-    const d = next.dicts !== undefined ? next.dicts : includeDictionaries
     if (c) params.set('country', c)
     if (st) params.set('state', st)
-    if (d) params.set('dicts', '1')
     const qs = params.toString()
     return `${href('/schemes')}${qs ? `?${qs}` : ''}`
-  }
-
-  function toggleDictionaries(next: boolean) {
-    void goto(filterUrl({ dicts: next }), { keepFocus: true, noScroll: true })
   }
 
   function stateBadgeClass(state: SchemeState): string {
@@ -117,7 +93,7 @@
         data-sveltekit-noscroll
       >
         <span>{t('country.all')}</span>
-        <span class="tab-count">{filterSchemes(SCHEMES, { state: activeState, includeDictionaries }).length}</span>
+        <span class="tab-count">{filterSchemes(SCHEMES, { state: activeState }).length}</span>
       </a>
       {#each COUNTRIES as country (country)}
         <a
@@ -156,12 +132,6 @@
         </a>
       {/each}
     </nav>
-
-    <DictionaryToggle
-      checked={includeDictionaries}
-      count={DICTIONARY_SCHEMES.length}
-      onchange={toggleDictionaries}
-    />
   </div>
 
   {#if groups.length === 0}

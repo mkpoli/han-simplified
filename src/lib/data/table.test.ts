@@ -143,4 +143,14 @@ describe('comparison table logic', () => {
     expect(resolveCell(moDead, indexes.get('cn-1977')).state).toBe('not-listed')
     expect(resolveCell(moDead, jp56).items.map((i) => i.rendered.text)).toEqual(['没'])
   })
+
+  it('covers every encoded character in the search index', async () => {
+    const index = (await Bun.file(join(STATIC_DATA, 'search-index.json')).json()) as SearchIndexPayload
+    const heads = (await Bun.file(join(STATIC_DATA, 'heads.json')).json()) as HeadsPayload
+    const missing = Object.keys(heads.charToHeads).filter((text) =>
+      [...text].some((ch) => !index.chars[ch]),
+    )
+    expect(missing).toEqual([])
+    expect(index.chars['挨'].slice(1, 3)).toEqual(['āi', 'AI'])
+  })
 })

@@ -126,6 +126,9 @@ const SECTION_LABELS: Record<string, string> = {
   // cn-1977-leitui
   'table1-2-analogical-ext': '第一表 (2) 类推扩展（未列例字）',
   'table2-8-analogical-ext': '第二表 (8) 类推扩展（未列例字）',
+  // jp-1981
+  'joyo-1981-base': '本表（当用漢字1,850字継承、燈→灯改定）',
+  'joyo-1981-added': '本表（1981年追加95字）',
 }
 
 export function sectionLabel(section: string): string {

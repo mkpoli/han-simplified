@@ -286,5 +286,29 @@
     "retrieved_on": "2026-12-23",
     "sha256": "",
     "note": "收第一表(2)类推扩展30字、第二表(8)类推扩展40字（共70字、14条偏旁规则），不含原草案已列之391例字"
+  },
+  {
+    "id": "jp-1981-bunka",
+    "scheme": "jp-1981",
+    "title": "常用漢字表（昭和56年10月1日内閣告示第1号）",
+    "imprint": "内閣告示第1号（第14期国語審議会答申），昭和56年（1981年）10月1日，全1,945字",
+    "holder": "Agency for Cultural Affairs (文化庁)",
+    "source_url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kakuki/14/tosin02/index.html",
+    "supplied_by": "文化庁",
+    "retrieved_on": "2026-12-23",
+    "sha256": "",
+    "note": "Official 1981 Joyo Kanji Table (1,945 characters: 1,850 carried over from 1949 Toyo Kanji with 燈→灯 revised, plus 95 added characters)"
+  },
+  {
+    "id": "jp-1981-cjkvi",
+    "scheme": "jp-1981",
+    "title": "常用漢字表 字体対照（CJKVI joyo-variants.txt）",
+    "imprint": "CJKVI cjkvi-variants/joyo-variants.txt（康熙字典体対照・Wikipedia常用漢字一覧照合）",
+    "holder": "CJKVI / Wikipedia",
+    "source_url": "https://github.com/cjkvi/cjkvi-variants/blob/master/joyo-variants.txt",
+    "supplied_by": "CJKVI",
+    "retrieved_on": "2026-12-23",
+    "sha256": "da0666d333c330c07efa2184cdc596bb0de245f65b775c0c805b2b11e6b13c4b",
+    "note": "Cross-checked traditional Kangxi-dictionary-style parenthesized bases for 1981 Joyo Kanji (319 simplified/variant pairs + 1,626 unchanged; CJK Compatibility Ideograph bases such as 喝/褐/塚/塀/頻 omitted to avoid NFC duplicates)"
   }
 ]

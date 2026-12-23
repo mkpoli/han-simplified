@@ -25,7 +25,14 @@ export interface SearchIndexPayload {
   chars: Record<string, string[]>
 }
 
-export const ACTIVE_SCHEME_IDS = ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'] as const
+export const ACTIVE_SCHEME_IDS = [
+  'cn-1934',
+  'cn-1935',
+  'cn-1964',
+  'cn-1977',
+  'jp-1949',
+  'jp-1956',
+] as const
 
 export const COLUMN_PRESETS = ['all', 'cn', 'jp', 'cn-jp', 'drafts'] as const
 export type ColumnPreset = (typeof COLUMN_PRESETS)[number]
@@ -41,7 +48,7 @@ export function schemesForPreset(preset: ColumnPreset): string[] {
     case 'cn':
       return ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977']
     case 'jp':
-      return ['jp-1949']
+      return ['jp-1949', 'jp-1956']
     case 'drafts':
       return ['cn-1935', 'cn-1977']
     case 'cn-jp':
@@ -335,12 +342,19 @@ export function matchesSearchQuery(
     return true
   }
 
-  // Match against any simplified form text or IDS in visible columns
+  // Match against any printed base or simplified form text/IDS in visible columns
   const candidateChars = new Set<string>([...head.text])
   for (const col of visibleCols) {
     const idx = indexes.get(col)
     if (!idx) continue
     for (const eid of idx.bundle.byHead[head.id] ?? []) {
+      for (const b of idx.bundle.bases[eid] ?? []) {
+        const bf = idx.bundle.forms[b.form]
+        if (!bf) continue
+        const br = renderForm(bf)
+        if (br.text.includes(q) || br.ids.includes(q)) return true
+        for (const ch of br.text) candidateChars.add(ch)
+      }
       const e = idx.entryById.get(eid)
       if (!e) continue
       const f = idx.bundle.forms[e.form]

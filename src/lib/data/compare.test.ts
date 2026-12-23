@@ -72,8 +72,36 @@ describe('scheme comparison graph clustering', () => {
   test('accepts all transcribed schemes and dictionaries in compare routes', () => {
     expect(isActiveScheme('cn-1964')).toBe(true)
     expect(isActiveScheme('sg-1969')).toBe(true)
+    expect(isActiveScheme('jp-1956')).toBe(true)
     expect(isActiveScheme('cn-1933-quyuan')).toBe(true)
     expect(isActiveScheme('cn-1936-dict', ['cn-1936-dict'])).toBe(true)
     expect(isActiveScheme('unknown-scheme')).toBe(false)
+  })
+
+  test('marks jp-1956 compound-scoped entries as limited (dashed) and unconditional as solid', () => {
+    const jp1956 = loadJson<SchemeBundle>('scheme-jp-1956.json')
+    const clusters = buildCompareClusters(heads, cn1964, jp1956)
+
+    // 颱 -> 台 in both cn-1964 and jp-1956 (limited to 颱風→台風 on right)
+    const taiCluster = clusters.find((c) => c.headNodes.some((h) => h.text === '颱'))
+    expect(taiCluster).toBeDefined()
+    const taiHeadIdx = taiCluster!.headNodes.findIndex((h) => h.text === '颱')
+    const rightEdge = taiCluster!.rightEdges.find((e) => e.fromIdx === taiHeadIdx)
+    expect(rightEdge?.limited).toBe(true)
+
+    // 聯 -> 联 (cn-1964) vs 連 (jp-1956, unconditional)
+    const lianCluster = clusters.find((c) => c.headNodes.some((h) => h.text === '聯'))
+    expect(lianCluster).toBeDefined()
+    const lianHeadIdx = lianCluster!.headNodes.findIndex((h) => h.text === '聯')
+    const lianRightEdge = lianCluster!.rightEdges.find((e) => e.fromIdx === lianHeadIdx)
+    expect(lianRightEdge?.limited).toBe(false)
+
+    // Merged 回 node preserves conditions from all contributing compound entries
+    const huiCluster = clusters.find((c) => c.headNodes.some((h) => h.text === '恢'))
+    expect(huiCluster).toBeDefined()
+    const huiNode = huiCluster!.rightNodes.find((n) => n.rendered.text === '回')
+    expect(huiNode?.condition).toContain('恢復→回復')
+    expect(huiNode?.condition).toContain('蛔虫→回虫')
+    expect(huiNode?.condition).toContain('彽徊→低回')
   })
 })

@@ -115,8 +115,13 @@ async function main() {
     pageEntryCounts[pk] = set.size
   }
 
-  // Build form -> heads map from sourced links.tsv
+  // Build form -> heads maps from sourced links.tsv.
+  // `formToHeadsSet` includes all links (for char/form reverse lookup), while
+  // `baseFormToHeads` filters out cross-scheme `merge` links when resolving an
+  // entry's printed base so a homophonous merger in one scheme (e.g. jp-1956
+  // 歿->没) never attaches another scheme's entry for 没 onto 歿.
   const formToHeadsSet = new Map<string, Set<string>>()
+  const baseLinksByForm = new Map<string, LinkRow[]>()
   for (const l of dataset.links) {
     let set = formToHeadsSet.get(l.form)
     if (!set) {
@@ -124,6 +129,9 @@ async function main() {
       formToHeadsSet.set(l.form, set)
     }
     set.add(l.head)
+    const list = baseLinksByForm.get(l.form) ?? []
+    list.push(l)
+    baseLinksByForm.set(l.form, list)
   }
 
   // Group entries, rules, checks by scheme
@@ -189,14 +197,23 @@ async function main() {
         bases[e.id] = bs
         for (const b of bs) {
           addForm(b.form)
-          // Resolve base -> head(s) through sourced links (or direct head match)
+          // Resolve base -> head(s) through sourced links (or direct head match),
+          // ignoring cross-country merge links (e.g. jp-1956 歿->没 must not
+          // attach cn-1977 没->殳 onto 歿, while cn-1964 merges still feed cn-1977).
           const directHead = headByForm.get(b.form)
           if (directHead) {
             linkEntryToHead(directHead.id, e.id)
           } else {
-            const linked = formToHeadsSet.get(b.form)
-            if (linked) {
-              for (const hid of linked) linkEntryToHead(hid, e.id)
+            const curCountry = schemeById.get(schemeId)?.country
+            const links = baseLinksByForm.get(b.form)
+            if (links) {
+              for (const l of links) {
+                if (l.relation === 'merge') {
+                  const linkCountry = schemeById.get(l.source)?.country
+                  if (linkCountry && curCountry && linkCountry !== curCountry) continue
+                }
+                linkEntryToHead(l.head, e.id)
+              }
             }
           }
         }

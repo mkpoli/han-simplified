@@ -163,39 +163,41 @@
   {/if}
 
   {#if data.editions.length > 0}
-    <section class="section">
-      <div class="section-head">
-        <h2>{t('book.pages')}</h2>
-        <span class="count-label">{data.pages.length}</span>
-      </div>
+    {#if data.pages.length > 0}
+      <section class="section">
+        <div class="section-head">
+          <h2>{t('book.pages')}</h2>
+          <span class="count-label">{data.pages.length}</span>
+        </div>
 
-      <ol class="page-grid">
-        {#each data.pages as p (p.seq)}
-          {@const count = data.entryCounts[p.seq] ?? 0}
-          <li>
-            <a class="page-card" href={href(`/scheme/${scheme.id}/page/${p.seq}`)}>
-              <span class="thumb-frame">
-                <img
-                  src={pageImageUrl(p.image_key, 320)}
-                  alt={`${scheme.title} · ${p.printed_label}`}
-                  width={p.width}
-                  height={p.height}
-                  loading={p.seq <= 4 ? 'eager' : 'lazy'}
-                />
-              </span>
-              <span class="thumb-meta">
-                <span class="thumb-label">{p.printed_label}</span>
-                {#if count > 0}
-                  <span class="mono thumb-count">{t('book.entryCount', { n: count })}</span>
-                {:else}
-                  <span class="mono thumb-seq">#{p.seq}</span>
-                {/if}
-              </span>
-            </a>
-          </li>
-        {/each}
-      </ol>
-    </section>
+        <ol class="page-grid">
+          {#each data.pages as p (p.seq)}
+            {@const count = data.entryCounts[p.seq] ?? 0}
+            <li>
+              <a class="page-card" href={href(`/scheme/${scheme.id}/page/${p.seq}`)}>
+                <span class="thumb-frame">
+                  <img
+                    src={pageImageUrl(p.image_key, 320)}
+                    alt={`${scheme.title} · ${p.printed_label}`}
+                    width={p.width}
+                    height={p.height}
+                    loading={p.seq <= 4 ? 'eager' : 'lazy'}
+                  />
+                </span>
+                <span class="thumb-meta">
+                  <span class="thumb-label">{p.printed_label}</span>
+                  {#if count > 0}
+                    <span class="mono thumb-count">{t('book.entryCount', { n: count })}</span>
+                  {:else}
+                    <span class="mono thumb-seq">#{p.seq}</span>
+                  {/if}
+                </span>
+              </a>
+            </li>
+          {/each}
+        </ol>
+      </section>
+    {/if}
 
     <section class="section">
       <div class="section-head">

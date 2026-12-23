@@ -291,13 +291,13 @@
     "id": "jp-1981-bunka",
     "scheme": "jp-1981",
     "title": "常用漢字表（昭和56年10月1日内閣告示第1号）",
-    "imprint": "内閣告示第1号（第14期国語審議会答申），昭和56年（1981年）10月1日，全1,945字",
+    "imprint": "内閣告示第1号，昭和56年（1981年）10月1日，全1,945字（文化庁公開PDF「常用漢字一覧表」，2008年7月作成，全115頁）",
     "holder": "Agency for Cultural Affairs (文化庁)",
-    "source_url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kakuki/14/tosin02/index.html",
+    "source_url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kakuki/14/pdf/jyouyou_kanjihyou.pdf",
     "supplied_by": "文化庁",
-    "retrieved_on": "2026-12-23",
-    "sha256": "",
-    "note": "Official 1981 Joyo Kanji Table (1,945 characters: 1,850 carried over from 1949 Toyo Kanji with 燈→灯 revised, plus 95 added characters)"
+    "retrieved_on": "2026-12-24",
+    "sha256": "2469b91d131ecef3cbe4de88a0ba70e3c4ad6ca6893a35cfdfab97b123807da6",
+    "note": "Official digital reprint. Characters and parenthesized 康熙字典体 read from its text layer; 103 forms set as bitmaps were read from the page image against the 2010 table"
   },
   {
     "id": "jp-1981-cjkvi",
@@ -309,7 +309,7 @@
     "supplied_by": "CJKVI",
     "retrieved_on": "2026-12-23",
     "sha256": "da0666d333c330c07efa2184cdc596bb0de245f65b775c0c805b2b11e6b13c4b",
-    "note": "Cross-checked traditional Kangxi-dictionary-style parenthesized bases for 1981 Joyo Kanji (319 simplified/variant pairs + 1,626 unchanged; CJK Compatibility Ideograph bases such as 喝/褐/塚/塀/頻 omitted to avoid NFC duplicates)"
+    "note": "Second witness for the parenthesized forms"
   },
   {
     "id": "jp-2010-bunka",

@@ -205,6 +205,19 @@
     "state": "checked"
   },
   {
+    "id": "cn-1977-leitui",
+    "country": "cn",
+    "year": 1977,
+    "title": "第二次汉字简化方案（类推扩展）",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "按1977年二简草案偏旁规则类推（Unicode已编码）",
+    "adopted_on": "1977-12-20",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "transcribed"
+  },
+  {
     "id": "cn-1981",
     "country": "cn",
     "year": 1981,

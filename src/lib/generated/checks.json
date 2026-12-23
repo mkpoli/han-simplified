@@ -254,5 +254,13 @@
     "printed": 70,
     "counted": 70,
     "note": "当用・常用漢字新字体の主要類推簡略偏旁規則（70組）"
+  },
+  {
+    "scheme": "cn-1977-leitui",
+    "section": "",
+    "metric": "rules",
+    "printed": 14,
+    "counted": 14,
+    "note": "本类推扩展所涉1977年二简草案偏旁规则（14条）"
   }
 ]

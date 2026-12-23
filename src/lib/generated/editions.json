@@ -274,5 +274,17 @@
     "retrieved_on": "2026-12-23",
     "sha256": "",
     "note": "当用・常用漢字の簡略化規則を表外漢字に類推適用した拡張新字体（基本面・補助漢字・Unicode拡張領域符号化済222組）"
+  },
+  {
+    "id": "cn-1977-leitui-comp",
+    "scheme": "cn-1977-leitui",
+    "title": "二简草案偏旁类推扩展集成（通用规范汉字表／Computer Hanzi Dictionary）",
+    "imprint": "据1977年《第二次汉字简化方案（草案）》偏旁类推规则，结合通用规范汉字表（2013）与Computer Hanzi Dictionary二简字著录整理（仅收Unicode已编码字形）",
+    "holder": "Unicode／ids-input／Computer Hanzi Dictionary",
+    "source_url": "",
+    "supplied_by": "",
+    "retrieved_on": "2026-12-23",
+    "sha256": "",
+    "note": "收第一表(2)类推扩展30字、第二表(8)类推扩展40字（共70字、14条偏旁规则），不含原草案已列之391例字"
   }
 ]

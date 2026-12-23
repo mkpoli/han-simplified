@@ -7955,3 +7955,73 @@ jp-1983-kakucho-0241	jp-1983-kakucho	unicode-ext	241	unicode-ext-0241	character	
 jp-1983-kakucho-0242	jp-1983-kakucho	unicode-ext	242	unicode-ext-0242	character	f-u2e38d		Unicode拡張漢字に符号化された拡張新字体	compilation	
 jp-1983-kakucho-0243	jp-1983-kakucho	unicode-ext	243	unicode-ext-0243	character	f-u311a4		Unicode拡張漢字に符号化された拡張新字体	compilation	
 jp-1983-kakucho-0244	jp-1983-kakucho	unicode-ext	244	unicode-ext-0244	character	f-u29e39		Unicode拡張漢字に符号化された拡張新字体	compilation	
+cn-1977-leitui-0001	cn-1977-leitui	table1-2-analogical-ext	1	table1-2-analogical-ext-0001	character	f-u739a		按二简草案第一表偏旁「易→𠃓」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0002	cn-1977-leitui	table1-2-analogical-ext	2	table1-2-analogical-ext-0002	character	f-u4f1c		按二简草案第一表偏旁「卒→卆」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0003	cn-1977-leitui	table1-2-analogical-ext	3	table1-2-analogical-ext-0003	character	f-u2127b		按二简草案第一表偏旁「卒→卆」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0004	cn-1977-leitui	table1-2-analogical-ext	4	table1-2-analogical-ext-0004	character	f-u573a		按二简草案偏旁「易→𠃓」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0005	cn-1977-leitui	table1-2-analogical-ext	5	table1-2-analogical-ext-0005	character	f-u22a84		按二简草案偏旁「卒→卆」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0006	cn-1977-leitui	table1-2-analogical-ext	6	table1-2-analogical-ext-0006	character	f-u626c		按二简草案第一表偏旁「易→𠃓」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0007	cn-1977-leitui	table1-2-analogical-ext	7	table1-2-analogical-ext-0007	character	f-u23162		按二简草案第一表偏旁「卒→卆」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0008	cn-1977-leitui	table1-2-analogical-ext	8	table1-2-analogical-ext-0008	character	f-u65f8		按二简草案第一表偏旁「易→𠃓」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0009	cn-1977-leitui	table1-2-analogical-ext	9	table1-2-analogical-ext-0009	character	f-u30c21		按二简草案第一表偏旁「蒙→𰰡」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0010	cn-1977-leitui	table1-2-analogical-ext	10	table1-2-analogical-ext-0010	character	f-u30c21		按二简草案第一表偏旁「蒙→𰰡」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0011	cn-1977-leitui	table1-2-analogical-ext	11	table1-2-analogical-ext-0011	character	f-u67a0		按二简草案第一表偏旁「卒→卆」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0012	cn-1977-leitui	table1-2-analogical-ext	12	table1-2-analogical-ext-0012	character	f-u30c21		按二简草案第一表偏旁「蒙→𰰡」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0013	cn-1977-leitui	table1-2-analogical-ext	13	table1-2-analogical-ext-0013	character	f-u3cc3		按二简草案偏旁「卒→卆」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0014	cn-1977-leitui	table1-2-analogical-ext	14	table1-2-analogical-ext-0014	character	f-u7080		按二简草案第一表偏旁「易→𠃓」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0015	cn-1977-leitui	table1-2-analogical-ext	15	table1-2-analogical-ext-0015	character	f-u2474a		按二简草案偏旁「卒→卆」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0016	cn-1977-leitui	table1-2-analogical-ext	16	table1-2-analogical-ext-0016	character	f-u2de57		按二简草案第一表偏旁「留→畄」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0017	cn-1977-leitui	table1-2-analogical-ext	17	table1-2-analogical-ext-0017	character	f-u73f1		按二简草案偏旁「婴→𰋷」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0018	cn-1977-leitui	table1-2-analogical-ext	18	table1-2-analogical-ext-0018	character	f-u75a1		按二简草案第一表偏旁「易→𠃓」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0019	cn-1977-leitui	table1-2-analogical-ext	19	table1-2-analogical-ext-0019	character	f-u2510c		按二简草案第一表偏旁「卒→卆」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0020	cn-1977-leitui	table1-2-analogical-ext	20	table1-2-analogical-ext-0020	character	f-u26648		按二简草案第一表偏旁「卒→卆」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0021	cn-1977-leitui	table1-2-analogical-ext	21	table1-2-analogical-ext-0021	character	f-u26b21		按二简草案偏旁「卒→卆」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0022	cn-1977-leitui	table1-2-analogical-ext	22	table1-2-analogical-ext-0022	character	f-u32f8d		按二简草案偏旁「易→𠃓」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0023	cn-1977-leitui	table1-2-analogical-ext	23	table1-2-analogical-ext-0023	character	f-u2bc13		按二简草案第一表偏旁「卒→卆」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0024	cn-1977-leitui	table1-2-analogical-ext	24	table1-2-analogical-ext-0024	character	f-u221e5		按二简草案第一表偏旁「卒→卆」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0025	cn-1977-leitui	table1-2-analogical-ext	25	table1-2-analogical-ext-0025	character	f-u7545		按二简草案第一表偏旁「易→𠃓」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0026	cn-1977-leitui	table1-2-analogical-ext	26	table1-2-analogical-ext-0026	character	f-u6768		按二简草案第一表偏旁「易→𠃓」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0027	cn-1977-leitui	table1-2-analogical-ext	27	table1-2-analogical-ext-0027	character	f-u7800		按二简草案第一表偏旁「易→𠃓」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0028	cn-1977-leitui	table1-2-analogical-ext	28	table1-2-analogical-ext-0028	character	f-u2d254		按二简草案第一表偏旁「面→𫩑」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0029	cn-1977-leitui	table1-2-analogical-ext	29	table1-2-analogical-ext-0029	character	f-u2bd75		按二简草案第一表偏旁「易→𠃓」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0030	cn-1977-leitui	table1-2-analogical-ext	30	table1-2-analogical-ext-0030	character	f-u80a0		按二简草案第一表偏旁「易→𠃓」类推（Computer Hanzi Dictionary二简字著录）	compilation	
+cn-1977-leitui-0031	cn-1977-leitui	table2-8-analogical-ext	31	table2-8-analogical-ext-0031	character	f-u6c7a		按二简草案偏旁「厥→夬」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0032	cn-1977-leitui	table2-8-analogical-ext	32	table2-8-analogical-ext-0032	character	f-u4880		按二简草案偏旁「𠦝→车」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0033	cn-1977-leitui	table2-8-analogical-ext	33	table2-8-analogical-ext-0033	character	f-u5214		按二简草案偏旁「厥→夬」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0034	cn-1977-leitui	table2-8-analogical-ext	34	table2-8-analogical-ext-0034	character	f-u20ba9		按二简草案偏旁「尞→了」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0035	cn-1977-leitui	table2-8-analogical-ext	35	table2-8-analogical-ext-0035	character	f-u5437		按二简草案偏旁「厥→夬」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0036	cn-1977-leitui	table2-8-analogical-ext	36	table2-8-analogical-ext-0036	character	f-u233b8		按二简草案偏旁「尞→了」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0037	cn-1977-leitui	table2-8-analogical-ext	37	table2-8-analogical-ext-0037	character	f-u2012a		按二简草案偏旁「灬→一」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0038	cn-1977-leitui	table2-8-analogical-ext	38	table2-8-analogical-ext-0038	character	f-u2df99		按二简草案偏旁「尞→了」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0039	cn-1977-leitui	table2-8-analogical-ext	39	table2-8-analogical-ext-0039	character	f-u2ed6b		按二简草案偏旁「尞→了」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0040	cn-1977-leitui	table2-8-analogical-ext	40	table2-8-analogical-ext-0040	character	f-u2b7d0		按二简草案偏旁「旁→㝑」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0041	cn-1977-leitui	table2-8-analogical-ext	41	table2-8-analogical-ext-0041	character	f-u82b5		按二简草案偏旁「厥→夬」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0042	cn-1977-leitui	table2-8-analogical-ext	42	table2-8-analogical-ext-0042	character	f-u2b003		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0043	cn-1977-leitui	table2-8-analogical-ext	43	table2-8-analogical-ext-0043	character	f-u794d		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0044	cn-1977-leitui	table2-8-analogical-ext	44	table2-8-analogical-ext-0044	character	f-u2561e		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0045	cn-1977-leitui	table2-8-analogical-ext	45	table2-8-analogical-ext-0045	character	f-u2c4ae		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0046	cn-1977-leitui	table2-8-analogical-ext	46	table2-8-analogical-ext-0046	character	f-u794e		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0047	cn-1977-leitui	table2-8-analogical-ext	47	table2-8-analogical-ext-0047	character	f-u2563c		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0048	cn-1977-leitui	table2-8-analogical-ext	48	table2-8-analogical-ext-0048	character	f-u795b		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0049	cn-1977-leitui	table2-8-analogical-ext	49	table2-8-analogical-ext-0049	character	f-u796b		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0050	cn-1977-leitui	table2-8-analogical-ext	50	table2-8-analogical-ext-0050	character	f-u4107		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0051	cn-1977-leitui	table2-8-analogical-ext	51	table2-8-analogical-ext-0051	character	f-u410c		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0052	cn-1977-leitui	table2-8-analogical-ext	52	table2-8-analogical-ext-0052	character	f-u2b012		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0053	cn-1977-leitui	table2-8-analogical-ext	53	table2-8-analogical-ext-0053	character	f-u25691		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0054	cn-1977-leitui	table2-8-analogical-ext	54	table2-8-analogical-ext-0054	character	f-u256b9		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0055	cn-1977-leitui	table2-8-analogical-ext	55	table2-8-analogical-ext-0055	character	f-u32d2f		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0056	cn-1977-leitui	table2-8-analogical-ext	56	table2-8-analogical-ext-0056	character	f-u7999		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0057	cn-1977-leitui	table2-8-analogical-ext	57	table2-8-analogical-ext-0057	character	f-u7987		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0058	cn-1977-leitui	table2-8-analogical-ext	58	table2-8-analogical-ext-0058	character	f-u79a2		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0059	cn-1977-leitui	table2-8-analogical-ext	59	table2-8-analogical-ext-0059	character	f-u79a0		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0060	cn-1977-leitui	table2-8-analogical-ext	60	table2-8-analogical-ext-0060	character	f-u2e08f		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0061	cn-1977-leitui	table2-8-analogical-ext	61	table2-8-analogical-ext-0061	character	f-u4121		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0062	cn-1977-leitui	table2-8-analogical-ext	62	table2-8-analogical-ext-0062	character	f-u25717		按二简草案偏旁「衤→礻」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0063	cn-1977-leitui	table2-8-analogical-ext	63	table2-8-analogical-ext-0063	character	f-u3e6f		按二简草案偏旁「豸→犭」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0064	cn-1977-leitui	table2-8-analogical-ext	64	table2-8-analogical-ext-0064	character	f-u72df		按二简草案偏旁「豸→犭」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0065	cn-1977-leitui	table2-8-analogical-ext	65	table2-8-analogical-ext-0065	character	f-u3e6e		按二简草案偏旁「豸→犭」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0066	cn-1977-leitui	table2-8-analogical-ext	66	table2-8-analogical-ext-0066	character	f-u2481e		按二简草案偏旁「豸→犭」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0067	cn-1977-leitui	table2-8-analogical-ext	67	table2-8-analogical-ext-0067	character	f-u734f		按二简草案偏旁「豸→犭」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0068	cn-1977-leitui	table2-8-analogical-ext	68	table2-8-analogical-ext-0068	character	f-u27fbf		按二简草案偏旁「尞→了」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0069	cn-1977-leitui	table2-8-analogical-ext	69	table2-8-analogical-ext-0069	character	f-u31249		按二简草案偏旁「尞→了」类推（通用规范汉字表字头，Unicode已编码）	compilation	
+cn-1977-leitui-0070	cn-1977-leitui	table2-8-analogical-ext	70	table2-8-analogical-ext-0070	character	f-u4d69		按二简草案偏旁「𥝢→利」类推（通用规范汉字表字头，Unicode已编码）	compilation	

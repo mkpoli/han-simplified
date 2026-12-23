@@ -5,7 +5,7 @@
   import Seo from '$lib/components/Seo.svelte'
   import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import ZoomablePicture from '$lib/components/ZoomablePicture.svelte'
-  import { sectionLabel } from '$lib/data/forms'
+  import { groupBySection, sectionTag } from '$lib/data/forms'
   import { schemeLang, type SightingRow } from '$lib/data/schema'
   import { pageImageUrl, pageSrcset } from '$lib/media'
   import { href, t } from '$lib/t'
@@ -31,19 +31,7 @@
 
   const activeId = $derived(hoveredId ?? selectedId)
 
-  // Group entries by section in printed order
-  const sections = $derived.by(() => {
-    const groups: Array<{ section: string; items: PageEntryItem[] }> = []
-    for (const item of items) {
-      const last = groups[groups.length - 1]
-      if (last && last.section === item.entry.section) {
-        last.items.push(item)
-      } else {
-        groups.push({ section: item.entry.section, items: [item] })
-      }
-    }
-    return groups
-  })
+  const sections = $derived(groupBySection(items, (item) => item.entry.section))
 
   // Flatten distinct visual boxes for overlay (dedupe identical base/form boxes on T2(8) analogical chars)
   interface OverlayBox {
@@ -63,7 +51,7 @@
     for (const item of items) {
       const baseText = item.bases.map((b) => b.rendered.text || b.rendered.ids || '□').join('')
       const formText = item.formRendered.text || item.formRendered.ids || t('book.unencoded')
-      const label = `${baseText} → ${formText}`
+      const label = baseText ? `${baseText} → ${formText}` : formText
 
       // Merge identical base+form box (as on analogical base-only lists)
       const byCoords = new Map<string, SightingRow[]>()
@@ -332,8 +320,8 @@
           <div class="entry-list" bind:this={listEl}>
             {#each sections as group (group.items[0].entry.id)}
               <div class="entry-section">
-                {#if sections.length > 1 || group.section}
-                  <h3 class="sec-heading" {lang}>{sectionLabel(group.section)}</h3>
+                {#if sections.length > 1 || group.items[0].entry.section}
+                  <h3 class="sec-heading" {lang}>{group.heading}</h3>
                 {/if}
                 <ol class="pair-list">
                   {#each group.items as item (item.entry.id)}
@@ -360,20 +348,22 @@
                           }}
                           onclick={() => selectEntry(item.entry.id, { focusScan: true })}
                         >
-                          <span class="bases">
-                            {#each item.bases as b, bi (b.formId + '#' + bi)}
-                              <span class="han-glyph" lang={b.lang || lang}>
-                                {#if b.rendered.isEncoded}
-                                  {b.rendered.text}
-                                {:else if b.rendered.ids}
-                                  <IdsGlyph ids={b.rendered.ids} size={26} />
-                                {:else}
-                                  <span class="photo-tag">{t('book.unencoded')}</span>
-                                {/if}
-                              </span>{#if bi < item.bases.length - 1}<span class="sep">·</span>{/if}
-                            {/each}
-                          </span>
-                          <span class="arrow" aria-hidden="true">→</span>
+                          {#if item.bases.length > 0}
+                            <span class="bases">
+                              {#each item.bases as b, bi (b.formId + '#' + bi)}
+                                <span class="han-glyph" lang={b.lang || lang}>
+                                  {#if b.rendered.isEncoded}
+                                    {b.rendered.text}
+                                  {:else if b.rendered.ids}
+                                    <IdsGlyph ids={b.rendered.ids} size={26} />
+                                  {:else}
+                                    <span class="photo-tag">{t('book.unencoded')}</span>
+                                  {/if}
+                                </span>{#if bi < item.bases.length - 1}<span class="sep">·</span>{/if}
+                              {/each}
+                            </span>
+                            <span class="arrow" aria-hidden="true">→</span>
+                          {/if}
                           <span class="form-val" {lang}>
                             {#if item.formRendered.isEncoded}
                               <span class="han-glyph is-form">{item.formRendered.text}</span>
@@ -383,6 +373,9 @@
                               <span class="photo-tag">{t('book.unencoded')}</span>
                             {/if}
                           </span>
+                          {#if sectionTag(item.entry.section)}
+                            <span class="mini-tag" {lang}>{sectionTag(item.entry.section)}</span>
+                          {/if}
                           {#if item.entry.kind === 'word'}
                             <span class="mini-tag">{t('book.kind.word')}</span>
                           {:else if item.entry.kind === 'component'}

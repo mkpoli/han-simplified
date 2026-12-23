@@ -23,7 +23,7 @@ describe('repository data validation', () => {
   test('all TSV files in data/ pass schema and referential validation', () => {
     const { dataset, errors } = validateDataDir(DATA_DIR)
     expect(errors).toEqual([])
-    expect(dataset.schemes.length).toBe(40)
+    expect(dataset.schemes.length).toBe(41)
   })
 
   test('generated JSON files match repository TSV tables', () => {

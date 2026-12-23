@@ -388,6 +388,19 @@
     "state": "checked"
   },
   {
+    "id": "jp-1956",
+    "country": "jp",
+    "year": 1956,
+    "title": "同音の漢字による書きかえ",
+    "kind": "adopted",
+    "coverage": "diff",
+    "body": "国語審議会",
+    "adopted_on": "1956-07-05",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "transcribed"
+  },
+  {
     "id": "jp-1981",
     "country": "jp",
     "year": 1981,

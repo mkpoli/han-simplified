@@ -25,7 +25,7 @@ describe('comparison table logic', () => {
   ) as SearchIndexPayload
 
   const indexes = new Map(
-    ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'].map((id) => {
+    ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956'].map((id) => {
       const b = JSON.parse(readFileSync(join(STATIC_DATA, `scheme-${id}.json`), 'utf8')) as SchemeBundle
       return [id, indexSchemeBundle(b)]
     }),
@@ -70,11 +70,15 @@ describe('comparison table logic', () => {
   it('parses and serializes preset and custom column lists including optional schemes and dictionaries', () => {
     expect(parseColsParam(null)).toEqual({
       preset: 'all',
-      cols: ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'],
+      cols: ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956'],
     })
     expect(parseColsParam('cn')).toEqual({
       preset: 'cn',
       cols: ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977'],
+    })
+    expect(parseColsParam('jp')).toEqual({
+      preset: 'jp',
+      cols: ['jp-1949', 'jp-1956'],
     })
 
     const custom = parseColsParam('cn-1964,sg-1969,cn-1936-dict,unknown,sg-1969', [
@@ -87,10 +91,45 @@ describe('comparison table logic', () => {
       cols: ['cn-1964', 'sg-1969', 'cn-1936-dict'],
     })
 
-    expect(detectPreset(['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'])).toBe('all')
+    expect(
+      detectPreset(['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956']),
+    ).toBe('all')
     expect(detectPreset(['cn-1964', 'sg-1969'])).toBe('custom')
-    expect(serializeColsParam(['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949'])).toBeNull()
-    expect(serializeColsParam(['jp-1949'])).toBe('jp')
+    expect(
+      serializeColsParam(['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956']),
+    ).toBeNull()
+    expect(serializeColsParam(['jp-1949', 'jp-1956'])).toBe('jp')
     expect(serializeColsParam(['cn-1964', 'sg-1969'])).toBe('cn-1964,sg-1969')
+  })
+
+  it('surfaces jp-1956 unconditional, compound-conditional, split, and word entries', () => {
+    const jp56 = indexes.get('jp-1956')!
+    const allCols = schemesForPreset('all')
+
+    // Unconditional single-char: 聯 -> 連
+    const lian = heads.heads.find((h) => h.text === '聯')!
+    const lianCell = resolveCell(lian, jp56)
+    expect(lianCell.state).toBe('forms')
+    expect(lianCell.items.map((i) => i.rendered.text)).toEqual(['連'])
+    expect(lianCell.items[0].entry.condition).toBe('')
+
+    // Compound-conditional: 颱 -> 台 (颱風→台風)
+    const tai = heads.heads.find((h) => h.text === '颱')!
+    const taiCell = resolveCell(tai, jp56)
+    expect(taiCell.state).toBe('forms')
+    expect(taiCell.items.map((i) => i.rendered.text)).toEqual(['台'])
+    expect(taiCell.items[0].entry.condition).toBe('颱風→台風')
+
+    // Split: 昂 -> 高 (昂騰/昂揚) and 興 (昂（亢）奮→興奮)
+    const ang = heads.heads.find((h) => h.text === '昂')!
+    expect(matchesTableFilter(ang, allCols, indexes, 'split')).toBe(true)
+    const angCell = resolveCell(ang, jp56)
+    expect(angCell.items.map((i) => i.rendered.text).sort()).toEqual(['興', '高'])
+
+    // Two-character word entry: 叮嚀 -> 丁寧 joins cn-1977 叮咛 -> 丁宁
+    const dingning = heads.heads.find((h) => h.text === '叮咛')!
+    const dnCell = resolveCell(dingning, jp56)
+    expect(dnCell.state).toBe('forms')
+    expect(dnCell.items.map((i) => i.rendered.text)).toEqual(['丁寧'])
   })
 })

@@ -115,6 +115,10 @@ const SECTION_LABELS: Record<string, string> = {
   p372: '第372页 我国生造简体（二）',
   // my-1981
   'appendix-c': 'C表甲 异体字整理表（选录）',
+  // jp-1956
+  'single-char': '1字の書きかえ（無条件）',
+  'compound-char': '漢語中の書きかえ（語例限定）',
+  'compound-word': '二字書きかえ（熟語）',
 }
 
 export function sectionLabel(section: string): string {

@@ -520,7 +520,12 @@
                           ? href(`/scheme/${colId}/page/${item.sighting.page}?entry=${item.entry.id}`)
                           : null}
                         {#if pageUrl}
-                          <a class="form-link" href={pageUrl} title={item.entry.condition || item.entry.footnote || undefined}>
+                          <a
+                            class="form-link"
+                            class:is-conditional={Boolean(item.entry.condition)}
+                            href={pageUrl}
+                            title={item.entry.condition || item.entry.footnote || undefined}
+                          >
                             {#if (view === 'photo' || view === 'both') && item.hasFormPhoto && item.sighting && item.page}
                               <GlyphCrop
                                 imageKey={item.page.image_key}
@@ -560,13 +565,22 @@
                             {/if}
                           </a>
                         {:else}
-                          <span class="form-link is-static">
+                          <span
+                            class="form-link is-static"
+                            class:is-conditional={Boolean(item.entry.condition)}
+                            title={item.entry.condition || item.entry.footnote || undefined}
+                          >
                             {#if item.rendered.isEncoded}
                               <span class="form-glyph" lang={cellLang}>{item.rendered.text}</span>
                             {:else if item.rendered.ids}
                               <IdsGlyph ids={item.rendered.ids} size={22} compact />
                             {/if}
-                            <span class="no-scan-tag">{t('table.noScan')}</span>
+                            {#if view === 'photo'}
+                              <span class="no-scan-tag">{t('table.noScan')}</span>
+                            {/if}
+                            {#if item.entry.footnote || item.entry.condition}
+                              <span class="fn-dot" aria-hidden="true">•</span>
+                            {/if}
                           </span>
                         {/if}
                       {/each}
@@ -1097,6 +1111,11 @@
     padding: 2px 4px;
     border-radius: 5px;
     color: var(--ink);
+  }
+
+  .form-link.is-conditional {
+    border-bottom: 1.5px dashed var(--line-strong);
+    border-radius: 5px 5px 0 0;
   }
 
   a.form-link:hover {

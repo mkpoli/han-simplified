@@ -226,5 +226,29 @@
     "retrieved_on": "2026-12-22",
     "sha256": "0471931bede31e24450978c16f516d8be2de9b0110488e48387eb478070fe37f",
     "note": "2 evidence pages extracted from L2/26-014 Figs. 1–2 documenting Malaysia-specific variant 禍→⿰哥旡"
+  },
+  {
+    "id": "jp-1956-bunka-2008",
+    "scheme": "jp-1956",
+    "title": "「同音の漢字による書きかえ」について（報告）",
+    "imprint": "第3期国語審議会報告，昭和31年（1956年）7月5日（文化庁公開PDF，2008年7月作成，全7頁）",
+    "holder": "Agency for Cultural Affairs (文化庁)",
+    "source_url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kakuki/03/pdf/doon.pdf",
+    "supplied_by": "文化庁",
+    "retrieved_on": "2026-12-23",
+    "sha256": "8acb955f678061d45f420588aec034a500f3110ade79e24ef0ee71619a031ed5",
+    "note": "Official Bunka-cho digital PDF (7 pages); omits 掩護→援護 and misprints 衰頹→衰退 as 哀頽→哀退, cross-checked against 1956 report transcription"
+  },
+  {
+    "id": "jp-1956-wikisource",
+    "scheme": "jp-1956",
+    "title": "同音の漢字による書きかえ（昭和31年7月5日発表「国語審議会の建議と報告」）",
+    "imprint": "国語審議会，昭和31年（1956年）7月5日（日本語版ウィキソース翻刻）",
+    "holder": "Japanese Wikisource",
+    "source_url": "https://ja.wikisource.org/wiki/%E5%90%8C%E9%9F%B3%E3%81%AE%E6%BC%A2%E5%AD%97%E3%81%AB%E3%82%88%E3%82%8B%E6%9B%B8%E3%81%8D%E3%81%8B%E3%81%88",
+    "supplied_by": "Wikisource",
+    "retrieved_on": "2026-12-23",
+    "sha256": "dc518cc17a277909e42b6ed95a951d26144b2e4730f833c54af0256f8c7575fe",
+    "note": "Complete 341-row transcription of the 1956-07-05 National Language Council report (cross-checked with Bunka-cho doon.pdf)"
   }
 ]

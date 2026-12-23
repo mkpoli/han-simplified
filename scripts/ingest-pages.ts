@@ -108,11 +108,12 @@ async function main() {
   const uploadRemote = process.argv.includes('--upload')
   const uploadLocal = process.argv.includes('--local')
   const outCache = arg('--out-dir')
+  const renderDpi = Number(arg('--render') ?? '0')
   const concurrency = Math.max(1, Number(arg('--concurrency') ?? '4'))
 
   if (!edition || !pdf) {
     console.error(
-      'Usage: bun scripts/ingest-pages.ts --edition <id> --pdf <path> [--bilevel] [--pages 2-31,1] [--split-spreads 2-8,11-15 --rtl] [--labels l1,l2,...] (--upload | --local | --out-dir <dir>)',
+      'Usage: bun scripts/ingest-pages.ts --edition <id> --pdf <path> [--render <dpi>] [--bilevel] [--pages 2-31,1] [--split-spreads 2-8,11-15 --rtl] [--labels l1,l2,...] (--upload | --local | --out-dir <dir>)',
     )
     process.exit(1)
   }
@@ -133,8 +134,13 @@ async function main() {
   await mkdir(webpDir, { recursive: true })
 
   try {
-    const extractFlag = bilevel ? '-png' : '-j'
-    await run(['pdfimages', extractFlag, resolve(pdf), join(rawDir, 'p')])
+    // A born-digital PDF has no page scans to extract, so its pages are rendered.
+    if (renderDpi > 0) {
+      await run(['pdftoppm', '-r', String(renderDpi), '-cropbox', '-png', resolve(pdf), join(rawDir, 'p')])
+    } else {
+      const extractFlag = bilevel ? '-png' : '-j'
+      await run(['pdfimages', extractFlag, resolve(pdf), join(rawDir, 'p')])
+    }
     const rawFiles = (await readdir(rawDir))
       .filter((f) => /^p-\d+\.(jpg|jpeg|png|ppm|pbm)$/i.test(f))
       .sort()
@@ -159,7 +165,7 @@ async function main() {
 
     for (const srcNum of order) {
       let srcPath = join(rawDir, rawFiles[srcNum - 1])
-      let transform = 'none'
+      let transform = renderDpi > 0 ? `render-${renderDpi}dpi` : 'none'
 
       // Fix CCITT inverted stencil polarity (white ink on black background) without thresholding
       if (bilevel) {

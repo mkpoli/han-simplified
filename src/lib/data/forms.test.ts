@@ -389,7 +389,7 @@ describe('cn-1977 dataset integrity', () => {
     expect(Bun.file(bundlePath).size).toBeGreaterThan(8_000)
   })
 
-  it('validates jp-1981 full 1,945 Joyo Kanji inventory (1,850 base + 95 added, 319 simplified/variant)', () => {
+  it('validates jp-1981 full 1,945 Joyo Kanji inventory (1,850 base + 95 added, 355 with a printed 康熙字典体)', () => {
     const { dataset, errors } = validateDataDir(DATA_DIR)
     expect(errors).toEqual([])
 
@@ -411,7 +411,7 @@ describe('cn-1977 dataset integrity', () => {
     }
 
     const withBases = entries.filter((e) => (baseByEntry.get(e.id)?.length ?? 0) > 0)
-    expect(withBases.length).toBe(319)
+    expect(withBases.length).toBe(355)
 
     const findByBase = (cp: string) =>
       entries.find((e) => (baseByEntry.get(e.id) ?? []).includes(cp))
@@ -429,6 +429,14 @@ describe('cn-1977 dataset integrity', () => {
       const ent = entries.find((e) => formById.get(e.form)?.codepoint === cp)!
       expect(baseByEntry.get(ent.id)?.length).toBe(1)
     }
+
+    // The notice omits minor differences, so these stand without a base.
+    const formText = (e: { form: string }) => codepointToText(formById.get(e.form)?.codepoint ?? '')
+    for (const c of '飲鋭悦閲顔教戸呉娯告歳冊産舎青清税説絶脱内姫幣舗没') {
+      expect(baseByEntry.has(entries.find((e) => formText(e) === c)!.id)).toBe(false)
+    }
+    expect(formById.get(findByBase('U+9B2D')!.form)?.codepoint).toBe('U+95D8') // 鬭→闘
+    expect(formById.get(findByBase('U+FA47')!.form)?.codepoint).toBe('U+6F22') // 漢（U+FA47）
 
     const del2010 = entries.filter((e) => e.footnote.includes('2010年改定常用漢字表で削除'))
     expect(del2010.length).toBe(5)

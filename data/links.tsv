@@ -14293,6 +14293,7 @@ f-u80b2	h-u80b2	same		jp-1981	jp-1981:jp-1981-0032
 f-u4e00	h-u4e00	same		jp-1981	jp-1981:jp-1981-0033	
 f-u58f9	h-u58f9	same		jp-1981	jp-1981:jp-1981-0034	
 f-u58f1	h-u58f9	simplification		jp-1981	jp-1981:jp-1981-0034	
+f-ufa67	h-u9038	variant		jp-1981	jp-1981:jp-1981-0035	CJK互換漢字U+FA67（正準等価U+9038）
 f-u9038	h-u9038	same		jp-1981	jp-1981:jp-1981-0035	
 f-u828b	h-u828b	same		jp-1981	jp-1981:jp-1981-0036	
 f-u5f15	h-u5f15	same		jp-1981	jp-1981:jp-1981-0037	
@@ -14302,8 +14303,6 @@ f-u59fb	h-u59fb	same		jp-1981	jp-1981:jp-1981-0040
 f-u54e1	h-u54e1	same		jp-1981	jp-1981:jp-1981-0041	
 f-u9662	h-u9662	same		jp-1981	jp-1981:jp-1981-0042	
 f-u9670	h-u9670	same		jp-1981	jp-1981:jp-1981-0043	
-f-u98ee	h-u98ee	same		jp-1981	jp-1981:jp-1981-0044	
-f-u98f2	h-u98ee	simplification		jp-1981	jp-1981:jp-1981-0044	
 f-u96b1	h-u96b1	same		jp-1981	jp-1981:jp-1981-0045	
 f-u96a0	h-u96b1	simplification		jp-1981	jp-1981:jp-1981-0045	
 f-u97fb	h-u97fb	same		jp-1981	jp-1981:jp-1981-0046	
@@ -14325,8 +14324,6 @@ f-u71df	h-u71df	same		jp-1981	jp-1981:jp-1981-0060
 f-u55b6	h-u71df	simplification		jp-1981	jp-1981:jp-1981-0060	
 f-u8a60	h-u8a60	same		jp-1981	jp-1981:jp-1981-0061	
 f-u5f71	h-u5f71	same		jp-1981	jp-1981:jp-1981-0062	
-f-u92b3	h-u92b3	same		jp-1981	jp-1981:jp-1981-0063	
-f-u92ed	h-u92b3	simplification		jp-1981	jp-1981:jp-1981-0063	
 f-u885e	h-u885e	same		jp-1981	jp-1981:jp-1981-0064	
 f-u885b	h-u885e	simplification		jp-1981	jp-1981:jp-1981-0064	
 f-u6613	h-u6613	same		jp-1981	jp-1981:jp-1981-0065	
@@ -14335,12 +14332,9 @@ f-u76ca	h-u76ca	same		jp-1981	jp-1981:jp-1981-0067
 f-u6db2	h-u6db2	same		jp-1981	jp-1981:jp-1981-0068	
 f-u9a5b	h-u9a5b	same		jp-1981	jp-1981:jp-1981-0069	
 f-u99c5	h-u9a5b	simplification		jp-1981	jp-1981:jp-1981-0069	
-f-u6085	h-u6085	same		jp-1981	jp-1981:jp-1981-0070	
-f-u60a6	h-u6085	simplification		jp-1981	jp-1981:jp-1981-0070	
 f-u8d8a	h-u8d8a	same		jp-1981	jp-1981:jp-1981-0071	
+f-ufa62	h-u8b01	variant		jp-1981	jp-1981:jp-1981-0072	CJK互換漢字U+FA62（正準等価U+8B01）
 f-u8b01	h-u8b01	same		jp-1981	jp-1981:jp-1981-0072	
-f-u95b1	h-u95b1	same		jp-1981	jp-1981:jp-1981-0073	
-f-u95b2	h-u95b1	simplification		jp-1981	jp-1981:jp-1981-0073	
 f-u5713	h-u5713	same		jp-1981	jp-1981:jp-1981-0074	
 f-u5186	h-u5713	simplification		jp-1981	jp-1981:jp-1981-0074	
 f-u5ef6	h-u5ef6	same		jp-1981	jp-1981:jp-1981-0075	
@@ -14415,6 +14409,7 @@ f-u6e26	h-u6e26	same		jp-1981	jp-1981:jp-1981-0131
 f-u904e	h-u904e	same		jp-1981	jp-1981:jp-1981-0132	
 f-u5ac1	h-u5ac1	same		jp-1981	jp-1981:jp-1981-0133	
 f-u6687	h-u6687	same		jp-1981	jp-1981:jp-1981-0134	
+f-ufa52	h-u798d	variant		jp-1981	jp-1981:jp-1981-0135	CJK互換漢字U+FA52（正準等価U+798D）
 f-u798d	h-u798d	same		jp-1981	jp-1981:jp-1981-0135	
 f-u9774	h-u9774	same		jp-1981	jp-1981:jp-1981-0136	
 f-u5be1	h-u5be1	same		jp-1981	jp-1981:jp-1981-0137	
@@ -14440,7 +14435,9 @@ f-u6212	h-u6212	same		jp-1981	jp-1981:jp-1981-0154
 f-u6539	h-u6539	same		jp-1981	jp-1981:jp-1981-0155	
 f-u602a	h-u602a	same		jp-1981	jp-1981:jp-1981-0156	
 f-u62d0	h-u62d0	same		jp-1981	jp-1981:jp-1981-0157	
+f-ufa3d	h-u6094	variant		jp-1981	jp-1981:jp-1981-0158	CJK互換漢字U+FA3D（正準等価U+6094）
 f-u6094	h-u6094	same		jp-1981	jp-1981:jp-1981-0158	
+f-ufa45	h-u6d77	variant		jp-1981	jp-1981:jp-1981-0159	CJK互換漢字U+FA45（正準等価U+6D77）
 f-u6d77	h-u6d77	same		jp-1981	jp-1981:jp-1981-0159	
 f-u754c	h-u754c	same		jp-1981	jp-1981:jp-1981-0160	
 f-u7686	h-u7686	same		jp-1981	jp-1981:jp-1981-0161	
@@ -14461,6 +14458,7 @@ f-u52be	h-u52be	same		jp-1981	jp-1981:jp-1981-0172
 f-u5bb3	h-u5bb3	same		jp-1981	jp-1981:jp-1981-0173	
 f-u6daf	h-u6daf	same		jp-1981	jp-1981:jp-1981-0174	
 f-u8857	h-u8857	same		jp-1981	jp-1981:jp-1981-0175	
+f-ufa3e	h-u6168	variant		jp-1981	jp-1981:jp-1981-0176	CJK互換漢字U+FA3E（正準等価U+6168）
 f-u6168	h-u6168	same		jp-1981	jp-1981:jp-1981-0176	
 f-u8a72	h-u8a72	same		jp-1981	jp-1981:jp-1981-0177	
 f-u69ea	h-u69ea	same		jp-1981	jp-1981:jp-1981-0178	
@@ -14496,11 +14494,13 @@ f-u639b	h-u639b	same		jp-1981	jp-1981:jp-1981-0200
 f-u6f5f	h-u6f5f	same		jp-1981	jp-1981:jp-1981-0201	
 f-u62ec	h-u62ec	same		jp-1981	jp-1981:jp-1981-0202	
 f-u6d3b	h-u6d3b	same		jp-1981	jp-1981:jp-1981-0203	
+f-ufa36	h-u559d	variant		jp-1981	jp-1981:jp-1981-0204	CJK互換漢字U+FA36（正準等価U+559D）
 f-u559d	h-u559d	same		jp-1981	jp-1981:jp-1981-0204	
 f-u6e34	h-u6e34	same		jp-1981	jp-1981:jp-1981-0205	
 f-u6e07	h-u6e34	simplification		jp-1981	jp-1981:jp-1981-0205	
 f-u5272	h-u5272	same		jp-1981	jp-1981:jp-1981-0206	
 f-u6ed1	h-u6ed1	same		jp-1981	jp-1981:jp-1981-0207	
+f-ufa60	h-u8910	variant		jp-1981	jp-1981:jp-1981-0208	CJK互換漢字U+FA60（正準等価U+8910）
 f-u8910	h-u8910	same		jp-1981	jp-1981:jp-1981-0208	
 f-u8f44	h-u8f44	same		jp-1981	jp-1981:jp-1981-0209	
 f-u4e14	h-u4e14	same		jp-1981	jp-1981:jp-1981-0210	
@@ -14540,6 +14540,7 @@ f-u5bec	h-u5bec	same		jp-1981	jp-1981:jp-1981-0239
 f-u5bdb	h-u5bec	simplification		jp-1981	jp-1981:jp-1981-0239	
 f-u5e79	h-u5e79	same		jp-1981	jp-1981:jp-1981-0240	
 f-u611f	h-u611f	same		jp-1981	jp-1981:jp-1981-0241	
+f-ufa47	h-u6f22	variant		jp-1981	jp-1981:jp-1981-0242	CJK互換漢字U+FA47（正準等価U+6F22）
 f-u6f22	h-u6f22	same		jp-1981	jp-1981:jp-1981-0242	
 f-u6163	h-u6163	same		jp-1981	jp-1981:jp-1981-0243	
 f-u7ba1	h-u7ba1	same		jp-1981	jp-1981:jp-1981-0244	
@@ -14564,8 +14565,6 @@ f-u5cb8	h-u5cb8	same		jp-1981	jp-1981:jp-1981-0259
 f-u5ca9	h-u5ca9	same		jp-1981	jp-1981:jp-1981-0260	
 f-u773c	h-u773c	same		jp-1981	jp-1981:jp-1981-0261	
 f-u9811	h-u9811	same		jp-1981	jp-1981:jp-1981-0262	
-f-u984f	h-u984f	same		jp-1981	jp-1981:jp-1981-0263	
-f-u9854	h-u984f	simplification		jp-1981	jp-1981:jp-1981-0263	
 f-u9858	h-u9858	same		jp-1981	jp-1981:jp-1981-0264	
 f-u4f01	h-u4f01	same		jp-1981	jp-1981:jp-1981-0265	
 f-u5371	h-u5371	same		jp-1981	jp-1981:jp-1981-0266	
@@ -14577,12 +14576,12 @@ f-u5e0c	h-u5e0c	same		jp-1981	jp-1981:jp-1981-0270
 f-u5fcc	h-u5fcc	same		jp-1981	jp-1981:jp-1981-0271	
 f-u6c7d	h-u6c7d	same		jp-1981	jp-1981:jp-1981-0272	
 f-u5947	h-u5947	same		jp-1981	jp-1981:jp-1981-0273	
+f-ufa4e	h-u7948	variant		jp-1981	jp-1981:jp-1981-0274	CJK互換漢字U+FA4E（正準等価U+7948）
 f-u7948	h-u7948	same		jp-1981	jp-1981:jp-1981-0274	
 f-u5b63	h-u5b63	same		jp-1981	jp-1981:jp-1981-0275	
 f-u7d00	h-u7d00	same		jp-1981	jp-1981:jp-1981-0276	
 f-u8ecc	h-u8ecc	same		jp-1981	jp-1981:jp-1981-0277	
-f-u65e3	h-u65e3	same		jp-1981	jp-1981:jp-1981-0278	
-f-u65e2	h-u65e3	simplification		jp-1981	jp-1981:jp-1981-0278	
+f-ufa42	h-u65e3	variant		jp-1981	jp-1981:jp-1981-0278	CJK互換漢字U+FA42（正準等価U+65E2）
 f-u8a18	h-u8a18	same		jp-1981	jp-1981:jp-1981-0279	
 f-u8d77	h-u8d77	same		jp-1981	jp-1981:jp-1981-0280	
 f-u98e2	h-u98e2	same		jp-1981	jp-1981:jp-1981-0281	
@@ -14600,6 +14599,7 @@ f-u68cb	h-u68cb	same		jp-1981	jp-1981:jp-1981-0291
 f-u8cb4	h-u8cb4	same		jp-1981	jp-1981:jp-1981-0292	
 f-u68c4	h-u68c4	same		jp-1981	jp-1981:jp-1981-0293	
 f-u65d7	h-u65d7	same		jp-1981	jp-1981:jp-1981-0294	
+f-ufa38	h-u5668	variant		jp-1981	jp-1981:jp-1981-0295	CJK互換漢字U+FA38（正準等価U+5668）
 f-u5668	h-u5668	same		jp-1981	jp-1981:jp-1981-0295	
 f-u8f1d	h-u8f1d	same		jp-1981	jp-1981:jp-1981-0296	
 f-u6a5f	h-u6a5f	same		jp-1981	jp-1981:jp-1981-0297	
@@ -14684,8 +14684,6 @@ f-u606d	h-u606d	same		jp-1981	jp-1981:jp-1981-0365
 f-u80f8	h-u80f8	same		jp-1981	jp-1981:jp-1981-0366	
 f-u8105	h-u8105	same		jp-1981	jp-1981:jp-1981-0367	
 f-u5f37	h-u5f37	same		jp-1981	jp-1981:jp-1981-0368	
-f-u654e	h-u654e	same		jp-1981	jp-1981:jp-1981-0369	
-f-u6559	h-u654e	simplification		jp-1981	jp-1981:jp-1981-0369	
 f-u9115	h-u9115	same		jp-1981	jp-1981:jp-1981-0370	
 f-u90f7	h-u9115	simplification		jp-1981	jp-1981:jp-1981-0370	
 f-u5883	h-u5883	same		jp-1981	jp-1981:jp-1981-0371	
@@ -14693,6 +14691,7 @@ f-u6a4b	h-u6a4b	same		jp-1981	jp-1981:jp-1981-0372
 f-u77ef	h-u77ef	same		jp-1981	jp-1981:jp-1981-0373	
 f-u93e1	h-u93e1	same		jp-1981	jp-1981:jp-1981-0374	
 f-u7af6	h-u7af6	same		jp-1981	jp-1981:jp-1981-0375	
+f-ufa69	h-u97ff	variant		jp-1981	jp-1981:jp-1981-0376	CJK互換漢字U+FA69（正準等価U+97FF）
 f-u97ff	h-u97ff	same		jp-1981	jp-1981:jp-1981-0376	
 f-u9a5a	h-u9a5a	same		jp-1981	jp-1981:jp-1981-0377	
 f-u4ef0	h-u4ef0	same		jp-1981	jp-1981:jp-1981-0378	
@@ -14709,11 +14708,13 @@ f-u5747	h-u5747	same		jp-1981	jp-1981:jp-1981-0387
 f-u8fd1	h-u8fd1	same		jp-1981	jp-1981:jp-1981-0388	
 f-u91d1	h-u91d1	same		jp-1981	jp-1981:jp-1981-0389	
 f-u83cc	h-u83cc	same		jp-1981	jp-1981:jp-1981-0390	
+f-ufa34	h-u52e4	variant		jp-1981	jp-1981:jp-1981-0391	CJK互換漢字U+FA34（正準等価U+52E4）
 f-u52e4	h-u52e4	same		jp-1981	jp-1981:jp-1981-0391	
 f-u7434	h-u7434	same		jp-1981	jp-1981:jp-1981-0392	
 f-u7b4b	h-u7b4b	same		jp-1981	jp-1981:jp-1981-0393	
 f-u7981	h-u7981	same		jp-1981	jp-1981:jp-1981-0394	
 f-u7dca	h-u7dca	same		jp-1981	jp-1981:jp-1981-0395	
+f-ufa63	h-u8b39	variant		jp-1981	jp-1981:jp-1981-0396	CJK互換漢字U+FA63（正準等価U+8B39）
 f-u8b39	h-u8b39	same		jp-1981	jp-1981:jp-1981-0396	
 f-u895f	h-u895f	same		jp-1981	jp-1981:jp-1981-0397	
 f-u541f	h-u541f	same		jp-1981	jp-1981:jp-1981-0398	
@@ -14848,8 +14849,6 @@ f-u6e90	h-u6e90	same		jp-1981	jp-1981:jp-1981-0498
 f-u56b4	h-u56b4	same		jp-1981	jp-1981:jp-1981-0499	
 f-u53b3	h-u56b4	simplification		jp-1981	jp-1981:jp-1981-0499	
 f-u5df1	h-u5df1	same		jp-1981	jp-1981:jp-1981-0500	
-f-u6236	h-u6236	same		jp-1981	jp-1981:jp-1981-0501	
-f-u6238	h-u6236	simplification		jp-1981	jp-1981:jp-1981-0501	
 f-u53e4	h-u53e4	same		jp-1981	jp-1981:jp-1981-0502	
 f-u547c	h-u547c	same		jp-1981	jp-1981:jp-1981-0503	
 f-u56fa	h-u56fa	same		jp-1981	jp-1981:jp-1981-0504	
@@ -14867,11 +14866,7 @@ f-u9867	h-u9867	same		jp-1981	jp-1981:jp-1981-0515
 f-u4e94	h-u4e94	same		jp-1981	jp-1981:jp-1981-0516	
 f-u4e92	h-u4e92	same		jp-1981	jp-1981:jp-1981-0517	
 f-u5348	h-u5348	same		jp-1981	jp-1981:jp-1981-0518	
-f-u5433	h-u5433	same		jp-1981	jp-1981:jp-1981-0519	
-f-u5449	h-u5433	simplification		jp-1981	jp-1981:jp-1981-0519	
 f-u5f8c	h-u5f8c	same		jp-1981	jp-1981:jp-1981-0520	
-f-u5a1b	h-u5a1b	same		jp-1981	jp-1981:jp-1981-0521	
-f-u5a2f	h-u5a1b	simplification		jp-1981	jp-1981:jp-1981-0521	
 f-u609f	h-u609f	same		jp-1981	jp-1981:jp-1981-0522	
 f-u7881	h-u7881	same		jp-1981	jp-1981:jp-1981-0523	
 f-u8a9e	h-u8a9e	same		jp-1981	jp-1981:jp-1981-0524	
@@ -14949,14 +14944,13 @@ f-u62f7	h-u62f7	same		jp-1981	jp-1981:jp-1981-0589
 f-u525b	h-u525b	same		jp-1981	jp-1981:jp-1981-0590	
 f-u8c6a	h-u8c6a	same		jp-1981	jp-1981:jp-1981-0591	
 f-u514b	h-u514b	same		jp-1981	jp-1981:jp-1981-0592	
-f-u543f	h-u543f	same		jp-1981	jp-1981:jp-1981-0593	
-f-u544a	h-u543f	simplification		jp-1981	jp-1981:jp-1981-0593	
 f-u8c37	h-u8c37	same		jp-1981	jp-1981:jp-1981-0594	
 f-u523b	h-u523b	same		jp-1981	jp-1981:jp-1981-0595	
 f-u570b	h-u570b	same		jp-1981	jp-1981:jp-1981-0596	
 f-u56fd	h-u570b	simplification		jp-1981	jp-1981:jp-1981-0596	
 f-u9ed1	h-u9ed1	same		jp-1981	jp-1981:jp-1981-0597	
 f-u9ed2	h-u9ed1	simplification		jp-1981	jp-1981:jp-1981-0597	
+f-ufa54	h-u7a40	variant		jp-1981	jp-1981:jp-1981-0598	CJK互換漢字U+FA54（正準等価U+7A40）
 f-u7a40	h-u7a40	same		jp-1981	jp-1981:jp-1981-0598	
 f-u9177	h-u9177	same		jp-1981	jp-1981:jp-1981-0599	
 f-u7344	h-u7344	same		jp-1981	jp-1981:jp-1981-0600	
@@ -15003,8 +14997,6 @@ f-u6700	h-u6700	same		jp-1981	jp-1981:jp-1981-0637
 f-u88c1	h-u88c1	same		jp-1981	jp-1981:jp-1981-0638	
 f-u50b5	h-u50b5	same		jp-1981	jp-1981:jp-1981-0639	
 f-u50ac	h-u50ac	same		jp-1981	jp-1981:jp-1981-0640	
-f-u6b72	h-u6b72	same		jp-1981	jp-1981:jp-1981-0641	
-f-u6b73	h-u6b72	simplification		jp-1981	jp-1981:jp-1981-0641	
 f-u8f09	h-u8f09	same		jp-1981	jp-1981:jp-1981-0642	
 f-u969b	h-u969b	same		jp-1981	jp-1981:jp-1981-0643	
 f-u5728	h-u5728	same		jp-1981	jp-1981:jp-1981-0644	
@@ -15023,10 +15015,9 @@ f-u9162	h-u9162	same		jp-1981	jp-1981:jp-1981-0655
 f-u643e	h-u643e	same		jp-1981	jp-1981:jp-1981-0656	
 f-u932f	h-u932f	same		jp-1981	jp-1981:jp-1981-0657	
 f-u54b2	h-u54b2	same		jp-1981	jp-1981:jp-1981-0658	
-f-u518c	h-u518c	same		jp-1981	jp-1981:jp-1981-0659	
-f-u518a	h-u518c	simplification		jp-1981	jp-1981:jp-1981-0659	
 f-u672d	h-u672d	same		jp-1981	jp-1981:jp-1981-0660	
 f-u5237	h-u5237	same		jp-1981	jp-1981:jp-1981-0661	
+f-uf970	h-u6bba	variant		jp-1981	jp-1981:jp-1981-0662	CJK互換漢字U+F970（正準等価U+6BBA）
 f-u6bba	h-u6bba	same		jp-1981	jp-1981:jp-1981-0662	
 f-u5bdf	h-u5bdf	same		jp-1981	jp-1981:jp-1981-0663	
 f-u64ae	h-u64ae	same		jp-1981	jp-1981:jp-1981-0664	
@@ -15044,8 +15035,6 @@ f-u8836	h-u8836	same		jp-1981	jp-1981:jp-1981-0672
 f-u8695	h-u8836	simplification		jp-1981	jp-1981:jp-1981-0672	
 f-u6158	h-u6158	same		jp-1981	jp-1981:jp-1981-0673	
 f-u60e8	h-u6158	simplification		jp-1981	jp-1981:jp-1981-0673	
-f-u7522	h-u7522	same		jp-1981	jp-1981:jp-1981-0674	
-f-u7523	h-u7522	simplification		jp-1981	jp-1981:jp-1981-0674	
 f-u5098	h-u5098	same		jp-1981	jp-1981:jp-1981-0675	
 f-u6563	h-u6563	same		jp-1981	jp-1981:jp-1981-0676	
 f-u7b97	h-u7b97	same		jp-1981	jp-1981:jp-1981-0677	
@@ -15079,6 +15068,7 @@ f-u523a	h-u523a	same		jp-1981	jp-1981:jp-1981-0701
 f-u59cb	h-u59cb	same		jp-1981	jp-1981:jp-1981-0702	
 f-u59c9	h-u59c9	same		jp-1981	jp-1981:jp-1981-0703	
 f-u679d	h-u679d	same		jp-1981	jp-1981:jp-1981-0704	
+f-ufa4d	h-u7949	variant		jp-1981	jp-1981:jp-1981-0705	CJK互換漢字U+FA4D（正準等価U+7949）
 f-u7949	h-u7949	same		jp-1981	jp-1981:jp-1981-0705	
 f-u80a2	h-u80a2	same		jp-1981	jp-1981:jp-1981-0706	
 f-u59ff	h-u59ff	same		jp-1981	jp-1981:jp-1981-0707	
@@ -15088,6 +15078,7 @@ f-u65bd	h-u65bd	same		jp-1981	jp-1981:jp-1981-0710
 f-u5e2b	h-u5e2b	same		jp-1981	jp-1981:jp-1981-0711	
 f-u7d19	h-u7d19	same		jp-1981	jp-1981:jp-1981-0712	
 f-u8102	h-u8102	same		jp-1981	jp-1981:jp-1981-0713	
+f-ufa61	h-u8996	variant		jp-1981	jp-1981:jp-1981-0714	CJK互換漢字U+FA61（正準等価U+8996）
 f-u8996	h-u8996	same		jp-1981	jp-1981:jp-1981-0714	
 f-u7d2b	h-u7d2b	same		jp-1981	jp-1981:jp-1981-0715	
 f-u8a5e	h-u8a5e	same		jp-1981	jp-1981:jp-1981-0716	
@@ -15139,15 +15130,16 @@ f-u5b9f	h-u5be6	simplification		jp-1981	jp-1981:jp-1981-0756
 f-u829d	h-u829d	same		jp-1981	jp-1981:jp-1981-0757	
 f-u5beb	h-u5beb	same		jp-1981	jp-1981:jp-1981-0758	
 f-u5199	h-u5beb	simplification		jp-1981	jp-1981:jp-1981-0758	
+f-ufa4c	h-u793e	variant		jp-1981	jp-1981:jp-1981-0759	CJK互換漢字U+FA4C（正準等価U+793E）
 f-u793e	h-u793e	same		jp-1981	jp-1981:jp-1981-0759	
 f-u8eca	h-u8eca	same		jp-1981	jp-1981:jp-1981-0760	
-f-u820d	h-u820d	same		jp-1981	jp-1981:jp-1981-0761	
-f-u820e	h-u820d	simplification		jp-1981	jp-1981:jp-1981-0761	
+f-ufa5b	h-u8005	variant		jp-1981	jp-1981:jp-1981-0762	CJK互換漢字U+FA5B（正準等価U+8005）
 f-u8005	h-u8005	same		jp-1981	jp-1981:jp-1981-0762	
 f-u5c04	h-u5c04	same		jp-1981	jp-1981:jp-1981-0763	
 f-u6368	h-u6368	same		jp-1981	jp-1981:jp-1981-0764	
 f-u8d66	h-u8d66	same		jp-1981	jp-1981:jp-1981-0765	
 f-u659c	h-u659c	same		jp-1981	jp-1981:jp-1981-0766	
+f-ufa48	h-u716e	variant		jp-1981	jp-1981:jp-1981-0767	CJK互換漢字U+FA48（正準等価U+716E）
 f-u716e	h-u716e	same		jp-1981	jp-1981:jp-1981-0767	
 f-u906e	h-u906e	same		jp-1981	jp-1981:jp-1981-0768	
 f-u8b1d	h-u8b1d	same		jp-1981	jp-1981:jp-1981-0769	
@@ -15192,6 +15184,7 @@ f-u5468	h-u5468	same		jp-1981	jp-1981:jp-1981-0804
 f-u5b97	h-u5b97	same		jp-1981	jp-1981:jp-1981-0805	
 f-u62fe	h-u62fe	same		jp-1981	jp-1981:jp-1981-0806	
 f-u79cb	h-u79cb	same		jp-1981	jp-1981:jp-1981-0807	
+f-ufa5c	h-u81ed	variant		jp-1981	jp-1981:jp-1981-0808	CJK互換漢字U+FA5C（正準等価U+81ED）
 f-u81ed	h-u81ed	same		jp-1981	jp-1981:jp-1981-0808	
 f-u4fee	h-u4fee	same		jp-1981	jp-1981:jp-1981-0809	
 f-u7d42	h-u7d42	same		jp-1981	jp-1981:jp-1981-0810	
@@ -15220,6 +15213,7 @@ f-u7363	h-u7378	simplification		jp-1981	jp-1981:jp-1981-0829
 f-u7e31	h-u7e31	same		jp-1981	jp-1981:jp-1981-0830	
 f-u7e26	h-u7e31	simplification		jp-1981	jp-1981:jp-1981-0830	
 f-u53d4	h-u53d4	same		jp-1981	jp-1981:jp-1981-0831	
+f-ufa51	h-u795d	variant		jp-1981	jp-1981:jp-1981-0832	CJK互換漢字U+FA51（正準等価U+795D）
 f-u795d	h-u795d	same		jp-1981	jp-1981:jp-1981-0832	
 f-u5bbf	h-u5bbf	same		jp-1981	jp-1981:jp-1981-0833	
 f-u6dd1	h-u6dd1	same		jp-1981	jp-1981:jp-1981-0834	
@@ -15251,10 +15245,13 @@ f-u521d	h-u521d	same		jp-1981	jp-1981:jp-1981-0857
 f-u6240	h-u6240	same		jp-1981	jp-1981:jp-1981-0858	
 f-u66f8	h-u66f8	same		jp-1981	jp-1981:jp-1981-0859	
 f-u5eb6	h-u5eb6	same		jp-1981	jp-1981:jp-1981-0860	
+f-ufa43	h-u6691	variant		jp-1981	jp-1981:jp-1981-0861	CJK互換漢字U+FA43（正準等価U+6691）
 f-u6691	h-u6691	same		jp-1981	jp-1981:jp-1981-0861	
+f-ufa5a	h-u7f72	variant		jp-1981	jp-1981:jp-1981-0862	CJK互換漢字U+FA5A（正準等価U+7F72）
 f-u7f72	h-u7f72	same		jp-1981	jp-1981:jp-1981-0862	
 f-u7dd6	h-u7dd6	same		jp-1981	jp-1981:jp-1981-0863	
 f-u7dd2	h-u7dd6	simplification		jp-1981	jp-1981:jp-1981-0863	
+f-ufa22	h-u8af8	variant		jp-1981	jp-1981:jp-1981-0864	CJK互換漢字U+FA22（正準等価U+8AF8）
 f-u8af8	h-u8af8	same		jp-1981	jp-1981:jp-1981-0864	
 f-u5973	h-u5973	same		jp-1981	jp-1981:jp-1981-0865	
 f-u5982	h-u5982	same		jp-1981	jp-1981:jp-1981-0866	
@@ -15284,6 +15281,7 @@ f-u5c07	h-u5c07	same		jp-1981	jp-1981:jp-1981-0888
 f-u5c06	h-u5c07	simplification		jp-1981	jp-1981:jp-1981-0888	
 f-u6d88	h-u6d88	same		jp-1981	jp-1981:jp-1981-0889	
 f-u75c7	h-u75c7	same		jp-1981	jp-1981:jp-1981-0890	
+f-ufa1a	h-u7965	variant		jp-1981	jp-1981:jp-1981-0891	CJK互換漢字U+FA1A（正準等価U+7965）
 f-u7965	h-u7965	same		jp-1981	jp-1981:jp-1981-0891	
 f-u7a31	h-u7a31	same		jp-1981	jp-1981:jp-1981-0892	
 f-u79f0	h-u7a31	simplification		jp-1981	jp-1981:jp-1981-0892	
@@ -15371,6 +15369,7 @@ f-u8f9b	h-u8f9b	same		jp-1981	jp-1981:jp-1981-0956
 f-u4fb5	h-u4fb5	same		jp-1981	jp-1981:jp-1981-0957	
 f-u4fe1	h-u4fe1	same		jp-1981	jp-1981:jp-1981-0958	
 f-u6d25	h-u6d25	same		jp-1981	jp-1981:jp-1981-0959	
+f-ufa19	h-u795e	variant		jp-1981	jp-1981:jp-1981-0960	CJK互換漢字U+FA19（正準等価U+795E）
 f-u795e	h-u795e	same		jp-1981	jp-1981:jp-1981-0960	
 f-u5507	h-u5507	same		jp-1981	jp-1981:jp-1981-0961	
 f-u5a20	h-u5a20	same		jp-1981	jp-1981:jp-1981-0962	
@@ -15447,8 +15446,6 @@ f-u5236	h-u5236	same		jp-1981	jp-1981:jp-1981-1018
 f-u59d3	h-u59d3	same		jp-1981	jp-1981:jp-1981-1019	
 f-u5f81	h-u5f81	same		jp-1981	jp-1981:jp-1981-1020	
 f-u6027	h-u6027	same		jp-1981	jp-1981:jp-1981-1021	
-f-u9751	h-u9751	same		jp-1981	jp-1981:jp-1981-1022	
-f-u9752	h-u9751	simplification		jp-1981	jp-1981:jp-1981-1022	
 f-u9f4a	h-u9f4a	same		jp-1981	jp-1981:jp-1981-1023	
 f-u6589	h-u9f4a	simplification		jp-1981	jp-1981:jp-1981-1023	
 f-u653f	h-u653f	same		jp-1981	jp-1981:jp-1981-1024	
@@ -15456,8 +15453,6 @@ f-u661f	h-u661f	same		jp-1981	jp-1981:jp-1981-1025
 f-u7272	h-u7272	same		jp-1981	jp-1981:jp-1981-1026	
 f-u7701	h-u7701	same		jp-1981	jp-1981:jp-1981-1027	
 f-u901d	h-u901d	same		jp-1981	jp-1981:jp-1981-1028	
-f-u6df8	h-u6df8	same		jp-1981	jp-1981:jp-1981-1029	
-f-u6e05	h-u6df8	simplification		jp-1981	jp-1981:jp-1981-1029	
 f-u76db	h-u76db	same		jp-1981	jp-1981:jp-1981-1030	
 f-u5a7f	h-u5a7f	same		jp-1981	jp-1981:jp-1981-1031	
 f-u6674	h-u6674	same		jp-1981	jp-1981:jp-1981-1032	
@@ -15471,8 +15466,6 @@ f-u975c	h-u975c	same		jp-1981	jp-1981:jp-1981-1039
 f-u9759	h-u975c	simplification		jp-1981	jp-1981:jp-1981-1039	
 f-u8acb	h-u8acb	same		jp-1981	jp-1981:jp-1981-1040	
 f-u6574	h-u6574	same		jp-1981	jp-1981:jp-1981-1041	
-f-u7a05	h-u7a05	same		jp-1981	jp-1981:jp-1981-1042	
-f-u7a0e	h-u7a05	simplification		jp-1981	jp-1981:jp-1981-1042	
 f-u5915	h-u5915	same		jp-1981	jp-1981:jp-1981-1043	
 f-u65a5	h-u65a5	same		jp-1981	jp-1981:jp-1981-1044	
 f-u77f3	h-u77f3	same		jp-1981	jp-1981:jp-1981-1045	
@@ -15497,12 +15490,9 @@ f-u8a2d	h-u8a2d	same		jp-1981	jp-1981:jp-1981-1062
 f-u96ea	h-u96ea	same		jp-1981	jp-1981:jp-1981-1063	
 f-u651d	h-u651d	same		jp-1981	jp-1981:jp-1981-1064	
 f-u6442	h-u651d	simplification		jp-1981	jp-1981:jp-1981-1064	
+f-ufa56	h-u7bc0	variant		jp-1981	jp-1981:jp-1981-1065	CJK互換漢字U+FA56（正準等価U+7BC0）
 f-u7bc0	h-u7bc0	same		jp-1981	jp-1981:jp-1981-1065	
-f-u8aaa	h-u8aaa	same		jp-1981	jp-1981:jp-1981-1066	
-f-u8aac	h-u8aaa	simplification		jp-1981	jp-1981:jp-1981-1066	
 f-u820c	h-u820c	same		jp-1981	jp-1981:jp-1981-1067	
-f-u7d55	h-u7d55	same		jp-1981	jp-1981:jp-1981-1068	
-f-u7d76	h-u7d55	simplification		jp-1981	jp-1981:jp-1981-1068	
 f-u5343	h-u5343	same		jp-1981	jp-1981:jp-1981-1069	
 f-u5ddd	h-u5ddd	same		jp-1981	jp-1981:jp-1981-1070	
 f-u4ed9	h-u4ed9	same		jp-1981	jp-1981:jp-1981-1071	
@@ -15545,6 +15535,7 @@ f-u7985	h-u79aa	simplification		jp-1981	jp-1981:jp-1981-1099
 f-u6f38	h-u6f38	same		jp-1981	jp-1981:jp-1981-1100	
 f-u7e55	h-u7e55	same		jp-1981	jp-1981:jp-1981-1101	
 f-u963b	h-u963b	same		jp-1981	jp-1981:jp-1981-1102	
+f-ufa50	h-u7956	variant		jp-1981	jp-1981:jp-1981-1103	CJK互換漢字U+FA50（正準等価U+7956）
 f-u7956	h-u7956	same		jp-1981	jp-1981:jp-1981-1103	
 f-u79df	h-u79df	same		jp-1981	jp-1981:jp-1981-1104	
 f-u7d20	h-u7d20	same		jp-1981	jp-1981:jp-1981-1105	
@@ -15585,8 +15576,10 @@ f-u55aa	h-u55aa	same		jp-1981	jp-1981:jp-1981-1132
 f-u846c	h-u846c	same		jp-1981	jp-1981:jp-1981-1133	
 f-u88dd	h-u88dd	same		jp-1981	jp-1981:jp-1981-1134	
 f-u88c5	h-u88dd	simplification		jp-1981	jp-1981:jp-1981-1134	
+f-ufa31	h-u50e7	variant		jp-1981	jp-1981:jp-1981-1135	CJK互換漢字U+FA31（正準等価U+50E7）
 f-u50e7	h-u50e7	same		jp-1981	jp-1981:jp-1981-1135	
 f-u60f3	h-u60f3	same		jp-1981	jp-1981:jp-1981-1136	
+f-ufa3b	h-u5c64	variant		jp-1981	jp-1981:jp-1981-1137	CJK互換漢字U+FA3B（正準等価U+5C64）
 f-u5c64	h-u5c64	same		jp-1981	jp-1981:jp-1981-1137	
 f-u7e3d	h-u7e3d	same		jp-1981	jp-1981:jp-1981-1138	
 f-u7dcf	h-u7e3d	simplification		jp-1981	jp-1981:jp-1981-1138	
@@ -15602,9 +15595,11 @@ f-u9020	h-u9020	same		jp-1981	jp-1981:jp-1981-1146
 f-u50cf	h-u50cf	same		jp-1981	jp-1981:jp-1981-1147	
 f-u589e	h-u589e	same		jp-1981	jp-1981:jp-1981-1148	
 f-u5897	h-u589e	simplification		jp-1981	jp-1981:jp-1981-1148	
+f-ufa3f	h-u618e	variant		jp-1981	jp-1981:jp-1981-1149	CJK互換漢字U+FA3F（正準等価U+618E）
 f-u618e	h-u618e	same		jp-1981	jp-1981:jp-1981-1149	
 f-u85cf	h-u85cf	same		jp-1981	jp-1981:jp-1981-1150	
 f-u8535	h-u85cf	simplification		jp-1981	jp-1981:jp-1981-1150	
+f-ufa65	h-u8d08	variant		jp-1981	jp-1981:jp-1981-1151	CJK互換漢字U+FA65（正準等価U+8D08）
 f-u8d08	h-u8d08	same		jp-1981	jp-1981:jp-1981-1151	
 f-u81df	h-u81df	same		jp-1981	jp-1981:jp-1981-1152	
 f-u81d3	h-u81df	simplification		jp-1981	jp-1981:jp-1981-1152	
@@ -15682,8 +15677,6 @@ f-u8afe	h-u8afe	same		jp-1981	jp-1981:jp-1981-1211
 f-u6fc1	h-u6fc1	same		jp-1981	jp-1981:jp-1981-1212	
 f-u4f46	h-u4f46	same		jp-1981	jp-1981:jp-1981-1213	
 f-u9054	h-u9054	same		jp-1981	jp-1981:jp-1981-1214	
-f-u812b	h-u812b	same		jp-1981	jp-1981:jp-1981-1215	
-f-u8131	h-u812b	simplification		jp-1981	jp-1981:jp-1981-1215	
 f-u596a	h-u596a	same		jp-1981	jp-1981:jp-1981-1216	
 f-u68da	h-u68da	same		jp-1981	jp-1981:jp-1981-1217	
 f-u4e39	h-u4e39	same		jp-1981	jp-1981:jp-1981-1218	
@@ -15697,6 +15690,7 @@ f-u80c6	h-u81bd	simplification		jp-1981	jp-1981:jp-1981-1222
 f-u63a2	h-u63a2	same		jp-1981	jp-1981:jp-1981-1223	
 f-u6de1	h-u6de1	same		jp-1981	jp-1981:jp-1981-1224	
 f-u77ed	h-u77ed	same		jp-1981	jp-1981:jp-1981-1225	
+f-ufa37	h-u5606	variant		jp-1981	jp-1981:jp-1981-1226	CJK互換漢字U+FA37（正準等価U+5606）
 f-u5606	h-u5606	same		jp-1981	jp-1981:jp-1981-1226	
 f-u7aef	h-u7aef	same		jp-1981	jp-1981:jp-1981-1227	
 f-u8a95	h-u8a95	same		jp-1981	jp-1981:jp-1981-1228	
@@ -15750,6 +15744,7 @@ f-u8877	h-u8877	same		jp-1981	jp-1981:jp-1981-1268
 f-u9444	h-u9444	same		jp-1981	jp-1981:jp-1981-1269	
 f-u92f3	h-u9444	simplification		jp-1981	jp-1981:jp-1981-1269	
 f-u99d0	h-u99d0	same		jp-1981	jp-1981:jp-1981-1270	
+f-ufa5f	h-u8457	variant		jp-1981	jp-1981:jp-1981-1271	CJK互換漢字U+FA5F（正準等価U+8457）
 f-u8457	h-u8457	same		jp-1981	jp-1981:jp-1981-1271	
 f-u8caf	h-u8caf	same		jp-1981	jp-1981:jp-1981-1272	
 f-u4e01	h-u4e01	same		jp-1981	jp-1981:jp-1981-1273	
@@ -15779,6 +15774,7 @@ f-u6f84	h-u6f84	same		jp-1981	jp-1981:jp-1981-1294
 f-u8abf	h-u8abf	same		jp-1981	jp-1981:jp-1981-1295	
 f-u807d	h-u807d	same		jp-1981	jp-1981:jp-1981-1296	
 f-u8074	h-u807d	simplification		jp-1981	jp-1981:jp-1981-1296	
+f-ufa40	h-u61f2	variant		jp-1981	jp-1981:jp-1981-1297	CJK互換漢字U+FA40（正準等価U+61F2）
 f-u61f2	h-u61f2	same		jp-1981	jp-1981:jp-1981-1297	
 f-u76f4	h-u76f4	same		jp-1981	jp-1981:jp-1981-1298	
 f-u6555	h-u6555	same		jp-1981	jp-1981:jp-1981-1299	
@@ -15794,6 +15790,7 @@ f-u8ffd	h-u8ffd	same		jp-1981	jp-1981:jp-1981-1306
 f-u589c	h-u589c	same		jp-1981	jp-1981:jp-1981-1307	
 f-u901a	h-u901a	same		jp-1981	jp-1981:jp-1981-1308	
 f-u75db	h-u75db	same		jp-1981	jp-1981:jp-1981-1309	
+f-ufa10	h-u585a	variant		jp-1981	jp-1981:jp-1981-1310	CJK互換漢字U+FA10（正準等価U+585A）
 f-u585a	h-u585a	same		jp-1981	jp-1981:jp-1981-1310	
 f-u6f2c	h-u6f2c	same		jp-1981	jp-1981:jp-1981-1311	
 f-u576a	h-u576a	same		jp-1981	jp-1981:jp-1981-1312	
@@ -15850,6 +15847,7 @@ f-u6597	h-u6597	same		jp-1981	jp-1981:jp-1981-1357
 f-u5410	h-u5410	same		jp-1981	jp-1981:jp-1981-1358	
 f-u5f92	h-u5f92	same		jp-1981	jp-1981:jp-1981-1359	
 f-u9014	h-u9014	same		jp-1981	jp-1981:jp-1981-1360	
+f-ufa26	h-u90fd	variant		jp-1981	jp-1981:jp-1981-1361	CJK互換漢字U+FA26（正準等価U+90FD）
 f-u90fd	h-u90fd	same		jp-1981	jp-1981:jp-1981-1361	
 f-u6e21	h-u6e21	same		jp-1981	jp-1981:jp-1981-1362	
 f-u5857	h-u5857	same		jp-1981	jp-1981:jp-1981-1363	
@@ -15898,8 +15896,7 @@ f-u8e0f	h-u8e0f	same		jp-1981	jp-1981:jp-1981-1400
 f-u7cd6	h-u7cd6	same		jp-1981	jp-1981:jp-1981-1401	
 f-u982d	h-u982d	same		jp-1981	jp-1981:jp-1981-1402	
 f-u8b04	h-u8b04	same		jp-1981	jp-1981:jp-1981-1403	
-f-u9b2a	h-u9b2a	same		jp-1981	jp-1981:jp-1981-1404	
-f-u95d8	h-u9b2a	simplification		jp-1981	jp-1981:jp-1981-1404	
+f-u9b2d	h-u9b2a	variant		jp-1981	jp-1981:jp-1981-1404	1949年当用漢字字体表では「鬪」
 f-u9a30	h-u9a30	same		jp-1981	jp-1981:jp-1981-1405	
 f-u540c	h-u540c	same		jp-1981	jp-1981:jp-1981-1406	
 f-u6d1e	h-u6d1e	same		jp-1981	jp-1981:jp-1981-1407	
@@ -15925,6 +15922,7 @@ f-u72ec	h-u7368	simplification		jp-1981	jp-1981:jp-1981-1424
 f-u8b80	h-u8b80	same		jp-1981	jp-1981:jp-1981-1425	
 f-u8aad	h-u8b80	simplification		jp-1981	jp-1981:jp-1981-1425	
 f-u51f8	h-u51f8	same		jp-1981	jp-1981:jp-1981-1426	
+f-ufa55	h-u7a81	variant		jp-1981	jp-1981:jp-1981-1427	CJK互換漢字U+FA55（正準等価U+7A81）
 f-u7a81	h-u7a81	same		jp-1981	jp-1981:jp-1981-1427	
 f-u5c46	h-u5c46	same		jp-1981	jp-1981:jp-1981-1428	
 f-u5c4a	h-u5c46	simplification		jp-1981	jp-1981:jp-1981-1428	
@@ -15932,10 +15930,9 @@ f-u5c6f	h-u5c6f	same		jp-1981	jp-1981:jp-1981-1429
 f-u8c5a	h-u8c5a	same		jp-1981	jp-1981:jp-1981-1430	
 f-u920d	h-u920d	same		jp-1981	jp-1981:jp-1981-1431	
 f-u66c7	h-u66c7	same		jp-1981	jp-1981:jp-1981-1432	
-f-u5167	h-u5167	same		jp-1981	jp-1981:jp-1981-1433	
-f-u5185	h-u5167	simplification		jp-1981	jp-1981:jp-1981-1433	
 f-u5357	h-u5357	same		jp-1981	jp-1981:jp-1981-1434	
 f-u8edf	h-u8edf	same		jp-1981	jp-1981:jp-1981-1435	
+f-ufa68	h-u96e3	variant		jp-1981	jp-1981:jp-1981-1436	CJK互換漢字U+FA68（正準等価U+96E3）
 f-u96e3	h-u96e3	same		jp-1981	jp-1981:jp-1981-1436	
 f-u4e8c	h-u4e8c	same		jp-1981	jp-1981:jp-1981-1437	
 f-u5c3c	h-u5c3c	same		jp-1981	jp-1981:jp-1981-1438	
@@ -15987,6 +15984,7 @@ f-u8f29	h-u8f29	same		jp-1981	jp-1981:jp-1981-1477
 f-u8ce3	h-u8ce3	same		jp-1981	jp-1981:jp-1981-1478	
 f-u58f2	h-u8ce3	simplification		jp-1981	jp-1981:jp-1981-1478	
 f-u500d	h-u500d	same		jp-1981	jp-1981:jp-1981-1479	
+f-ufa44	h-u6885	variant		jp-1981	jp-1981:jp-1981-1480	CJK互換漢字U+FA44（正準等価U+6885）
 f-u6885	h-u6885	same		jp-1981	jp-1981:jp-1981-1480	
 f-u57f9	h-u57f9	same		jp-1981	jp-1981:jp-1981-1481	
 f-u966a	h-u966a	same		jp-1981	jp-1981:jp-1981-1482	
@@ -16038,6 +16036,7 @@ f-u642c	h-u642c	same		jp-1981	jp-1981:jp-1981-1523
 f-u7169	h-u7169	same		jp-1981	jp-1981:jp-1981-1524	
 f-u9812	h-u9812	same		jp-1981	jp-1981:jp-1981-1525	
 f-u7bc4	h-u7bc4	same		jp-1981	jp-1981:jp-1981-1526	
+f-ufa59	h-u7e41	variant		jp-1981	jp-1981:jp-1981-1527	CJK互換漢字U+FA59（正準等価U+7E41）
 f-u7e41	h-u7e41	same		jp-1981	jp-1981:jp-1981-1527	
 f-u85e9	h-u85e9	same		jp-1981	jp-1981:jp-1981-1528	
 f-u665a	h-u665a	same		jp-1981	jp-1981:jp-1981-1529	
@@ -16055,6 +16054,7 @@ f-u5f7c	h-u5f7c	same		jp-1981	jp-1981:jp-1981-1538
 f-u62ab	h-u62ab	same		jp-1981	jp-1981:jp-1981-1539	
 f-u80a5	h-u80a5	same		jp-1981	jp-1981:jp-1981-1540	
 f-u975e	h-u975e	same		jp-1981	jp-1981:jp-1981-1541	
+f-ufa35	h-u5351	variant		jp-1981	jp-1981:jp-1981-1542	CJK互換漢字U+FA35（正準等価U+5351）
 f-u5351	h-u5351	same		jp-1981	jp-1981:jp-1981-1542	
 f-u98db	h-u98db	same		jp-1981	jp-1981:jp-1981-1543	
 f-u75b2	h-u75b2	same		jp-1981	jp-1981:jp-1981-1544	
@@ -16064,6 +16064,7 @@ f-u88ab	h-u88ab	same		jp-1981	jp-1981:jp-1981-1546
 f-u60b2	h-u60b2	same		jp-1981	jp-1981:jp-1981-1547	
 f-u6249	h-u6249	same		jp-1981	jp-1981:jp-1981-1548	
 f-u8cbb	h-u8cbb	same		jp-1981	jp-1981:jp-1981-1549	
+f-ufa4b	h-u7891	variant		jp-1981	jp-1981:jp-1981-1550	CJK互換漢字U+FA4B（正準等価U+7891）
 f-u7891	h-u7891	same		jp-1981	jp-1981:jp-1981-1550	
 f-u7f77	h-u7f77	same		jp-1981	jp-1981:jp-1981-1551	
 f-u907f	h-u907f	same		jp-1981	jp-1981:jp-1981-1552	
@@ -16076,8 +16077,6 @@ f-u5339	h-u5339	same		jp-1981	jp-1981:jp-1981-1558
 f-u5fc5	h-u5fc5	same		jp-1981	jp-1981:jp-1981-1559	
 f-u6ccc	h-u6ccc	same		jp-1981	jp-1981:jp-1981-1560	
 f-u7b46	h-u7b46	same		jp-1981	jp-1981:jp-1981-1561	
-f-u59ec	h-u59ec	same		jp-1981	jp-1981:jp-1981-1562	
-f-u59eb	h-u59ec	simplification		jp-1981	jp-1981:jp-1981-1562	
 f-u767e	h-u767e	same		jp-1981	jp-1981:jp-1981-1563	
 f-u6c37	h-u6c37	same		jp-1981	jp-1981:jp-1981-1564	
 f-u8868	h-u8868	same		jp-1981	jp-1981:jp-1981-1565	
@@ -16095,8 +16094,11 @@ f-u54c1	h-u54c1	same		jp-1981	jp-1981:jp-1981-1576
 f-u6ff1	h-u6ff1	same		jp-1981	jp-1981:jp-1981-1577	
 f-u6d5c	h-u6ff1	simplification		jp-1981	jp-1981:jp-1981-1577	
 f-u8ca7	h-u8ca7	same		jp-1981	jp-1981:jp-1981-1578	
+f-ufa64	h-u8cd3	variant		jp-1981	jp-1981:jp-1981-1579	CJK互換漢字U+FA64（正準等価U+8CD3）
 f-u8cd3	h-u8cd3	same		jp-1981	jp-1981:jp-1981-1579	
+f-ufa6a	h-u983b	variant		jp-1981	jp-1981:jp-1981-1580	CJK互換漢字U+FA6A（正準等価U+983B）
 f-u983b	h-u983b	same		jp-1981	jp-1981:jp-1981-1580	
+f-ufa41	h-u654f	variant		jp-1981	jp-1981:jp-1981-1581	CJK互換漢字U+FA41（正準等価U+654F）
 f-u654f	h-u654f	same		jp-1981	jp-1981:jp-1981-1581	
 f-u7501	h-u7501	same		jp-1981	jp-1981:jp-1981-1582	
 f-u74f6	h-u7501	simplification		jp-1981	jp-1981:jp-1981-1582	
@@ -16121,6 +16123,7 @@ f-u6577	h-u6577	same		jp-1981	jp-1981:jp-1981-1600
 f-u819a	h-u819a	same		jp-1981	jp-1981:jp-1981-1601	
 f-u8ce6	h-u8ce6	same		jp-1981	jp-1981:jp-1981-1602	
 f-u8b5c	h-u8b5c	same		jp-1981	jp-1981:jp-1981-1603	
+f-ufa30	h-u4fae	variant		jp-1981	jp-1981:jp-1981-1604	CJK互換漢字U+FA30（正準等価U+4FAE）
 f-u4fae	h-u4fae	same		jp-1981	jp-1981:jp-1981-1604	
 f-u6b66	h-u6b66	same		jp-1981	jp-1981:jp-1981-1605	
 f-u90e8	h-u90e8	same		jp-1981	jp-1981:jp-1981-1606	
@@ -16132,6 +16135,7 @@ f-u670d	h-u670d	same		jp-1981	jp-1981:jp-1981-1611
 f-u526f	h-u526f	same		jp-1981	jp-1981:jp-1981-1612	
 f-u5e45	h-u5e45	same		jp-1981	jp-1981:jp-1981-1613	
 f-u5fa9	h-u5fa9	same		jp-1981	jp-1981:jp-1981-1614	
+f-ufa1b	h-u798f	variant		jp-1981	jp-1981:jp-1981-1615	CJK互換漢字U+FA1B（正準等価U+798F）
 f-u798f	h-u798f	same		jp-1981	jp-1981:jp-1981-1615	
 f-u8179	h-u8179	same		jp-1981	jp-1981:jp-1981-1616	
 f-u8907	h-u8907	same		jp-1981	jp-1981:jp-1981-1617	
@@ -16162,9 +16166,8 @@ f-u4e26	h-u7add	simplification		jp-1981	jp-1981:jp-1981-1637
 f-u67c4	h-u67c4	same		jp-1981	jp-1981:jp-1981-1638	
 f-u965b	h-u965b	same		jp-1981	jp-1981:jp-1981-1639	
 f-u9589	h-u9589	same		jp-1981	jp-1981:jp-1981-1640	
+f-ufa39	h-u5840	variant		jp-1981	jp-1981:jp-1981-1641	CJK互換漢字U+FA39（正準等価U+5840）
 f-u5840	h-u5840	same		jp-1981	jp-1981:jp-1981-1641	
-f-u5e64	h-u5e64	same		jp-1981	jp-1981:jp-1981-1642	
-f-u5e63	h-u5e64	simplification		jp-1981	jp-1981:jp-1981-1642	
 f-u5f0a	h-u5f0a	same		jp-1981	jp-1981:jp-1981-1643	
 f-u7c73	h-u7c73	same		jp-1981	jp-1981:jp-1981-1644	
 f-u58c1	h-u58c1	same		jp-1981	jp-1981:jp-1981-1645	
@@ -16186,14 +16189,13 @@ f-u5f01	h-u74e3	simplification		jp-1981	jp-1981:jp-1981-1655
 f-u8faf	h-u8faf	same		jp-1981	jp-1981:jp-1981-1655	
 f-u5f01	h-u8faf	simplification		jp-1981	jp-1981:jp-1981-1655	
 f-u4fbf	h-u4fbf	same		jp-1981	jp-1981:jp-1981-1656	
+f-ufa33	h-u52c9	variant		jp-1981	jp-1981:jp-1981-1657	CJK互換漢字U+FA33（正準等価U+52C9）
 f-u52c9	h-u52c9	same		jp-1981	jp-1981:jp-1981-1657	
 f-u6b65	h-u6b65	same		jp-1981	jp-1981:jp-1981-1658	
 f-u6b69	h-u6b65	simplification		jp-1981	jp-1981:jp-1981-1658	
 f-u4fdd	h-u4fdd	same		jp-1981	jp-1981:jp-1981-1659	
 f-u6355	h-u6355	same		jp-1981	jp-1981:jp-1981-1660	
 f-u88dc	h-u88dc	same		jp-1981	jp-1981:jp-1981-1661	
-f-u8216	h-u8216	same		jp-1981	jp-1981:jp-1981-1662	
-f-u8217	h-u8216	simplification		jp-1981	jp-1981:jp-1981-1662	
 f-u6bcd	h-u6bcd	same		jp-1981	jp-1981:jp-1981-1663	
 f-u52df	h-u52df	same		jp-1981	jp-1981:jp-1981-1664	
 f-u5893	h-u5893	same		jp-1981	jp-1981:jp-1981-1665	
@@ -16251,10 +16253,9 @@ f-u6728	h-u6728	same		jp-1981	jp-1981:jp-1981-1713
 f-u6734	h-u6734	same		jp-1981	jp-1981:jp-1981-1714	
 f-u7267	h-u7267	same		jp-1981	jp-1981:jp-1981-1715	
 f-u50d5	h-u50d5	same		jp-1981	jp-1981:jp-1981-1716	
+f-ufa3a	h-u58a8	variant		jp-1981	jp-1981:jp-1981-1717	CJK互換漢字U+FA3A（正準等価U+58A8）
 f-u58a8	h-u58a8	same		jp-1981	jp-1981:jp-1981-1717	
 f-u64b2	h-u64b2	same		jp-1981	jp-1981:jp-1981-1718	
-f-u6c92	h-u6c92	same		jp-1981	jp-1981:jp-1981-1719	
-f-u6ca1	h-u6c92	simplification		jp-1981	jp-1981:jp-1981-1719	
 f-u5800	h-u5800	same		jp-1981	jp-1981:jp-1981-1720	
 f-u672c	h-u672c	same		jp-1981	jp-1981:jp-1981-1721	
 f-u5954	h-u5954	same		jp-1981	jp-1981:jp-1981-1722	
@@ -16305,6 +16306,7 @@ f-u76df	h-u76df	same		jp-1981	jp-1981:jp-1981-1762
 f-u9298	h-u9298	same		jp-1981	jp-1981:jp-1981-1763	
 f-u9cf4	h-u9cf4	same		jp-1981	jp-1981:jp-1981-1764	
 f-u6ec5	h-u6ec5	same		jp-1981	jp-1981:jp-1981-1765	
+f-ufa32	h-u514d	variant		jp-1981	jp-1981:jp-1981-1766	CJK互換漢字U+FA32（正準等価U+514D）
 f-u514d	h-u514d	same		jp-1981	jp-1981:jp-1981-1766	
 f-u9762	h-u9762	same		jp-1981	jp-1981:jp-1981-1767	
 f-u7dbf	h-u7dbf	same		jp-1981	jp-1981:jp-1981-1768	
@@ -16407,6 +16409,7 @@ f-u5375	h-u5375	same		jp-1981	jp-1981:jp-1981-1851
 f-u89bd	h-u89bd	same		jp-1981	jp-1981:jp-1981-1852	
 f-u89a7	h-u89bd	simplification		jp-1981	jp-1981:jp-1981-1852	
 f-u6feb	h-u6feb	same		jp-1981	jp-1981:jp-1981-1853	
+f-uf91d	h-u6b04	variant		jp-1981	jp-1981:jp-1981-1854	CJK互換漢字U+F91D（正準等価U+6B04）
 f-u6b04	h-u6b04	same		jp-1981	jp-1981:jp-1981-1854	
 f-u540f	h-u540f	same		jp-1981	jp-1981:jp-1981-1855	
 f-u5229	h-u5229	same		jp-1981	jp-1981:jp-1981-1856	
@@ -16426,9 +16429,11 @@ f-u7559	h-u7559	same		jp-1981	jp-1981:jp-1981-1869
 f-u9f8d	h-u9f8d	same		jp-1981	jp-1981:jp-1981-1870	
 f-u7adc	h-u9f8d	simplification		jp-1981	jp-1981:jp-1981-1870	
 f-u7c92	h-u7c92	same		jp-1981	jp-1981:jp-1981-1871	
+f-uf9dc	h-u9686	variant		jp-1981	jp-1981:jp-1981-1872	CJK互換漢字U+F9DC（正準等価U+9686）
 f-u9686	h-u9686	same		jp-1981	jp-1981:jp-1981-1872	
 f-u786b	h-u786b	same		jp-1981	jp-1981:jp-1981-1873	
 f-u65c5	h-u65c5	same		jp-1981	jp-1981:jp-1981-1874	
+f-uf936	h-u865c	variant		jp-1981	jp-1981:jp-1981-1875	CJK互換漢字U+F936（正準等価U+865C）
 f-u865c	h-u865c	same		jp-1981	jp-1981:jp-1981-1875	
 f-u616e	h-u616e	same		jp-1981	jp-1981:jp-1981-1876	
 f-u4e86	h-u4e86	same		jp-1981	jp-1981:jp-1981-1877	
@@ -16460,6 +16465,7 @@ f-u6d99	h-u6dda	simplification		jp-1981	jp-1981:jp-1981-1898
 f-u7d2f	h-u7d2f	same		jp-1981	jp-1981:jp-1981-1899	
 f-u58d8	h-u58d8	same		jp-1981	jp-1981:jp-1981-1900	
 f-u5841	h-u58d8	simplification		jp-1981	jp-1981:jp-1981-1900	
+f-uf9d0	h-u985e	variant		jp-1981	jp-1981:jp-1981-1901	CJK互換漢字U+F9D0（正準等価U+985E）
 f-u985e	h-u985e	same		jp-1981	jp-1981:jp-1981-1901	
 f-u4ee4	h-u4ee4	same		jp-1981	jp-1981:jp-1981-1902	
 f-u79ae	h-u79ae	same		jp-1981	jp-1981:jp-1981-1903	
@@ -16490,6 +16496,7 @@ f-u6200	h-u6200	same		jp-1981	jp-1981:jp-1981-1920
 f-u604b	h-u6200	simplification		jp-1981	jp-1981:jp-1981-1920	
 f-u9023	h-u9023	same		jp-1981	jp-1981:jp-1981-1921	
 f-u5ec9	h-u5ec9	same		jp-1981	jp-1981:jp-1981-1922	
+f-ufa57	h-u7df4	variant		jp-1981	jp-1981:jp-1981-1923	CJK互換漢字U+FA57（正準等価U+7DF4）
 f-u7df4	h-u7df4	same		jp-1981	jp-1981:jp-1981-1923	
 f-u934a	h-u934a	same		jp-1981	jp-1981:jp-1981-1924	
 f-u932c	h-u934a	simplification		jp-1981	jp-1981:jp-1981-1924	
@@ -16502,8 +16509,10 @@ f-u52de	h-u52de	same		jp-1981	jp-1981:jp-1981-1929
 f-u52b4	h-u52de	simplification		jp-1981	jp-1981:jp-1981-1929	
 f-u90de	h-u90de	same		jp-1981	jp-1981:jp-1981-1930	
 f-u90ce	h-u90de	simplification		jp-1981	jp-1981:jp-1981-1930	
+f-uf929	h-u6717	variant		jp-1981	jp-1981:jp-1981-1931	CJK互換漢字U+F929（正準等価U+6717）
 f-u6717	h-u6717	same		jp-1981	jp-1981:jp-1981-1931	
 f-u6d6a	h-u6d6a	same		jp-1981	jp-1981:jp-1981-1932	
+f-uf928	h-u5eca	variant		jp-1981	jp-1981:jp-1981-1933	CJK互換漢字U+F928（正準等価U+5ECA）
 f-u5eca	h-u5eca	same		jp-1981	jp-1981:jp-1981-1933	
 f-u6a13	h-u6a13	same		jp-1981	jp-1981:jp-1981-1934	
 f-u697c	h-u6a13	simplification		jp-1981	jp-1981:jp-1981-1934	

@@ -108,13 +108,22 @@ async function main() {
   const uploadRemote = process.argv.includes('--upload')
   const uploadLocal = process.argv.includes('--local')
   const outCache = arg('--out-dir')
-  const renderDpi = Number(arg('--render') ?? '0')
+  const rendering = process.argv.includes('--render')
+  const renderDpi = rendering ? Number(arg('--render')) : 0
   const concurrency = Math.max(1, Number(arg('--concurrency') ?? '4'))
 
   if (!edition || !pdf) {
     console.error(
       'Usage: bun scripts/ingest-pages.ts --edition <id> --pdf <path> [--render <dpi>] [--bilevel] [--pages 2-31,1] [--split-spreads 2-8,11-15 --rtl] [--labels l1,l2,...] (--upload | --local | --out-dir <dir>)',
     )
+    process.exit(1)
+  }
+  if (rendering && !(Number.isInteger(renderDpi) && renderDpi > 0)) {
+    console.error('--render needs a positive whole number of dots per inch.')
+    process.exit(1)
+  }
+  if (rendering && bilevel) {
+    console.error('--bilevel applies to extracted scans and cannot be combined with --render.')
     process.exit(1)
   }
   if (!uploadRemote && !uploadLocal && !outCache) {
@@ -135,7 +144,7 @@ async function main() {
 
   try {
     // A born-digital PDF has no page scans to extract, so its pages are rendered.
-    if (renderDpi > 0) {
+    if (rendering) {
       await run(['pdftoppm', '-r', String(renderDpi), '-cropbox', '-png', resolve(pdf), join(rawDir, 'p')])
     } else {
       const extractFlag = bilevel ? '-png' : '-j'
@@ -165,7 +174,7 @@ async function main() {
 
     for (const srcNum of order) {
       let srcPath = join(rawDir, rawFiles[srcNum - 1])
-      let transform = renderDpi > 0 ? `render-${renderDpi}dpi` : 'none'
+      let transform = rendering ? `render-${renderDpi}dpi` : 'none'
 
       // Fix CCITT inverted stencil polarity (white ink on black background) without thresholding
       if (bilevel) {

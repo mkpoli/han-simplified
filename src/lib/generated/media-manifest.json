@@ -3525,5 +3525,3632 @@
       1600,
       774
     ]
+  },
+  {
+    "image_key": "pages/6d3c2e27ef139d9e45681b5a1fe68e2143cf441b2d8d568dc1ebeb9643970912",
+    "edition": "jp-1981-bunka",
+    "page": 1,
+    "sha256": "d3d71eb5b083fe0a2c63da1d08c53d7b8f840ae7d615aa5675c0d6543523da33",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/1b3bb6f72928aebc6d5cf5405a62675132d87ef848e03fe12396ecc210052904",
+    "edition": "jp-1981-bunka",
+    "page": 2,
+    "sha256": "6c7aaf64c97453dfc5759d568cfabd4c8c347c02d084fbfd0613a6893debb929",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/978c912fcf83c7ce0a02358e0f809f4ac7f0182f2857c071561c050011917f65",
+    "edition": "jp-1981-bunka",
+    "page": 3,
+    "sha256": "ba19b4a33abdb979c261f6be7fed9ce719446fad13b1c263bef9c67965a4f496",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/5b6fb5ea04cb9e4ddd56631f0b32e26c0f88b597751979f2f2a92893604062d6",
+    "edition": "jp-1981-bunka",
+    "page": 4,
+    "sha256": "b828de6183e58fd8b1dc7da2c4f78ad56134500e392734e70241dbc5ef3f6b93",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/98c2b7f9def52c4391ef81b4e5c1af5a563b0bb9ab04c4235dd34c46cc3630ee",
+    "edition": "jp-1981-bunka",
+    "page": 5,
+    "sha256": "fd3dcdb0836026b2b44e0af8ccda48bf04f0d629e72d85b0f4b2ae2aa06823ca",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/8032110eef910aacb5c56f684e462fbd520575ac9b906692382142a3adbb6bc4",
+    "edition": "jp-1981-bunka",
+    "page": 6,
+    "sha256": "2c88b78e083d1acf3107cc2a88d3ca70714c130381cb96d105df2912794d6bff",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/2493478b2d01afbd7528309147b0ea97a2d5293cd1babbc2c82332922debcedf",
+    "edition": "jp-1981-bunka",
+    "page": 7,
+    "sha256": "1693431100e04b4244becbca616d3189668cff6f4b90c340c2e76930e7369949",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/eea770eae7a83881fa302539221d4088363ee9d40551d67cc4362b10c4ac21b4",
+    "edition": "jp-1981-bunka",
+    "page": 8,
+    "sha256": "1416cbe081f0da681947905ddbc7cf21c95dd2496d32482d02848cad89d5b9fc",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/6ceff7528e0a9c5fcde1a3124c1980f56bc575bf9e0228e552491c25a51e8746",
+    "edition": "jp-1981-bunka",
+    "page": 9,
+    "sha256": "e95458341b0b8c2921f71c11be7f7f112c456b6322b5e6818e96b8a836981a13",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/5f043e223c9e269d5dc9075b3f8d09303dff914dfbb3150bb168367478672cba",
+    "edition": "jp-1981-bunka",
+    "page": 10,
+    "sha256": "140a132c4c3745a4cc650cc66d1c0d3462eb7ebf1e141260df05bccb8911193e",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/ce09cb7e3777dd029826cc65243faebf716828488500e98d5ecbab794842200a",
+    "edition": "jp-1981-bunka",
+    "page": 11,
+    "sha256": "149e3041a90e35ad42fe72fe2cfe11c4df3a4f4bde5bbdf6fa11231b29cc8a64",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/5fc2202406ff82ce2b6c2ac136771635d17e09a9ece53e00a34bd99383954533",
+    "edition": "jp-1981-bunka",
+    "page": 12,
+    "sha256": "3fd5d0cbb08d1ba40e83fddeb53e2c4141a4ce9f83781c29a6ce00b3be933dee",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/3457dfde0c8f607bbf6eadabf1dde2a8dcbd8901972e6efb1490d8abb59fe25d",
+    "edition": "jp-1981-bunka",
+    "page": 13,
+    "sha256": "8970c0c9738405fb6da87cc213b60da13dac65a7bd04d1427f2f968627532fe3",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/44bbe76d19a1003fc79b22c58d3e0d495999a032751f4861c4e5dbde969a1141",
+    "edition": "jp-1981-bunka",
+    "page": 14,
+    "sha256": "c59ee6656037092a5cad2ea4765434b1304c53b5523d8626715772b7ff8714ad",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/33864475e50beebbe6d7db3eefeef32cfd5df95c0c09113010e94499cbb16c5a",
+    "edition": "jp-1981-bunka",
+    "page": 15,
+    "sha256": "edd360a6315968e4935160bbc8a99ab92d5ef3449d8e883b698d37c3da881b99",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/45432b1785a098924738714710170a2c68b2230930856ba62e6bf45ea10dee62",
+    "edition": "jp-1981-bunka",
+    "page": 16,
+    "sha256": "3f06be285a12a4161fe1b61101cb768ac7af5cf64ee7af541d2088215604dd2a",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/c4176ef36e319858172dee743a910b4cf333f5244b00100c4c6cc29670a0df87",
+    "edition": "jp-1981-bunka",
+    "page": 17,
+    "sha256": "278b961d89850874bebb2f5cc39e714d282844bcbf8f4010bd9a20722725a0c0",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/c809cdf665b151ae6ae608b709e57785a734a6a7a52de443048d2b6ad7c13695",
+    "edition": "jp-1981-bunka",
+    "page": 18,
+    "sha256": "bf562ed6fd228f261b32c0ad97a395c562f3f72401cc5821dfb7e26144b797b6",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/1289b46c00a3ea5e122caa10cf3872d662bc73274d60697cd3c5f3299c82092c",
+    "edition": "jp-1981-bunka",
+    "page": 19,
+    "sha256": "90d1cb0a65bad35b3a9e5045b394f7bf07e75badeefd1200a8f5413ac7bc7740",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f3b0edba3cb16f2f6792b13def5e04ef1cc5785431c6ea710f92859b5b7f509b",
+    "edition": "jp-1981-bunka",
+    "page": 20,
+    "sha256": "d62b42675968da3426b291e90db0fd3fc654df38d4eeea0b2d5417ed683fa1fe",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/0023f54c4f0f860effc60d6b7180cbcdb58bdfd0c0cc782a6658b2af5279140f",
+    "edition": "jp-1981-bunka",
+    "page": 21,
+    "sha256": "3b0cb769bade2842a4be3eb714dc03a8cbb138f4efa4b90f8309464598560f81",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/d43a05b2975736cfb4f8e678bdd7ce9c5950a10cd03de3ea743096b3f570a9ea",
+    "edition": "jp-1981-bunka",
+    "page": 22,
+    "sha256": "967ef7019e14d2cff904f143393fdeda61ce0442ab0f2a5436fb9255286841d0",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/80adf3dbf7f21faba0747945b31f35b83130328ec8612c3ba64f0aa0a329aadb",
+    "edition": "jp-1981-bunka",
+    "page": 23,
+    "sha256": "69836c373f03bc19c5229c7184829efc0198f009ecf2a8aeb4297ef10869ee75",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/2e5ef15dc609a39b9179293c816c76ac91aab80ac8bbe09168e146b14ba1b99b",
+    "edition": "jp-1981-bunka",
+    "page": 24,
+    "sha256": "e55ecf0387c3ffbd80c73e83f30d3a78f43da1f6bd34d9059cc84edd73689069",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/b29afe6f43abd5d2d195dee9984b230ea8c75182f3fdd1d67e1ca8e9137689ae",
+    "edition": "jp-1981-bunka",
+    "page": 25,
+    "sha256": "f84a8f9922762694a763f38d24d08a252c96eafdb44859564a68255717bc684f",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/a6afa6c824b7737426cb40769c7a2f90dd54f334982dcb723c2cc297dd8de056",
+    "edition": "jp-1981-bunka",
+    "page": 26,
+    "sha256": "b2511f60b16f91695c72b22eb5c91abe503668a41cabdc20a56701d941ea22d0",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/e7bab41e00d134f781a4491cd625c882e6fd6155ff89b6883680d781c2d0abb0",
+    "edition": "jp-1981-bunka",
+    "page": 27,
+    "sha256": "5ce41ac3b7cf6bf7c9007c2f701f3111042ecd4453b35930b85b22228b95922c",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f2c13c234bbcbd445a14e4bddbfbb0076d78b1e69045bb598f7b8e806933a07a",
+    "edition": "jp-1981-bunka",
+    "page": 28,
+    "sha256": "ab32a48485547adeecf59bcf37364c43ab81a65fc4c0952fc472de56b6b4be8b",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/24fe206bf9415e92195d5d1e981c80d89706d75f3609f9ee6281d06624448fce",
+    "edition": "jp-1981-bunka",
+    "page": 29,
+    "sha256": "ac960c99becce5875eaa476c4ca21ef0077fe9356aa2b8c75e2a6749a717f781",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f179f022411a0cb51f6fc90b6f693e147dda36fbb4a95dc58d220ae202917c16",
+    "edition": "jp-1981-bunka",
+    "page": 30,
+    "sha256": "3c34434951bc06c23fa9428a326d06d4ae5f1e7eea3c8f321ff315c25fc4b2dd",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/c2dae92e3db8dc6c35a1b1ed7c2e5873422b1ea34d32d9825a0d91381958f10f",
+    "edition": "jp-1981-bunka",
+    "page": 31,
+    "sha256": "f08cb67dc23a81206e833d399ab04c98c8ad0d9362f3b09608d66dce00cea589",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f712efbc2b333b83ecbe0133ab0f9f56a113568776c2788d63b828cec05e630f",
+    "edition": "jp-1981-bunka",
+    "page": 32,
+    "sha256": "46bb7d2c839dedeea328d7c73b040594d17576fedea39d2325bb34aecd019cab",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/3db08a000ac5bc8727f5c0b8a28d6ea4d63d0dfdfb8a3901b1e861224c083a4a",
+    "edition": "jp-1981-bunka",
+    "page": 33,
+    "sha256": "84f1bbcb001afb7ebb59f65b59b2a3489c9e206660508e0f9b86ec19fef46a62",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/b398739060324d33e37c0c9fcda7dfce8be4df7f522fb19951653aec569bb7dd",
+    "edition": "jp-1981-bunka",
+    "page": 34,
+    "sha256": "3de451147c64211d6cab7c195935078859338f7ec63766ffd1b640cd4742dcc8",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/ac37c6a755410dd0321e70552b482a37ad5eabea51a04dc170785e90cddd7610",
+    "edition": "jp-1981-bunka",
+    "page": 35,
+    "sha256": "add26895646589633ec0bc39ddc75ed32bb20f1eb43f3fdfc599df67676f1be3",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f3c1b0bfc5ca789ee0ec8b1b3484b76b8d2d7cd4c7dd680bdd009715eef96b65",
+    "edition": "jp-1981-bunka",
+    "page": 36,
+    "sha256": "d653332460d4052657f807e7d7225e171058fc2c585c98df5add4d1b7325eb15",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/2c4405677520ef0643c3abf0ee61d764ae64e4420ea2d5b33f1947413e57ff42",
+    "edition": "jp-1981-bunka",
+    "page": 37,
+    "sha256": "d49e296bddfd6108e1d03a508cc38eab961c48aa58d9411a82ff2cf9a6809283",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/ec6027dda049166aa8be069aefa7481ea806045f4a2c1876c4004a1beddb851f",
+    "edition": "jp-1981-bunka",
+    "page": 38,
+    "sha256": "07aacf2c3a1ab9bae8565137640ad5039702a11f36c7eda39e5bcbad6fd79890",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/1bcbce702956893ea8875928f2a70b5b5331dd8ff72f4e33f40df973b2609263",
+    "edition": "jp-1981-bunka",
+    "page": 39,
+    "sha256": "65f2dde03b18d25052d9afc85f4778b59fba7c7da52cb2141a9e9e2d690973d0",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/e01e0b5ce8a920ffea0e8f801e84a7753aa4b4261149f7954be7d2333f868cdc",
+    "edition": "jp-1981-bunka",
+    "page": 40,
+    "sha256": "bc19736e5c3166f34f83c54e6090deb93c2c8461c18740e766f3e1eef5954553",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f6e5df171cf0e34d78258b8b8e81e927dc534b10479421dc153372504661d2dd",
+    "edition": "jp-1981-bunka",
+    "page": 41,
+    "sha256": "c5251bb4512e01ec8c2c8072bbd8385ebe3dd6525025cd0570dd3578235811b9",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/8871e921ec3d0590f7f326043b71b7a7716f6279259c763c61156dadc7fdbbfd",
+    "edition": "jp-1981-bunka",
+    "page": 42,
+    "sha256": "f1f61f807750eec1c90eb2b9b21ae439275dec3b777ae24fa64968dd8da8c3d7",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/59168e0106cfafbaf8f333fa8c0bb14dcd4b6cd58239aefa16c528a503150b81",
+    "edition": "jp-1981-bunka",
+    "page": 43,
+    "sha256": "2a711d4159e9ffbc0a4b2637293856eeb2d28bc034b29b761ca19db895e78880",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/b5e0047a732d0a2d9419a262ca2c9e2cb473d2b6a8007eb08d2ac56e138b8587",
+    "edition": "jp-1981-bunka",
+    "page": 44,
+    "sha256": "f15a578739c4230545ab48f08b34fb103c777c7005d7958733b4a0244da6ba53",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/56ce8091bca8e86e02231a42d4a692af0d710b1d0306eec7f37837747c301b92",
+    "edition": "jp-1981-bunka",
+    "page": 45,
+    "sha256": "3eb19de417ee9b09991b17bafc165290de4a031df080966b8965c53936fe64a9",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/14e74265d8bff26d5d781809bdace0c9422ed6f9be36d02ea12d692a2f6e1e55",
+    "edition": "jp-1981-bunka",
+    "page": 46,
+    "sha256": "3b293660a1a47b1d068eb637798d0f53296e6f176fa02d703e1e7cfcbc949413",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/e6de86b3a2652a7f7d944504a3d8220267182a43787a928469ae10811f22071d",
+    "edition": "jp-1981-bunka",
+    "page": 47,
+    "sha256": "95bc1cc9e8d40c6640b2c9f3af0c036941af12bfd0e632850ccc29afe3e3c89a",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/fcd25bfa5dc8a0baea93ae0207210b3dba6005fff7388ba8a16d965cc0561cee",
+    "edition": "jp-1981-bunka",
+    "page": 48,
+    "sha256": "2e937607488006ce5ad3374e42c994ce65bb0b9d403ca4b87785a94b7c998142",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f29d9c0362a42e95432f304e668ad30f333f6a4810a48e8760e16f816eceb195",
+    "edition": "jp-1981-bunka",
+    "page": 49,
+    "sha256": "a066ad2b1446836c7a5815eb139e15316f6e852284cf982520163bc9b5275ccc",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/8b84a623f14d9c549e7f4a233cc4052f4c67f23870128582a772dec3c5ab7642",
+    "edition": "jp-1981-bunka",
+    "page": 50,
+    "sha256": "c2ed6bb890bea0dcb36bce6e4f5ee3b162127e0345b54c9efcc287645cae1dfc",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f06d698cd93c4729988e234a98ebdf01c54637724ef976f01ff74168af6a842d",
+    "edition": "jp-1981-bunka",
+    "page": 51,
+    "sha256": "73ed93952c08013d616e6a435d774da3d9b77eb493f6a4f2ba3a7a66faa6a96a",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f3f9ade5e6369f37dd265a770d6c4dcc7c4f0a35fc96d7774b173fae7c937236",
+    "edition": "jp-1981-bunka",
+    "page": 52,
+    "sha256": "4b7de78fc6d78df284880862fb914827872e88d30a9acb186d0bc2982541fb74",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/7b8984781293b17f4f8fe643adc890a932076247d0cbdd6284b7cf5d4d4dab1a",
+    "edition": "jp-1981-bunka",
+    "page": 53,
+    "sha256": "6d56cf477717a9619c9c6c233f2979f59a6f77bc78847b8650ece4764b2262d4",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/1afc7cb191befb19e0106f219456557383488dd292faf1b7ea42d2adf3e125a5",
+    "edition": "jp-1981-bunka",
+    "page": 54,
+    "sha256": "2fad232dd3695598833ea6fad75dd1cb52347d249de8a940f5fc055ae3b65b4b",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/c942c2bcf9d82b672b1281f2edb1c1c7da3351852bc8340db6945d1c12172adf",
+    "edition": "jp-1981-bunka",
+    "page": 55,
+    "sha256": "3e8950760e360657f6d3ca7601edd3126213e0b31a606e932e0fda1811f865f5",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/de1c808bcfea3b13179aaf8c0eed7bc1d5a328d921619efcd12992b345331b62",
+    "edition": "jp-1981-bunka",
+    "page": 56,
+    "sha256": "00a6459770f37ea41f5d4b0157c55c4734790e85c6f1ad1b6a79e468952fe4c9",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/1c1825d2e3f53272b2bed1fd95655bfde8392726934e746e100c1cb2c25db357",
+    "edition": "jp-1981-bunka",
+    "page": 57,
+    "sha256": "3adfed096f291025e3bd525616134152be90648f5c795c98c7b845250fd38a1d",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/3f9d5c5af65eb1b3b014a70620894fe5ed93952d9f80820cfc7a4157e27a5e5e",
+    "edition": "jp-1981-bunka",
+    "page": 58,
+    "sha256": "8a3a04bf9d25334aa550d8e3816e4c167179a32d6294376a715104c7e5b32be8",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/ca69675f3f65dd4054e6ec620dacd9f599d87e901d7364f9a208a68da1a1396c",
+    "edition": "jp-1981-bunka",
+    "page": 59,
+    "sha256": "0016ab807bc833abed6785b590bd1e39afad24b48d4b86f4abaf6094126fc348",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f8e21c31542d9b9fa1b9654caf0ef0f33885d4591634692ae83853330ada8c09",
+    "edition": "jp-1981-bunka",
+    "page": 60,
+    "sha256": "3fc01ac87da4aa557b66de1050d56f1b26037175b2423b2da9287c9c3ed679cb",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/28fbaba574e7d302b140476546e57049a2cc389e14cdd856cace31d2c8aea5c5",
+    "edition": "jp-1981-bunka",
+    "page": 61,
+    "sha256": "8ac858fd0265237dcdd9d974af707a33a8486ee86d815b5bf353977a9ca2b2a4",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/340d1223284b9d2d9c6730bcd4e3212c98ccf5b81f8e590986ecb92d1b1305a0",
+    "edition": "jp-1981-bunka",
+    "page": 62,
+    "sha256": "b9539ced5c5234d3134f019ef5434ed651ff700de7c40e2401cb33b5c260ba84",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/669715305acade7d1ae4e435e9028951cd71a97753f6bb5a4bf1020474678ff9",
+    "edition": "jp-1981-bunka",
+    "page": 63,
+    "sha256": "147a62b953433292d49384b52d5cfde8ab6027ac7e8301ee6491fbf7a51bde1d",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/27475c053c58fec4e09f53fa82c8cf2358f84533cc82ef91ddd4a2bd50b94a97",
+    "edition": "jp-1981-bunka",
+    "page": 64,
+    "sha256": "74eebd7711cb3fa289b702e23652855483788b6bf62974753e8418a054d323e9",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/9e91e872b57dd3985c6d526956a79c45c7c3f3f1721da72d3b7dd4a551794e93",
+    "edition": "jp-1981-bunka",
+    "page": 65,
+    "sha256": "e419a2fafb1ccab623c8564dc13f6ad1215d717204a3b49ee1da148600e960f3",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/9d6170686ff9e7bb14ea6d476bd954c6903c2b1dcc3ae1cb882cfb5add0b8695",
+    "edition": "jp-1981-bunka",
+    "page": 66,
+    "sha256": "894da10e5a048d49c5fd4415e3aad7caf1d8823bb4762c2f653f01014ef09509",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f746e480f0f55c93fa094a10ccb94713db9927471b73639e1cd2b37f80abbddd",
+    "edition": "jp-1981-bunka",
+    "page": 67,
+    "sha256": "7653801d1deaf320ae16139173c921bc26a8bddc94819334a11142e6fc6f7126",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/447d34de7c2e04ffe32f1e1afdf0701e7a1657228ba486f2da10d5735659324f",
+    "edition": "jp-1981-bunka",
+    "page": 68,
+    "sha256": "d2b555f26c1e63dc255c8fcf210e4fab7756946488e6a6f1dd4cc38ba71083fd",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/2040fec12d2cd84789ebf9c4808cabb615696284ba30d912b42f46c67c462247",
+    "edition": "jp-1981-bunka",
+    "page": 69,
+    "sha256": "6eee0f68fe2d7db9da5c6c5425d3133ea9f661f5f7e4a9b1ba28d0103fcdc46a",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/cad219e9692a4f05599e728d6eb8231be79f75937bfc8ed80df6892a113bbf58",
+    "edition": "jp-1981-bunka",
+    "page": 70,
+    "sha256": "a3ef502502e879dde20f2d9847806854767e014795c06664146afaeec460350f",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/ddc754183955ae5e396e131811b2b419810247184fd7434ed4a5fd77f4d82fdd",
+    "edition": "jp-1981-bunka",
+    "page": 71,
+    "sha256": "7832f32ba2592746e270d895b4007c3618f2aad213ee8fd3d4968c757f6c52f3",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/f6679319161b3796326526bc98a10a960ca76afd6e8a7bce093b215ef5892115",
+    "edition": "jp-1981-bunka",
+    "page": 72,
+    "sha256": "4439b8a91882fb6d8f8e4d2528ffc01e94ae413adf967f6f6713bd60c8246f54",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/00583e70d0db626888e927d2f8cd04570298c49db23e4e9a463e8ead6de4ba1f",
+    "edition": "jp-1981-bunka",
+    "page": 73,
+    "sha256": "e168af957e501d506ae4b35e20f04edc7032dececbcf3f055de305b43a775ee0",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/e19e7a9a607dd6bc41d9438b05711b5ebfd935c441e9ebf36eefd40fc2f54af2",
+    "edition": "jp-1981-bunka",
+    "page": 74,
+    "sha256": "5db509610214105cb3f404490681a8f41b5ca437d157e927a2b1a9d2207622e1",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/dde794a4d83d4de823df71636c7bad3658ac802eeb5bb3312b2b7aef411f3b3e",
+    "edition": "jp-1981-bunka",
+    "page": 75,
+    "sha256": "1c3e18aeae2ffaa8f93940be4f0ddff8367690d5a7777d86937b2eca35cc1b60",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/39e00c575169fa981e6eec4f7cf8c1e04bca9afdbad1259f9c29bd04eb94ef9f",
+    "edition": "jp-1981-bunka",
+    "page": 76,
+    "sha256": "77e107e6c5a1ff696109ce32672c0c20766ff90c097e8d1b27c3214384c57b12",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/1b03fed9a773b2a0ab6556c6e833bb98e24d6098f4968ddf1df87691e9f5d6d0",
+    "edition": "jp-1981-bunka",
+    "page": 77,
+    "sha256": "ef5677bbe6b239476de16d0c45da6bad5a08226b227275865b7ca397088e2f38",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/71b739e8021fb1c02515eb7b4cf771fc9df70b579d89b0867acf9c2c373c627f",
+    "edition": "jp-1981-bunka",
+    "page": 78,
+    "sha256": "fc8bb1f0731845150439d2c4f4584c3294794601a8b6104a39a77cca34c36268",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/03f0475b7fd618b188104603be025fb354fe614efffdb3f9ed9651c9dee6ac3e",
+    "edition": "jp-1981-bunka",
+    "page": 79,
+    "sha256": "a213de11ef1bd9fdf958a24535f8bed102895350600e50d6d35685bd135f6042",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/77c3d83ae5a9392ad6f668544d379a5fc496c0ee7050d2e61c1a5ab000c8674d",
+    "edition": "jp-1981-bunka",
+    "page": 80,
+    "sha256": "52d0d4bb91d776e7e08548dc402f8c3744af1fe3fe462430945607146ed3700a",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/4f26c734d1261b7aa295d99e30f9187c762a78286b2ae8f80728485368342181",
+    "edition": "jp-1981-bunka",
+    "page": 81,
+    "sha256": "b0b2a0442847804a84282431e4db97c8f8219f33ea28d3b6a70de68c0ca7347c",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/9b0623dbdb08b7d9179563b1ff909a92c0616a212d9505522f80c946700929b8",
+    "edition": "jp-1981-bunka",
+    "page": 82,
+    "sha256": "b6a620a547c63442dc03c37a096a002da4cb37511c4d8752293908a04dcc6474",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/b0e9c02dee6d164ca61b9cafebd0814e6911cdaa59083174b4f1426c53ea5130",
+    "edition": "jp-1981-bunka",
+    "page": 83,
+    "sha256": "04d2e19b80ba9c40f45e9cf21697eeb7c7d99fb6a94afe3da2fbfb8afb9e751f",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/c5157eb849441d4fda226b4f26da0cac545fd56526bfe8ffe03c8c61a1b6e32b",
+    "edition": "jp-1981-bunka",
+    "page": 84,
+    "sha256": "e78ca882b2c73a0b3c77c77cdb4baaf12ca498ae41b11f7f96566b4c3c4c4acb",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/bc785e02b872fb5707727de3eb2494747ffbe511ad2f2b98fd1e36dca60b36d5",
+    "edition": "jp-1981-bunka",
+    "page": 85,
+    "sha256": "4bad8d0fd31022e0512a757170c5a4430383f078c5fb40a5e150315552c57acc",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/44f0958752784d8504acc38870874dcf374efe681d61606c752b6071e4b38a30",
+    "edition": "jp-1981-bunka",
+    "page": 86,
+    "sha256": "a02b86329f9610d3107954f4860aaa5c6414be4333e5ce1939951fdc2c6cffc4",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/a518baba0f11fc28fefaedec82345043a983e237f5bce49ff79652a9d30498fc",
+    "edition": "jp-1981-bunka",
+    "page": 87,
+    "sha256": "7e72f8fb309fb7983e64ff5745d1cf756aea6fd2116d4d556909def486b33d34",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/44b705a32d6a2252f7f3e1d49a1d891fbf7e9b48476e469de95e06d82a140c2c",
+    "edition": "jp-1981-bunka",
+    "page": 88,
+    "sha256": "c21c1070ef6c347eba47acaed8def36f195a65f7aa2e48be542dab0e6fa621a5",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/dee6a25e22dc822fc96aedfea90226c54a717686c777441261660f8bdc72292c",
+    "edition": "jp-1981-bunka",
+    "page": 89,
+    "sha256": "ba8b7504b222f3b729ad6786bd30dc62c0d2f755a520b377bddb4abde0ad869b",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/5ae4847c9ba70e6c495e0d38317181f971028d971c6268e47bdf4166d06f0820",
+    "edition": "jp-1981-bunka",
+    "page": 90,
+    "sha256": "089d1046117ebc3fd6a573e5af2aa5cac9c11f51856e152cdb6012c6b8cb106b",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/cc25077ad723daf6b6daaaf591316f898cebf5577a8ec2f7a021bbef171ad220",
+    "edition": "jp-1981-bunka",
+    "page": 91,
+    "sha256": "57d68cc407aaf56570119751da8bb7866a8e3b1b7fe80d1d6d65b604de82f2e4",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/69b3551479f3df3c6d2a4f9b2cc0a064905300bc70bee6db976847d8c6ee3792",
+    "edition": "jp-1981-bunka",
+    "page": 92,
+    "sha256": "cf1e5f1c7107d699921699b365a7bab8bbf66e2f0cd269980e9ef188ffb2180b",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/ac8d170bf416a0584e2f17913c0c7c259f9fd869691a17e4fd49872f875dc87c",
+    "edition": "jp-1981-bunka",
+    "page": 93,
+    "sha256": "1760c4ee9c2928a42beea4bccc8a5ac0c46e832f59177b3bfe60e2fa631238de",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/935def7d9eae8565ad319cb6c2f6ce24e33587d922d40b7808aebbab778485ea",
+    "edition": "jp-1981-bunka",
+    "page": 94,
+    "sha256": "947f565842d8b7b5b17a946c8683eaedb9f1fa2e12fc66c096ce1cba139f2b6c",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/8b9768f19fd122c20bdac523d82944083566f912d0bb0f96f853af5b5d438076",
+    "edition": "jp-1981-bunka",
+    "page": 95,
+    "sha256": "5939a55a3958569688500935ffb441e43ec02ad0e4bab74bf41300d5257535f4",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/c3c21c7b4954731bdec1523324ad2aaeae042702175958751826dceaf4f3df2e",
+    "edition": "jp-1981-bunka",
+    "page": 96,
+    "sha256": "e602922f29c6bd27eead82be12eabdf3c44f634e6396f0983988cdf8c31110db",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/98d7a2e78ea28520c6c821a3a457845079a063227c5ed1ff8d54dfa23c5d89a9",
+    "edition": "jp-1981-bunka",
+    "page": 97,
+    "sha256": "9d6fa33bc80339516d6f21e09dc78e3a59d277419f88d3652c91db9a2f480da9",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/87d558c8cde744aec98bac637f0d966751886fbb14add29f5759dcd506e2ff55",
+    "edition": "jp-1981-bunka",
+    "page": 98,
+    "sha256": "5324336f23a1013635f1f876e17ba347e00cc6cd03bfe63f6ba2d44113dc297c",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/749cd58790bbf6309e6ea680e72b5157c7123126530dd65315f3e397f5ceea80",
+    "edition": "jp-1981-bunka",
+    "page": 99,
+    "sha256": "6ae34858498c4e5467bac0b5a691dad417072ee4667a22acab3d342299545bd3",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/dfc2b7924a693e0b55c3893b3acdba729636a59605bddddc31b122195a0a1317",
+    "edition": "jp-1981-bunka",
+    "page": 100,
+    "sha256": "d292dc77c6e5639a8e39fd2d2a31e0db0086bd2c715766179f516409f71f3ec5",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/a93d648a17f37821b7a84d730257c501874a74efc9f153891ff77fa2e4b73ccd",
+    "edition": "jp-1981-bunka",
+    "page": 101,
+    "sha256": "32aea04006e2685f774ac1dccee46743671c0f1ab7e007b2c0347d1a49afa9f0",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/a6c86de5b079d2b43ce257586984f52e1b8e42918362243afda9ccf50e2afe68",
+    "edition": "jp-1981-bunka",
+    "page": 102,
+    "sha256": "be9e0a1bf0defe28b88c7a513f5bd9286b0d23d06e7dbf77c005fb830b440215",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/4d94d755c0663ea23674b402e8c4c804e4926ee81e85620ee05fa7d7c66fee77",
+    "edition": "jp-1981-bunka",
+    "page": 103,
+    "sha256": "2357eb521d01d5b64839d6449a1c36b105827fe31f7ec9e05aa1f907452a0f3e",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/2b758d7d0aa3a7e7fbc4050e611edd1a22c779eb945b7061a7a67c3f75b4f6d1",
+    "edition": "jp-1981-bunka",
+    "page": 104,
+    "sha256": "3d7a7d95f7b08c396b99879b20c24073964754ec4565ad47f5a9bc17ada8ceca",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/52260960e02014360d8c904e2f1305c893239d93d9ed274a2d62b619fc5f22e8",
+    "edition": "jp-1981-bunka",
+    "page": 105,
+    "sha256": "27cd0e5997268d65947a880098b7ca2025db14a5c69d2e4e7e47bc66453714c3",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/5b6a91e3bbb8869037f21231f68431f2ea7c12db0a5abbb736447112b25ec917",
+    "edition": "jp-1981-bunka",
+    "page": 106,
+    "sha256": "b11f693182d4d88c7c1caf13b9c2370db90c9aa7d93e5d38d104799874225773",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/ad6f2915957f170fcfa6db86c87e4e5fd8ffacd5ff8548c054349b0ed1f0b147",
+    "edition": "jp-1981-bunka",
+    "page": 107,
+    "sha256": "9173a6fce80d7892b07889f4604ea6a2102196400241c47cb17906e7762bbf23",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/e9ea7099fafd1900765137665524bc441082d4b460853eec7b43340afd575d0f",
+    "edition": "jp-1981-bunka",
+    "page": 108,
+    "sha256": "982931c02c365ef5be4131eb65df4e10cb88fba65d1e43a40dfbe0dad5622709",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/80bbff8f7a8aabdaf027255ecfe5114798bd05bf359be133c5f067a86f7bee7d",
+    "edition": "jp-1981-bunka",
+    "page": 109,
+    "sha256": "9c08cfe36f9d101585d34b33012f0d56f88bdd8072d5e588cebcd6a4561abd5c",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/11dca13841738a1fda9e51c41905811a0544b427d366738d1077dc31777cb4c7",
+    "edition": "jp-1981-bunka",
+    "page": 110,
+    "sha256": "6fafa121bddc11d2ceea3d0f6eeae7e03f3c201e04bd891fee9f38247a04f8c6",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/2743946a48932c9958fa4a8c687289912b682e9c43aad6a15d57646effdc0343",
+    "edition": "jp-1981-bunka",
+    "page": 111,
+    "sha256": "f72ee61cb03fc81d8ccef07b7304b2d7abb69db751d442c30d0f7977735446cb",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/0a5ce4a84ec7bab8a7f845768b10a17e8db3ee736ede2212cdd531b6849f944f",
+    "edition": "jp-1981-bunka",
+    "page": 112,
+    "sha256": "ff7500ef4267fce690c0c5002b988d9ea3343e207395e7a43536f2f9a398490e",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/39137a8b786b21030af4ffc3fbc8d310d22939c9daec9f016fac6c7f49bee84b",
+    "edition": "jp-1981-bunka",
+    "page": 113,
+    "sha256": "82476ebee0fea9b8110d4c70cfa3d8b026f5e3598f0f5e9998ef9c87065511cd",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/5537d135ce8b4bf94c0c9ef5d31703eb80fd5807151d66bc656a21db6d7bc40d",
+    "edition": "jp-1981-bunka",
+    "page": 114,
+    "sha256": "3b9ad4a2bcf21878309eae67b6f4fb708e0609308f734297ba5b5fee1fb9b406",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/7bd05c495d479b8e0dacd73ad320feb3d6b679688e62ea07c3f3d7c1581c501b",
+    "edition": "jp-1981-bunka",
+    "page": 115,
+    "sha256": "a18b881355c4b5012238067de59e818146bdbb4c267a4a64bde3a44c14574417",
+    "width": 2481,
+    "height": 3509,
+    "widths": [
+      320,
+      1600,
+      2481
+    ]
+  },
+  {
+    "image_key": "pages/5eaeae8bc9028e3ff4292df5ea9d9d897c4fd3d90c6d3013bac974ca64dad39b",
+    "edition": "jp-2010-bunka",
+    "page": 1,
+    "sha256": "d5b43d9b5d3465ed9dab884f821f5a2b290cfa4450e6143d6ba2f1ac22678f48",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/cb1b546242a3505c3278a37fd2b29b9ac4a48b3421ec1b2d219271e049b26193",
+    "edition": "jp-2010-bunka",
+    "page": 2,
+    "sha256": "4df6512b6a85c45735f338103c200677461734648d4f45577f62b599c52a81f8",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/12bfc74211642ac4cbe2d96721d67243834967657c90d71546b484ba65c641bf",
+    "edition": "jp-2010-bunka",
+    "page": 3,
+    "sha256": "7cae4bc5fe3c158e2819921224540d5200ffa655cb4751689d35e0242b34fb3d",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/0c812bf95f95cb2b8c7dd6beb44444800afe1bd77a06a8e3c20edfd4c7dab6c2",
+    "edition": "jp-2010-bunka",
+    "page": 4,
+    "sha256": "3791e8e71bada4f13c450464ace4435140ab2045788b80be15e37fe6c38e83bb",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/46f2f12db2bcd68928b9f9f9de6ce955dac83f92e4bf7d809e1434979e5fe350",
+    "edition": "jp-2010-bunka",
+    "page": 5,
+    "sha256": "afdcf1bdf93da9af573a72ddc4b68008795a12115b849e48741b9ce98d293aee",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/56dd567c14628d9de67256d1f7a4180e6ce8b64eae1ccc14a7ad4bf5b6334d45",
+    "edition": "jp-2010-bunka",
+    "page": 6,
+    "sha256": "4bdcbe5b75d10d61822cf52773d1080e69a7386a04560aa5789ee417a0731665",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f682f7142878d58b5cb0b2f4b5188805e69cef8d7e8bfea1333781567007ff8c",
+    "edition": "jp-2010-bunka",
+    "page": 7,
+    "sha256": "cd37a5861bc94c15e7ab45bd6419dd6275d32c2a312202e80a2338cc79b4ff6e",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/a5b625732e1b9b66f483f97f257c536a73b2fbd9429c881591d9eb3c995afada",
+    "edition": "jp-2010-bunka",
+    "page": 8,
+    "sha256": "8ed37749f6ad47ea143174d38e003baf8d4c7507a0b0b35bf5e4b906782071a8",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/ecf017e20e18dc26fc44cf59b1eb2fae3298556315d9c506274c3dd40be016eb",
+    "edition": "jp-2010-bunka",
+    "page": 9,
+    "sha256": "f441fbf0ccd68806da0a4cf309454342892bfb08f4cfa2c98645a3ce8bc6629d",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/4fd29b5ed7139be85965e255443aafc832833f36e0dabfa3fbca70c1a4e9bdc8",
+    "edition": "jp-2010-bunka",
+    "page": 10,
+    "sha256": "3acb18d132c8bd312216caa6a7bfb52e821cdb3ff69876ce54091047bd440d9e",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f3b0d56935596728d18e57e052e2c680ce62ce0b2a3df29388b4a83c57b0c4a3",
+    "edition": "jp-2010-bunka",
+    "page": 11,
+    "sha256": "ca38ee8cb1c7df116181be7c41f96ceb0d5c5bcc57c95ccfd159f49b55e094d4",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/370bb3cecaca75631b0c448a930aa91e20dc35bd1da2a05540d24dc39be047b0",
+    "edition": "jp-2010-bunka",
+    "page": 12,
+    "sha256": "a3f728486984b6d2f36af7cb00bf5f534dbb5e8de7571f2a0ed20daf41256e64",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/503286beebb649dabbfa443aeb6e18c25059e42f2803af005ca63794db938c5c",
+    "edition": "jp-2010-bunka",
+    "page": 13,
+    "sha256": "22387b7c1e2a8cc90b84bcc136e134f350cf90d59700a62b33a8cbe6af4fc647",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/02c7dce49bf552804ac056e3ad9518522605c9fb8be1e287dd7b2e962a3d8de9",
+    "edition": "jp-2010-bunka",
+    "page": 14,
+    "sha256": "1cc2d73adeb169ce0d73776e9512f08dc8c20bfd3a5d0e025c34e4637bae0445",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/c93e61f8d1c43b19989561e093e4fc4d6f48bedfcace49affb50936b08cd91f8",
+    "edition": "jp-2010-bunka",
+    "page": 15,
+    "sha256": "c1101aeab91ef9e84e39acf2e495404dc542d81b580ebfa2267672e7e1d4fe04",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/2732f69b1e8bcb74c99964c6bfeefd1db0d01426cd154208e1ec932328bdda17",
+    "edition": "jp-2010-bunka",
+    "page": 16,
+    "sha256": "0ab7fce989d744cf1858d7e8b13b1444f84cee7ced0d0b9b28aa1fac0c8066b8",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/a2864e6b5aa4842b66bb004a346551411f3bc1c9f702edb0e250c9a0648f13e2",
+    "edition": "jp-2010-bunka",
+    "page": 17,
+    "sha256": "848d784ff508d6220ad453eb397ea79a349a59ee0ca02d902766ac0edd1b1d76",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f3f3751d873397831f84807d21aba06ebf7811cd6bec9590854c00ca136f28c0",
+    "edition": "jp-2010-bunka",
+    "page": 18,
+    "sha256": "f53cd747007673892d1f93483e9c6e9303c06f2652c0155a4e513034dde0f824",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/dbb006ac7055c7d922a7526318f429c506533337d97ae1a52ef9716e4dda6ab5",
+    "edition": "jp-2010-bunka",
+    "page": 19,
+    "sha256": "57ecd15f87f3efffde66866db28067c073e3e9bacc0b7014183aceb74ba62787",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/2cf1300772fe3c1921f40604da5132ed63d9c09d7579c854c19f9b0fd1f558a7",
+    "edition": "jp-2010-bunka",
+    "page": 20,
+    "sha256": "7ed8551f668d16dd94c075be85d84664712614da0f4f7d6c87a2d3916525ef7e",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/9724669b69c6f31384350d9d8131c89b62e8603072db656a834d0b943481fd89",
+    "edition": "jp-2010-bunka",
+    "page": 21,
+    "sha256": "6ab688e317486152ed313fb9eb81b74eae94f26baa3d2d0c388b930050ee631e",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/61d4b0bd8d87f9b23cb3c8e5d1c8ad8a99e3cd420180cfa59058b9a79bbaf571",
+    "edition": "jp-2010-bunka",
+    "page": 22,
+    "sha256": "e8157970eee6f8a9a0468b86ee5811b090b60e7918423ce92354b6c897307ecd",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f07028b76c68befac069252e23ec25752d8e0e9d3de844a1adde389a70ca5cc5",
+    "edition": "jp-2010-bunka",
+    "page": 23,
+    "sha256": "23b536f970581bd806b10045c48cf15f257c0427a0e61935799ce5a0e0bb54f9",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/3541cdd4bed4fdeda0a5118412401865a4f6a3d2d60ea5ae8dc7189489cfa9d1",
+    "edition": "jp-2010-bunka",
+    "page": 24,
+    "sha256": "8ed93fd02c3ebbc6122f09e5e761a91a09b5e1149d2af859599df46a1b3f8813",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f59db6475814111056c46059ced68c8f04b760ca80ea54a358d74bfcd6b47d32",
+    "edition": "jp-2010-bunka",
+    "page": 25,
+    "sha256": "f8f4e4b91bbe954ffd093b05219a3b88243dbfca139d3310566c4a39b6eed84c",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f2f3c4839ee2cd159a063b17b763f940f5d63349d8385823549319d6149614a5",
+    "edition": "jp-2010-bunka",
+    "page": 26,
+    "sha256": "2da96c0be12082f3a369251af97a92219885c3b6ee023bfdfb427b15001b13f7",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/ccb8fa13cdb5e0fec64a3f9ab21a7f7c82fb139ce6e9722d51cffb8ddd1ec6f9",
+    "edition": "jp-2010-bunka",
+    "page": 27,
+    "sha256": "970ca94fc0a828cc24d2d545da113134dccb1ce2e6042880aaa7bab293fb192e",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/2905cd0bd2dfabf6e2d2deb24d560d7f408b73bebe74220a26f15c336fbeefc1",
+    "edition": "jp-2010-bunka",
+    "page": 28,
+    "sha256": "fbae5c930335b54e68522f8441ca58d7c8f6e239e91bbf10e579963e02628866",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/4e8847ddf1840fded10c9053cdd2f95aa572a6cdee2c57873c53526049364c22",
+    "edition": "jp-2010-bunka",
+    "page": 29,
+    "sha256": "38704f49abc13c3a4e7460c1634a17bb152116a8ac7f44714a7e21967669ba9a",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/59e718c561909bf9fd0de858b24fb3e74e36973d2a4441e05640512511f93a5d",
+    "edition": "jp-2010-bunka",
+    "page": 30,
+    "sha256": "8f59a51dd2a3486c1449d033db11d438faafb95be704953d76277e570f9b9b59",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f6ce6e29619edfc40b650d56950dd316777db9ac236585792221e8f0186f5460",
+    "edition": "jp-2010-bunka",
+    "page": 31,
+    "sha256": "4ffd201aa0fa764a647988586fb49277418fa2332949c7caa8f34f494c9090e7",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/d8eae1952c1b922fd0b3b2a9a508fd01caafb0c39ff357c8f9b934b3922948cc",
+    "edition": "jp-2010-bunka",
+    "page": 32,
+    "sha256": "0380181827f1fc360322d720ed5a2aeb193fc1e2d994d0a27343663fdc31958a",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/3dcb913766a70375ddec9cc8f9cb99543cfa99f18d7e03844076c8d595949c08",
+    "edition": "jp-2010-bunka",
+    "page": 33,
+    "sha256": "b882390c1ca4261fd948e00d6e70f499d041e4208b82c7383dfd051431b85cd9",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/b7ad789d09f2618cd7fbfd6e12e81ca9c9632150f76900014be624af79781326",
+    "edition": "jp-2010-bunka",
+    "page": 34,
+    "sha256": "97be0b5f43234b63c68106e4347b3bcc788972af17ef2416c14c3919755f3ac7",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/6ee24d2e76dc414b1c5a3757d12823c2f093df723b0d28f99c664e070deb5ef9",
+    "edition": "jp-2010-bunka",
+    "page": 35,
+    "sha256": "4ce7ca0ab7fcfa26185361f28d8a1dcad33cfe568e67f12562682d4349403413",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/2104fd82b2e41f96936541680250a3279ecabb86096544a6635287e071e07f18",
+    "edition": "jp-2010-bunka",
+    "page": 36,
+    "sha256": "54ebd198f561fb636424375e1fc7230aa75957049d8ae473c18e3d933d7710b8",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/52493a319268ddde46175d625d138c614eb2497c32988c65ecf1116c6e48d6ba",
+    "edition": "jp-2010-bunka",
+    "page": 37,
+    "sha256": "4e7da2f80df4ee4fe6367e3f1290d71d4a19b82a589d2d7af997a756e87497db",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/08cbdddcfa20f24026808c4a28b20ea607f2a701e7ea572a3d4c752e5fd67550",
+    "edition": "jp-2010-bunka",
+    "page": 38,
+    "sha256": "63db762c1ae91007e9ef3d1c2b31e452c33d3becbd1296706bcba305de2da8c0",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/d5d22553839b342eca0800a4f4764583e621877b070ab9ecbacd6ba1140adb62",
+    "edition": "jp-2010-bunka",
+    "page": 39,
+    "sha256": "c58a69b68c0359c8f71de6298767667db19a57d2f4d31f5824ef8f85bab41c60",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/fdf504043134d2292ac39c88ef0fb4ff76d15e5136eeb877e5d373767754fa97",
+    "edition": "jp-2010-bunka",
+    "page": 40,
+    "sha256": "441a01338d557cdc2a1c1bf78bb0c05a1e281bee78c0d028b3e6b68c15972b02",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/bbb3d581b8fbc8e23f57553d90f40d2993140dcfb8c3d11222c9af2c43a34f5e",
+    "edition": "jp-2010-bunka",
+    "page": 41,
+    "sha256": "a5aa73e9d0559ce39d3ca483cbd4392cddc4ef2a09fea89cfd02a4e26fc00746",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/91de9bcb2bbd76b65803e966a036b4574ed593f152bd8252c5b574b1fb5825dc",
+    "edition": "jp-2010-bunka",
+    "page": 42,
+    "sha256": "4286db39611f217fdd3b87ccf3f68e0cbffeaec16d6f3a62cd048cd2289968ca",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/58b97627e489a95139239b96b3e323f952120976f8e6edad3dd6837dd76070b4",
+    "edition": "jp-2010-bunka",
+    "page": 43,
+    "sha256": "f7dbd5dc039b62b33aa465c856bb34db7531653e1aa085da51d26e2e562d1d26",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/1df3d36623c12d68543f9c8d53c1398cfff20ea7d0f32891f2e3dad2b6d26288",
+    "edition": "jp-2010-bunka",
+    "page": 44,
+    "sha256": "9dfcd7ef601140d8a3a92562c8324491bb3bfb9511ad95a0da34d1ba883b09db",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/47bab30583f84d1d2d3fa99a154d5ce2e6c78e26487713cab68207ba93f28dd8",
+    "edition": "jp-2010-bunka",
+    "page": 45,
+    "sha256": "b10b33f1b8a07a394c9ff1f73d8a11bafd36201c442863d799179b3c7e9b1f93",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/5df3181a069fe9f04e70f61f9e022fdc4c3e9d79db64c06effd7018bf6ce2fa6",
+    "edition": "jp-2010-bunka",
+    "page": 46,
+    "sha256": "618cdfcdcea7188504749cf4e7030995a64db2c30be300cc37b9d2051b83cc19",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/9d5ffc0bf67e0e02143b59925b14577bd23d272add5caf221410b07fa27875b1",
+    "edition": "jp-2010-bunka",
+    "page": 47,
+    "sha256": "ff386116766818f8914d6d8822f7d7a900cb7a0bd9d26bdbbd471f31e0932481",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/6de81d10e78b242072015101f55446ebe80b6afe6ffa339e440d8aa8a0d50698",
+    "edition": "jp-2010-bunka",
+    "page": 48,
+    "sha256": "8adbd038e2de6e652e526ca9d10ef29d20a2cf973868f0c841977334c50dcda4",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/e1c967589b1d23e6f03b783ad235bdcca279431373528d45fc36d7c8adf4e9bd",
+    "edition": "jp-2010-bunka",
+    "page": 49,
+    "sha256": "f9189b9bfe1954bf30e863be3faed2b7bb22ecfe9f322860c4f5e20e2f660702",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/a4480dab08abf9fbfb609228a4aa1be49c74113aab5b0170e9bce8a4cdc70a81",
+    "edition": "jp-2010-bunka",
+    "page": 50,
+    "sha256": "90cdb138b65c2c2e297489195659d8f1b0bbdbaa5c7c4c4d9e45f546cf8c00be",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/e985a4ddd86d4c57bf527df5074a9d00819eafb3520e1a1295050b44e4d79964",
+    "edition": "jp-2010-bunka",
+    "page": 51,
+    "sha256": "d35e7d0af9887e3cb224b804b52503b12eae068a02b2f5e0213a2c155f5bc2c3",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/c1694599b88f5603dcbf9e4ac9b906922105305ef29c41f6e2096b9a7fa5fb26",
+    "edition": "jp-2010-bunka",
+    "page": 52,
+    "sha256": "3f12ff63aed0d44787fbe443d4d7d519ea895ca24c39ecc551ddcf45a5715ab8",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f27ecd300ca2478a9d3c4822c621ef30688359fc12cd9ca601cf1ee67c444087",
+    "edition": "jp-2010-bunka",
+    "page": 53,
+    "sha256": "906758205de59c760f430d232f40c7d01b7532882074aa8e05ab5c3587a3deea",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/4d92daffee3cca39433bd06634614d3d228321068b2d1f1d904bb776639e225b",
+    "edition": "jp-2010-bunka",
+    "page": 54,
+    "sha256": "2c5f43297f11fd2f8bc8508559ad943f821a71fff6f9bc2599867a0ff84001ac",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/22dad8ba2faa408a633d6ffe35b472b3ff92334b788b3d9b73fbb013434bd2bc",
+    "edition": "jp-2010-bunka",
+    "page": 55,
+    "sha256": "b37a61062bcf107bd172f6a669613c1a634edff922ab1590174eaee198407a30",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/c9b8c5d0a3de08a3232215eae167982e574f8b7796ed653bd0014d94bd938830",
+    "edition": "jp-2010-bunka",
+    "page": 56,
+    "sha256": "ece920151358986ffa9806e22f6cf93e1387da0d19832a671950a8631aaa936e",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/914ae45e826b5730061e849213dc3e6ddbf71c0b3d9cebeaa5ae4315a633d064",
+    "edition": "jp-2010-bunka",
+    "page": 57,
+    "sha256": "f3dd49a811495ffed5c2d11f3a1146c34e8579ee4c6878483980b166f5034909",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/1feb3ff9e18404695682d2f8bf32cfe57edada056e86f89c27136b3fbc8610ec",
+    "edition": "jp-2010-bunka",
+    "page": 58,
+    "sha256": "83e1ec9cc80f578c56de39c5b06974fca697043932f56d836b1141e1f472cb3e",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/041c24a38696ea1bc76c72470f477ada2d8e8022790141cfc8b6c859a2c77814",
+    "edition": "jp-2010-bunka",
+    "page": 59,
+    "sha256": "3be751615c602468f260e5badb5a4626879b4fa1226c981d9fe9341f49fa75e0",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/663cdb040cd26e08ddba13b4c23ace1602a456cbb48505686f56f6a78082bfd8",
+    "edition": "jp-2010-bunka",
+    "page": 60,
+    "sha256": "85df7589772694676927a49e85c4da738e99c3f58587de368b4716925db51a4b",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/4faa62ad127af2bd836987b27a5db5c848f66bdd77e29d11f5757b124d4cd872",
+    "edition": "jp-2010-bunka",
+    "page": 61,
+    "sha256": "bc1b648a96b961fca9e6c36202891ce6e07b0bd9faae85e5e78da49185c80af6",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/ae55c4f4862429019b597ca345d176a4ee40d408888f97ed0082003df07fa1a6",
+    "edition": "jp-2010-bunka",
+    "page": 62,
+    "sha256": "df5839a816a1760b585db1aa0682eb28cdb19070ad5dea6fe0351dcf7b2fc364",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/84c7ea806e3e16474e395d839e7d2f51638a119259f59b6c67401ba146cd859f",
+    "edition": "jp-2010-bunka",
+    "page": 63,
+    "sha256": "5a1bf48748359af85b999e9a61bcbf91130570d7c356aeb60beb715aac820185",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f76c9e3fcc97923ed99f5227e1363775f3ba88d7f5baf15be9b967f5978f1f38",
+    "edition": "jp-2010-bunka",
+    "page": 64,
+    "sha256": "d4ff07880f393cdaaf4fc2d844557d6dc3572a738284b7c672d3ec64a547f879",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/c8a7f02263a895ca8c24311f7aee77e31b2ba77e97ec91709d5b9efaf75e6155",
+    "edition": "jp-2010-bunka",
+    "page": 65,
+    "sha256": "5e806e7570614853a313973bd22bb5d42a5afa7015de7a9b6050032a409004d5",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/99f9aa0b327bbf01e1350fc417a84f6c69844e77e0111aae9cf60dca630a5fd0",
+    "edition": "jp-2010-bunka",
+    "page": 66,
+    "sha256": "42f1431c0fa247e2bb296c7c32310d99ef677129088c9851424cd83b20abdd1b",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/a0b815f7d8c9985481174b961ad359425f215ba6e1e3f188cc720428ed71cc6b",
+    "edition": "jp-2010-bunka",
+    "page": 67,
+    "sha256": "066a12dd1ff7066fb78515e46d05003c5d2c98fa38868cd595c42afca392e9c3",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/9cc565c17261a4fc4e7330b43d5075f4e07ed74ad05218594b641021547d7d35",
+    "edition": "jp-2010-bunka",
+    "page": 68,
+    "sha256": "b1e83b31eb553570573fb9960397096cf8d461972f6ff8b482f93eaf2af2b2a7",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/feeeba07e4abbda6f9c8d042d9b10aaf7d05e13c996d0dae548c4768f8987759",
+    "edition": "jp-2010-bunka",
+    "page": 69,
+    "sha256": "f434ffb7048949dd28c51cb6829b995c7f9d134f60339255f0a5e73550647aa7",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/db75ebf420b64fe5ea9853166ecd179416d031997448b9660c8cecc228f4abe0",
+    "edition": "jp-2010-bunka",
+    "page": 70,
+    "sha256": "a6d3144f353f31971296dbd56bdcb127a4f9f2c8ef29b60d1c63d95dc725f5e4",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/d819406e77f25a3fb20543252092224e720b2a40394c0c073752262e137bd468",
+    "edition": "jp-2010-bunka",
+    "page": 71,
+    "sha256": "7064c03b20157df8712ed27d53ce1f5eacf32f00ad4d29b5d7021f6be850c908",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/67e6c10b06f3eb9ccf676beba680ca4a92044eb540d1a53765d5264de71be51b",
+    "edition": "jp-2010-bunka",
+    "page": 72,
+    "sha256": "0c68bd681c7951e48c5c7bcf5efef53b372428dd4d204cba41398e133d15b470",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/346faf6c2c27dcfd8d1fd2eb6668373035c7c24e93608aa54b22a032442502b7",
+    "edition": "jp-2010-bunka",
+    "page": 73,
+    "sha256": "ce24a7aa9fe7b4ce6e288e59e963ac0993a514045e91e3613c6098f9293e242d",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/4285c7c0eb19613f5071003145ae449e5819f4bee662fbced48bee41eed244fc",
+    "edition": "jp-2010-bunka",
+    "page": 74,
+    "sha256": "dc78bcfbe069de6f2b961d778410f6b0433a8a4ae1e2e2973afb5da82c298c4b",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/7200dfa9de0685e76b7c4f617c05ae7808a03e52c36f37bca45ed1b45bdd8eea",
+    "edition": "jp-2010-bunka",
+    "page": 75,
+    "sha256": "49bed45db1f4c5f0e8030fc3948944aacb0585bb201234dcf84417da9bd09695",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/ff59096abca64cf65b2ca5d8a12345da0c95792d38e7af21ff6020951e4ea3cb",
+    "edition": "jp-2010-bunka",
+    "page": 76,
+    "sha256": "0f993bb248d24437833e421e4c42c6810ccf3f55d3f90afa18266262f55d3e3d",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/2b7e97c681ce5647bb28977d84b92130d6ae75ea4aa0091f70a6429dff9b87ef",
+    "edition": "jp-2010-bunka",
+    "page": 77,
+    "sha256": "c5c016170641400fa0028b011553d04ba8ac3fc1a5a5b695a802efad635d1599",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/8c953acf4671a8f4a061b6583e48a936372e9f000367057b0cd9da64cb71aff2",
+    "edition": "jp-2010-bunka",
+    "page": 78,
+    "sha256": "8869339e2ed03ae4cdcdf1023864b525ba89eafcf7830fa406aed7b33c2072ac",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/50b2c4a186268ce87e70a9b7645e4c85e4d276d9fbb6b00e19840934d832e5cf",
+    "edition": "jp-2010-bunka",
+    "page": 79,
+    "sha256": "e82fbce077289d3d2a75435bcfdb409f39cf8f00393bd03a7fe91807538f8cac",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/be74de2151535f7c8f27666fffd1f4b29d42736b5ca7357432a7edcea721ec1a",
+    "edition": "jp-2010-bunka",
+    "page": 80,
+    "sha256": "92aa1dfb1e8db76e5bc2eda450e914d9f5de5275e1f80fea45d43a299ad4b3dc",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/41e16d84f0629df483e60f373df33dee25a57742ee48452a463db5e836e823ea",
+    "edition": "jp-2010-bunka",
+    "page": 81,
+    "sha256": "c70bbaf74d61867438fcdc0fb733d6a4116c8d3ea224417cc2a8bde971570dfa",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/1845c294d484e0782fee9f48a351587605f746582b11d4c554eb076a5e1cc09c",
+    "edition": "jp-2010-bunka",
+    "page": 82,
+    "sha256": "4dcaa14ac54f715ef789322361e8d7b70481bc71674acb9225b8cad973d6f690",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/01f77edec44dae7c3194d14e450be50f28857b8bab55bf1e0627a252f6e2f790",
+    "edition": "jp-2010-bunka",
+    "page": 83,
+    "sha256": "7fe3342c8f819de31b0866be59d71b96493831ef37431e82b2931bde368f24cd",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/529f8db398b7604f8b50d7939ae520414ce9b65b7fb4ed805a547b8bf4d57451",
+    "edition": "jp-2010-bunka",
+    "page": 84,
+    "sha256": "4c6e4d4a4f9b8d97c4830634417d8b54861855b3bc967f80d81dbe5124c60ef5",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/82406225b9b59cd31a03d2dedd65c905f56574bf9ff3dac04b6be59027e6f87a",
+    "edition": "jp-2010-bunka",
+    "page": 85,
+    "sha256": "c732d23b86dd356a51c3c8b96523634e2e5d2f8b961be78b5f71c5bfcafadd99",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/da86aaf2a765fae9331f3677ce6fc781ae50454d21d07f07557174b50e586036",
+    "edition": "jp-2010-bunka",
+    "page": 86,
+    "sha256": "d56eca36264ddb70c5884a26fd7c15c105208fe806bd6eefecfe879aee96f847",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f2d995e3a495c23cf67f7edb707fb366341bd3e7eed62bb4b657490f071de53d",
+    "edition": "jp-2010-bunka",
+    "page": 87,
+    "sha256": "8337373dc8d12acea1a414c353b1628c292cf858892cf49deed42e549e1a53cf",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/4d2501c47552655b045891273a4e7967d7c30dbd718ce89030de4c016d04a62a",
+    "edition": "jp-2010-bunka",
+    "page": 88,
+    "sha256": "ba18bf3a54979e4f43aaea059db3feab189a80ff7cd3c58d1eb52882d713fd3a",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/95defed75a3e400b3312be96e71dc34396b37a25deacbec217cfc6f92877cab8",
+    "edition": "jp-2010-bunka",
+    "page": 89,
+    "sha256": "a81d02afc6e27c2f02fb3c73111a1092ef5f7fe3881ebd1fc64dc6b8679d0eed",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/0ded20d8ced0d149284936cc561e413f3d30330b5b7b353799ff4ba05fc07863",
+    "edition": "jp-2010-bunka",
+    "page": 90,
+    "sha256": "bae5e3fc2a640000db6ac0f81cd51bb821b6a99abbd4804b17372b3cda0a3295",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/9ffb771c25c1c33e167226c561d25f32e0b5897ae0ba2c3c3bbfd3845a6d8ea3",
+    "edition": "jp-2010-bunka",
+    "page": 91,
+    "sha256": "fe19d5423f1012667ae892caafee807a66c1649bc3008d2f438a7bc907f7d87f",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/d0ab87c116d8748eaad72fe7e652c13ba773b2dd5e8ffe3dc5d289477843d6d8",
+    "edition": "jp-2010-bunka",
+    "page": 92,
+    "sha256": "4a2c918c0bef3aba3927b2ee7a26ce4dba8c33fd2704bc802f87b003669b4786",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/eef575e2bb1d96aad51b58a9cc9219203f6fdbd9c15082930aacbb5473752a19",
+    "edition": "jp-2010-bunka",
+    "page": 93,
+    "sha256": "dd89e57732484ddaed5bff6f45420c2fc15e262ab1a04e99bff43458c65b1a28",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/c691252998a0e4485a5ff7aa9cc296a2fa3a410854ff67e5073eca2dafe4e2a7",
+    "edition": "jp-2010-bunka",
+    "page": 94,
+    "sha256": "61edb4429afe07fc5c1daee0fefa4fc871c3f0d0898347d4631a52b771da0fb0",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/400c1965661c6ec84a11f50c501d5690ae1477fe8cf578bef3db3ea5314bd4f6",
+    "edition": "jp-2010-bunka",
+    "page": 95,
+    "sha256": "c51094b0111ee11cb4f7bcf7c1d64de0148cd5c38cea043bb7e38a7ab9d7c203",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/cf5eb514fa9d4fedcee3796830d594d0b409d7eae7d8beb06453f6b743a54ff1",
+    "edition": "jp-2010-bunka",
+    "page": 96,
+    "sha256": "6e88670e88d22054049e4282324f4b83d249ced3b847729a2153cc2b0490fe26",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/7d1bc4e23d5b4afe3eedaeed0f9c76fc2e4272a2104c0f6ffacf1ae259f535d1",
+    "edition": "jp-2010-bunka",
+    "page": 97,
+    "sha256": "68ba6003a67d9326c68c57fe9ff5a5b65f7db9db32c4c7397c81d094d4647f7c",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/417e774e9acb6dc4486f0bd3b99bf172bf15fee13c2a01a10044cd00ae051b82",
+    "edition": "jp-2010-bunka",
+    "page": 98,
+    "sha256": "4decfe6e827d3b60bc14a8f527c00c64ee8f76f18b5d37f6a767295f839eabbc",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/84c588c6b4ecd39036bc680c74249ea707617677c591120b9f6a78ab48ca3886",
+    "edition": "jp-2010-bunka",
+    "page": 99,
+    "sha256": "d5a99784a98552e6ab4691988deb83ab7fa97be5ae849671341b57ba74bc800b",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/e5e2ed9f93cb0c0f7bd2dcbcc28eddff758f574a43722286c99d69388b04106f",
+    "edition": "jp-2010-bunka",
+    "page": 100,
+    "sha256": "b996cd4dd7785eeeafeb1fbfd270b1d20422390fbdcb5e0b1e0cafbf119b5fb9",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/4b4ea75422d419bfb877619c7692c68320ea20eec05e86694c11c26f4a1f9b1e",
+    "edition": "jp-2010-bunka",
+    "page": 101,
+    "sha256": "5493aa18a724313d91fca1d65aff8fe8ae02e40a06dcff0997a2f8553bf7351d",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/140234798859c8c47dd605826e9bcf24c1098dad15d6d37f7100195f1d06b687",
+    "edition": "jp-2010-bunka",
+    "page": 102,
+    "sha256": "cd22e2123b94964270027de5704e6a91abcc1ce990e7d8cd5ba642e7625f236a",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/a1f6830e6d2816ff56a9a2d0cc9bade04f28c8e6cff733db13ede325ec40bb0b",
+    "edition": "jp-2010-bunka",
+    "page": 103,
+    "sha256": "d56ba670eb5246b445c7f407e7330e79f9dfdc9f957584422d4b5c547ec3e0fe",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/5d39567bfcfb4671b780f6ee8b0661b019d60caab64d8b586a7bdf4fe434bb4c",
+    "edition": "jp-2010-bunka",
+    "page": 104,
+    "sha256": "5d97b6e81a193f28af1fb0c5ea275adfc0802ac0e0bc1abdd9f23031ee9bd69e",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/cded1465d735ec04c8c0c29f34441795a5ce22739d469b4e055d7849db2fd938",
+    "edition": "jp-2010-bunka",
+    "page": 105,
+    "sha256": "b2a6415c11e4b73e36207cc418524a1413571a03b0bef4d3ac6c35529f9085cd",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/96a14ba5e7f5cd6c1bf22be04e26fa4868d69659f600fcf683db5046f65eb60c",
+    "edition": "jp-2010-bunka",
+    "page": 106,
+    "sha256": "f828a401e0d1fc0764f63e52895a4ac294a994e78707f5c3935367f371f2024a",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/70fa26032996fd9d7f1f30469451ad0ce0ea25edfbdf255d4b0d631ef648cada",
+    "edition": "jp-2010-bunka",
+    "page": 107,
+    "sha256": "cd7c8a05ee45f7de640da198d500e6d2748c7fb4aeb5a9aaf08466b9b929ceae",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/b21a24b6ab2e776aba419b63bf0b828a127cadb2ee8649f67f5b39d03a18899f",
+    "edition": "jp-2010-bunka",
+    "page": 108,
+    "sha256": "57e529dbdac8da50a62821ff081e81110792a46374447ff73fb3e2dfb35f6817",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/66a32aef5b8eddbd1a3897113f17fcc46d9f7d5a8cfbbb27cf369408bfe2f31d",
+    "edition": "jp-2010-bunka",
+    "page": 109,
+    "sha256": "688a9e505afb5d60b972ab487d98f7909efd711e8c998399208ebbfff99e1066",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/adfa6ef4694193471ec4a9da5f38935c3786cac81a5bf53f5dd25b26963a0bd7",
+    "edition": "jp-2010-bunka",
+    "page": 110,
+    "sha256": "8419b1678742ba3bd61b9ab556eb4fc389b776a1df34fff6fb19ff386497dee6",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/fbeca97f471c759d45a8db675e834465d57bdc1914a688363c89100a7c8adf09",
+    "edition": "jp-2010-bunka",
+    "page": 111,
+    "sha256": "e83e0889fc2e696ce07ceedf88dbe069ba09cfa3e52e79e97ae8df9df3dd6963",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/5d882b001ae59c5a5970483cd5d71e1ddab7842e35c0e3ae2620960e45a632f6",
+    "edition": "jp-2010-bunka",
+    "page": 112,
+    "sha256": "9c4dce53594837df738d10b59bc9c5ea38f585a17c8ffe517afe18b53de292bc",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/6379e4f62d1303805eb54b24e09e6026648fa8787cb428d6d101d7fc726d40f0",
+    "edition": "jp-2010-bunka",
+    "page": 113,
+    "sha256": "ed118421e4328bd9841cee0ccbe37bb539dd84ea025db21a9c43015d6424f2b0",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/96e06208f0957e8953b074e1abdc967868f59cc13cbb354ffb1ff3ad94098950",
+    "edition": "jp-2010-bunka",
+    "page": 114,
+    "sha256": "24fc62e8fcd88cce0fda1196f20ecfce9861cde18aa88066b2f7e45e5b24a552",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/08869c7b544b5aa698eac37725691f1565fbc858be45f7b95f2d790b4a82001d",
+    "edition": "jp-2010-bunka",
+    "page": 115,
+    "sha256": "359120e9fd0bc6003f2c8c163d35f95cfe727c259b6466a0551ff9fcd1a0b995",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/364d6358ef0795adef11725bfbb5581ccda8675db0193d34c1c8b4f7f6035db4",
+    "edition": "jp-2010-bunka",
+    "page": 116,
+    "sha256": "51689a1951191a4d7da3befe40fdae446f251d6dc378a38f2dd67b9328e73be0",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/e7962d0b07348c633f7c05c59d415765bd728e6941b35699669ce46ed2e6a1df",
+    "edition": "jp-2010-bunka",
+    "page": 117,
+    "sha256": "973c07e26b65b9f263b348bee0a1091221d0c28b23d79cb8c207d9ba828493c9",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/a23c40b35a4ffb26d06a00b817e98060116cfdf32eefeaa15dd4ca11815af686",
+    "edition": "jp-2010-bunka",
+    "page": 118,
+    "sha256": "31199db8e28ccf4aa9ff4dddb46f6c715be51f88c28c9abde630447f272645a6",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/a5607f4996dc3784d1adff6502fa489ca03b0f2a8417975888f3b47e5fede3ff",
+    "edition": "jp-2010-bunka",
+    "page": 119,
+    "sha256": "52dfd1337fee0c0a22dac4ce3edf5fa20181d9f90c0ea3477619e1815051e962",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/4c6e55bb830c54da0e7aa522e33524e54dd8036492dd4f14a6b661a6a48400f0",
+    "edition": "jp-2010-bunka",
+    "page": 120,
+    "sha256": "fb14423f1cb8bb18d63a374a19a8e9cf31e53f2735c80797ad7b81ae95b38e24",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/28798f76535b5cf872a2d98bef1470a72b653c0789154a16077cdfcb42195947",
+    "edition": "jp-2010-bunka",
+    "page": 121,
+    "sha256": "a6686e567c32038b184b1f1da8135b194b73b522723b8c3e9f056b0b16cf2e59",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/43f0e51c3ba36ec9431eafb489a5d2be6a8254c1d4d02de1a1e44f50855ea4a1",
+    "edition": "jp-2010-bunka",
+    "page": 122,
+    "sha256": "662ee7d3a22d3e0b26ac98bef455fbf501a3a37d51fa617a52b0d80200e58f85",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/8272a09a546ce8657995c45730c03d920834b1c74d3bdd39d640bbdbd9c9ec05",
+    "edition": "jp-2010-bunka",
+    "page": 123,
+    "sha256": "1c3c73be97616ff8adc5de66e76dd87f9fd30afb61f0a3639986abb5cbf8bd1f",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/dee1271c35167f3b3e69daa5b1d064ce8975bbd390f7b862e0569229d2362a2f",
+    "edition": "jp-2010-bunka",
+    "page": 124,
+    "sha256": "d7968309e355b6790fae65a0dd13c5388185dc402a75bc2bf91c0b47daf4710b",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/47a70b0313153387c0b61f994f4f7acda49222a59e3d9edcea85a6cbef7c2a20",
+    "edition": "jp-2010-bunka",
+    "page": 125,
+    "sha256": "66501e7da3cbb638e0108a024b5a9f57ffcf31d8aa9757e878ab54f85a77f132",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/e32eeae9166ffc78bd7bfc79d2d7ff207e6d8e70bc213638be40940c6b1ae0a3",
+    "edition": "jp-2010-bunka",
+    "page": 126,
+    "sha256": "2bfd64798507a199c89d331d24208142860ce3d82e7e93f1c46b2db5623b5199",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/03811da44e8cf7a61466499c1f2a17db85f3037196192874d850078155c63e1e",
+    "edition": "jp-2010-bunka",
+    "page": 127,
+    "sha256": "7d1639222df6aff8cd25ad7be76ff899d98c630c02d3764a370cd0c82dcb9081",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/7dc846535e65cb3f98c41148a3b84b2e2df47c4bf739329bb4a15d38b76b61fd",
+    "edition": "jp-2010-bunka",
+    "page": 128,
+    "sha256": "b91f60951263a49ad39b14ee391daf3200d7c3cf1ba390978d3eeff08e843a9b",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/205e8920da708941d665d9b6f59c5cca41c99255062eb036c44453b7e310cd6c",
+    "edition": "jp-2010-bunka",
+    "page": 129,
+    "sha256": "5f97a817811cfb2254a9316a9fd2c8099aed1c5196609f48f96469df0cc78a46",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/2eb489fef1ca8dc1996e8d1f07ebdc5f8d3324f6a8143b7518b382936ce7cff9",
+    "edition": "jp-2010-bunka",
+    "page": 130,
+    "sha256": "367a2c65fa87c901dbbb9a6dd0315036a0586234e9a1db88f663f4577dffeb02",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/eb7c812119acfbf45504287c2e421afe17c32656fd900af322efaabaed7cc110",
+    "edition": "jp-2010-bunka",
+    "page": 131,
+    "sha256": "870fc4cd24a28deced12d43ad94e474cf094df1ce8765b7249849fde7597d571",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/741b65f36035ac1a1c7f68e283fe1201fa7f3824066469b1100b3a42cc301a5a",
+    "edition": "jp-2010-bunka",
+    "page": 132,
+    "sha256": "11c5b7ac9f497905f5e31afc306dcede43e024b40c7034033ca0195b1843339d",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/11eb41727904b7f0754a86f7a4130d24407effc5139f31f9ca6a4d31f8b09761",
+    "edition": "jp-2010-bunka",
+    "page": 133,
+    "sha256": "b8015903ab288ec9aa09a3e5973e2e8114f38eafa9b14938b9ad485cd38c5143",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/065d959dd3213d720ac2fb047085102066f47ca97ac156c5a1c406a97f185443",
+    "edition": "jp-2010-bunka",
+    "page": 134,
+    "sha256": "2bed931abd00d56bdf9e4c26c698e794a80f71790642345a0a3d435037949420",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/d70214bbf43fa7a7b8488572bb3c19adf4c89a66f2692dccb6034bb5d192da41",
+    "edition": "jp-2010-bunka",
+    "page": 135,
+    "sha256": "fdf8f7027c97be3ebd0e0156b6b778e5ce2a477dea5d9a0dba0159b0bb738cb0",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/898fa49e75b7adbad883d573eeceab095d6df7bc13bd80c0aafa7e9f1c2886b5",
+    "edition": "jp-2010-bunka",
+    "page": 136,
+    "sha256": "6bd7b251993efcd004b40cd5bef5e7d0f41f85f75b9b584206800707e0766a3c",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/c6aff3b3853f9827773a938deec3b2b0cb7db1703b9e8a0c4ccbdc415c3fe6e0",
+    "edition": "jp-2010-bunka",
+    "page": 137,
+    "sha256": "a6618e306cb6953cba9d26379985f3530160a2daa9a66d946bcea6e3b143ec52",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/369fb2179d23989f5f28dd2bd274ebb393b92dec663e9bc2425a3e8835ee591a",
+    "edition": "jp-2010-bunka",
+    "page": 138,
+    "sha256": "8cfc1551c3e2e5ae098e8d2c0b814f5f165200dd8b7a28974550e89acdf3c277",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f09ea8a8a661ada6f72f515f136849c74b43c4aa8fe327ee1750e3acdff12739",
+    "edition": "jp-2010-bunka",
+    "page": 139,
+    "sha256": "60697daf84e5a82fffe63fe5d343a9796b5f07bf41ba5558fc0dea6794ccc80d",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/4be211b70cd6c7d647a75af87d1d8904eb63b8ea2ed0c61a58c1b396de492d04",
+    "edition": "jp-2010-bunka",
+    "page": 140,
+    "sha256": "77f39a74da222d0357b6165efae44abc416ab604f1526f6ac8939d19f88c43cb",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/0b5494a72af344906b3cc0d71b09ef443cff702cc3e26cebf823ca9197ce1eb6",
+    "edition": "jp-2010-bunka",
+    "page": 141,
+    "sha256": "175905be1bfe9d80007dff7d77d5934b0118c81c8a5958a1c9d8b8cf15c06e75",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/ec5ef42ae984ddff20450d5c51c74e2295a23f7f57ae9d13f02ef44f88720795",
+    "edition": "jp-2010-bunka",
+    "page": 142,
+    "sha256": "a9794df8bb4098bd6d878f2867682cb07b5d42f1b246e9cde427099eb1419375",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/532b73c9ed5e06ad2562cb43e41553e5ac8453dff4f0aef1949841722c8dff91",
+    "edition": "jp-2010-bunka",
+    "page": 143,
+    "sha256": "4e1de10f7a584fbf28f5bfcb7104e0dce8d349107fcb2ca153aaf6acc07c747f",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/1f63d97b5a6cc30f81a6ee3003caa73d0217adfc5e93a12a527b3188257d9004",
+    "edition": "jp-2010-bunka",
+    "page": 144,
+    "sha256": "417742a12ff0cd4fb340739631efec09d5524cfb3d06608f7b3ba5ebda801b95",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/3ecb66837fed56a7470d905f5e36e2349296eebdb017e655452fbf2f253738ce",
+    "edition": "jp-2010-bunka",
+    "page": 145,
+    "sha256": "6f58f5bdb51c56c17d293b79760e7a3b5b88d7ad83ba5a8d1fb3f1358a9cd46d",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/48d0cae52b4ff8fbaffe43895121e5f78800bb6e39c66a40204c471512789920",
+    "edition": "jp-2010-bunka",
+    "page": 146,
+    "sha256": "710a6af0853055aa5a003273062dce59f4909d4e5503a3a9676afab5dd673a60",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/4155c3f4f68896d4e934d2b58d9364c85eb07331c575c60d183331130363f6a6",
+    "edition": "jp-2010-bunka",
+    "page": 147,
+    "sha256": "dae1673bff958890fa6cfc5edfcbfe5d633fdb9a26db8a88dc84990aec9fe946",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/7de9ab95f255adecb0ac2c8db8e33113dd949494ddc8604dc20e29cdc8d8aeb4",
+    "edition": "jp-2010-bunka",
+    "page": 148,
+    "sha256": "33157b5f1d086c1cda08cc57cf480b1139d428f0b144a40cfd7344941074e0b2",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f91e8fdf3327d397a43895249f49d189c57021f3ea5dd4ca602895e11ef63007",
+    "edition": "jp-2010-bunka",
+    "page": 149,
+    "sha256": "032f30a39bdde730cd0c3cfe22609ca407837cef36081bebdde5430befbaa1d4",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/bc3356f00cff3542c0495468ee3c73db9b534b9928f4b629972af85a2086cad4",
+    "edition": "jp-2010-bunka",
+    "page": 150,
+    "sha256": "f5d3abc8557af76848b345c331fa4f7e5ee74c4ee05b8ea35eab620b478efb78",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/d07e707d1c876a28e065d97f3156678b04967024dd5a95f69f89532360cecbee",
+    "edition": "jp-2010-bunka",
+    "page": 151,
+    "sha256": "615cbe70f8efa6a41d59ea6ecb77f8500785b9d80e513f007f28c4d90f8c4792",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/93bed8446df02e9f6ea5a5f43aad522cb997a505fc3d16d15f43d62ed7ade4ad",
+    "edition": "jp-2010-bunka",
+    "page": 152,
+    "sha256": "6de42fdce50fca6af48614e5857b57fe762c908f6c22f210b39cb3ffa4ad54f9",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/3a7bed0f7727bdcfdffeae5661b1769c55ea8724bb242456f12d157acf1cae1a",
+    "edition": "jp-2010-bunka",
+    "page": 153,
+    "sha256": "48b4555154df22e5cb4d07c2464ae8b5949b3035e65ed505fb48b6fba5ac45b3",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/e7a7b8e32a0541daccfeec28dfca018e226dd5e0622ef5743a84677f3528d9cc",
+    "edition": "jp-2010-bunka",
+    "page": 154,
+    "sha256": "e896e95adf0d3c664738ee3ca1ec0090f2836e78efe8407539f55a55e9a74ae2",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/a6fac4e9a29e94676753d89ce9f722d34fabf7829f72edb8cb6d78053134adb4",
+    "edition": "jp-2010-bunka",
+    "page": 155,
+    "sha256": "39c31057f2e41f12b9c14ff34d84c13aeab439c47ae4eebd0e49ff19a74a17b1",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/2650e8858eb62a73532e2badcd77cf5915a4c215d49974d7cd29732effaff1b4",
+    "edition": "jp-2010-bunka",
+    "page": 156,
+    "sha256": "ea1455c07cb6a60cd54bf84444f9d74740ed8c67fe151cd7fdfa4e812ca69156",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/67cf899b3fa5324a6e5430c0fb78cd36628bda695b86c02ae7865875a509c7c5",
+    "edition": "jp-2010-bunka",
+    "page": 157,
+    "sha256": "82616158bafa051f96fb594c3f911187eace565de018bac893f90c66987b834f",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/2300d626cfc1244c1ccb4ed3bffd9eabec2143b628f0988cf1b253a7c35da4b7",
+    "edition": "jp-2010-bunka",
+    "page": 158,
+    "sha256": "8d0bd3b7e49ff70d8014f550c948591f925c55981635e0ecfd7d47433fe884c5",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/96c7a79ce60dee230bce29bf794a475f952c1fbd9da8e9de3d703d3458f73d40",
+    "edition": "jp-2010-bunka",
+    "page": 159,
+    "sha256": "d3a3130b4a3b579769bb9c410a7d1a34dbc78de47652b7c1f6d889750a130740",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/f2dac6e49d8811b9a41bc19683ad8075879b64a8fa10880962fb7b44849dde02",
+    "edition": "jp-2010-bunka",
+    "page": 160,
+    "sha256": "642a180a639bcb1b400f417dda13fbe776cd860556ad37d799098bdbc1171caa",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/c320894a0dd36e1d1c33a2d78c1545d22655a42e55e298a34ae7e5c94e1cafda",
+    "edition": "jp-2010-bunka",
+    "page": 161,
+    "sha256": "ace9635769300c5d04941319e8adb8d8348d1344b0c9780ad7d529c5ad0506fa",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/b205c29340a14fc4307bb0d027ec19e4db2096436b80a7e8f397b7a2c0c3c01d",
+    "edition": "jp-2010-bunka",
+    "page": 162,
+    "sha256": "72d1b999f03873e3b63cdd22cbe31c4ee91e1c37e5b60f20985bccad1f18e04c",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/9e7fb54cdf8d8d6a0754a991c6a6ca3585a9f9987ae4ea0939c3704a19fd677a",
+    "edition": "jp-2010-bunka",
+    "page": 163,
+    "sha256": "ceaebacbfabdab5e15cecfa639922e41eea35fc4107823ef15b4ec32ee9d2e64",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
+  },
+  {
+    "image_key": "pages/943f71e4e4bbd45c08fa14deeb549623a2b33ee41c1d3edb50c7c66b97b61d82",
+    "edition": "jp-2010-bunka",
+    "page": 164,
+    "sha256": "271a5c2f56c16b5fbea0900a0e710a582170a8749682f1db386e6ddb3b0e46cf",
+    "width": 2476,
+    "height": 3506,
+    "widths": [
+      320,
+      1600,
+      2476
+    ]
   }
 ]

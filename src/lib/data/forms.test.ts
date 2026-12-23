@@ -479,4 +479,19 @@ describe('cn-1977 dataset integrity', () => {
       entries.filter((e) => e.footnote.startsWith('許容字体')).map((e) => text.get(e.form)).join(''),
     ).toBe('餌遡遜謎餅')
   })
+
+  it('boxes every jp-1981 and jp-2010 form and base on its page', () => {
+    const { dataset } = validateDataDir(DATA_DIR)
+    const boxes = new Set(dataset.sightings.map((s) => `${s.entry}/${s.role}/${s.pos}`))
+    const entries = dataset.entries.filter((e) => ['jp-1981', 'jp-2010'].includes(e.scheme))
+    const ids = new Set(entries.map((e) => e.id))
+    expect(entries.filter((e) => !boxes.has(`${e.id}/form/1`))).toEqual([])
+    expect(
+      dataset.entry_bases.filter((b) => ids.has(b.entry) && !boxes.has(`${b.entry}/base/${b.pos}`)),
+    ).toEqual([])
+    // The five bracketed 許容字体 stand beside the main form.
+    const permitted = entries.filter((e) => boxes.has(`${e.id}/form/2`))
+    expect(permitted.every((e) => e.footnote.startsWith('許容字体'))).toBe(true)
+    expect(permitted.length).toBe(5)
+  })
 })

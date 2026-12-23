@@ -388,4 +388,52 @@ describe('cn-1977 dataset integrity', () => {
     const bundlePath = join(DATA_DIR, '../static/data/scheme-cn-1977-leitui.json')
     expect(Bun.file(bundlePath).size).toBeGreaterThan(8_000)
   })
+
+  it('validates jp-1981 full 1,945 Joyo Kanji inventory (1,850 base + 95 added, 319 simplified/variant)', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    const scheme = dataset.schemes.find((s) => s.id === 'jp-1981')
+    expect(scheme?.state).toBe('transcribed')
+    expect(scheme?.coverage).toBe('inventory')
+
+    const entries = dataset.entries.filter((e) => e.scheme === 'jp-1981')
+    expect(entries.length).toBe(1945)
+    expect(entries.filter((e) => e.section === 'joyo-1981-base').length).toBe(1850)
+    expect(entries.filter((e) => e.section === 'joyo-1981-added').length).toBe(95)
+
+    const formById = new Map(dataset.forms.map((f) => [f.id, f]))
+    const baseByEntry = new Map<string, string[]>()
+    for (const b of dataset.entry_bases) {
+      const list = baseByEntry.get(b.entry) ?? []
+      list.push(formById.get(b.form)?.codepoint ?? '')
+      baseByEntry.set(b.entry, list)
+    }
+
+    const withBases = entries.filter((e) => (baseByEntry.get(e.id)?.length ?? 0) > 0)
+    expect(withBases.length).toBe(319)
+
+    const findByBase = (cp: string) =>
+      entries.find((e) => (baseByEntry.get(e.id) ?? []).includes(cp))
+
+    expect(formById.get(findByBase('U+71C8')!.form)?.codepoint).toBe('U+706F') // 燈→灯
+    expect(formById.get(findByBase('U+9F8D')!.form)?.codepoint).toBe('U+7ADC') // 龍→竜
+    expect(formById.get(findByBase('U+7F50')!.form)?.codepoint).toBe('U+7F36') // 罐→缶
+    expect(formById.get(findByBase('U+6BBC')!.form)?.codepoint).toBe('U+6BBB') // 殼→殻
+    expect(formById.get(findByBase('U+87A2')!.form)?.codepoint).toBe('U+86CD') // 螢→蛍
+    expect(formById.get(findByBase('U+6548')!.form)?.codepoint).toBe('U+52B9') // 效→効
+    expect(formById.get(findByBase('U+6555')!.form)?.codepoint).toBe('U+52C5') // 敕→勅
+    expect(formById.get(findByBase('U+7661')!.form)?.codepoint).toBe('U+75F4') // 癡→痴
+
+    for (const cp of ['U+53D9', 'U+5968', 'U+6F5C', 'U+7E4A']) {
+      const ent = entries.find((e) => formById.get(e.form)?.codepoint === cp)!
+      expect(baseByEntry.get(ent.id)?.length).toBe(1)
+    }
+
+    const del2010 = entries.filter((e) => e.footnote.includes('2010年改定常用漢字表で削除'))
+    expect(del2010.length).toBe(5)
+
+    expect(sectionLabel('joyo-1981-base')).toContain('1,850')
+    expect(sectionLabel('joyo-1981-added')).toContain('95')
+  })
 })

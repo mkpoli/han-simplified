@@ -7711,3 +7711,247 @@ jp-1956-0193	jp-1956	compound-word	193	r236	word	f-u77e5-u6075		二字書きか�
 jp-1956-0194	jp-1956	compound-word	194	r245	word	f-u4f4e-u56de		二字書きかえ（彽→低・徊→回）	compilation	same
 jp-1956-0195	jp-1956	compound-word	195	r248	word	f-u4e01-u5be7		二字書きかえ（叮→丁・嚀→寧）	compilation	same
 jp-1956-0196	jp-1956	compound-word	196	r316	word	f-u5229-u53e3		二字書きかえ（悧→利・巧→口）	compilation	same
+jp-1983-kakucho-0001	jp-1983-kakucho	hyogai-kanyo	1	hyogai-kanyo-0001	character	f-u5516		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0002	jp-1983-kakucho	hyogai-kanyo	2	hyogai-kanyo-0002	character	f-u9834		表外漢字字体表（2000）簡易慣用字体	compilation	
+jp-1983-kakucho-0003	jp-1983-kakucho	hyogai-kanyo	3	hyogai-kanyo-0003	character	f-u9d0e		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0004	jp-1983-kakucho	hyogai-kanyo	4	hyogai-kanyo-0004	character	f-u64b9		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0005	jp-1983-kakucho	hyogai-kanyo	5	hyogai-kanyo-0005	character	f-u9eb9		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0006	jp-1983-kakucho	hyogai-kanyo	6	hyogai-kanyo-0006	character	f-u9e78		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0007	jp-1983-kakucho	hyogai-kanyo	7	hyogai-kanyo-0007	character	f-u565b		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0008	jp-1983-kakucho	hyogai-kanyo	8	hyogai-kanyo-0008	character	f-u7e4d		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0009	jp-1983-kakucho	hyogai-kanyo	9	hyogai-kanyo-0009	character	f-u848b		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0010	jp-1983-kakucho	hyogai-kanyo	10	hyogai-kanyo-0010	character	f-u91a4		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0011	jp-1983-kakucho	hyogai-kanyo	11	hyogai-kanyo-0011	character	f-u66fd		表外漢字字体表（2000）簡易慣用字体（2010年常用漢字表採用）	compilation	
+jp-1983-kakucho-0012	jp-1983-kakucho	hyogai-kanyo	12	hyogai-kanyo-0012	character	f-u63bb		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0013	jp-1983-kakucho	hyogai-kanyo	13	hyogai-kanyo-0013	character	f-u75e9		表外漢字字体表（2000）簡易慣用字体（2010年常用漢字表採用）	compilation	
+jp-1983-kakucho-0014	jp-1983-kakucho	hyogai-kanyo	14	hyogai-kanyo-0014	character	f-u7977		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0015	jp-1983-kakucho	hyogai-kanyo	15	hyogai-kanyo-0015	character	f-u5c4f		表外漢字字体表（2000）簡易慣用字体	compilation	
+jp-1983-kakucho-0016	jp-1983-kakucho	hyogai-kanyo	16	hyogai-kanyo-0016	character	f-u5e76		表外漢字字体表（2000）簡易慣用字体	compilation	
+jp-1983-kakucho-0017	jp-1983-kakucho	hyogai-kanyo	17	hyogai-kanyo-0017	character	f-u685d		表外漢字字体表（2000）簡易慣用字体（慣用異体字）	compilation	
+jp-1983-kakucho-0018	jp-1983-kakucho	hyogai-kanyo	18	hyogai-kanyo-0018	character	f-u9eba		表外漢字字体表（2000）簡易慣用字体（2010年常用漢字表採用）	compilation	
+jp-1983-kakucho-0019	jp-1983-kakucho	hyogai-kanyo	19	hyogai-kanyo-0019	character	f-u6caa		表外漢字字体表（2000）簡易慣用字体	compilation	
+jp-1983-kakucho-0020	jp-1983-kakucho	hyogai-kanyo	20	hyogai-kanyo-0020	character	f-u82a6		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0021	jp-1983-kakucho	hyogai-kanyo	21	hyogai-kanyo-0021	character	f-u874b		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0022	jp-1983-kakucho	hyogai-kanyo	22	hyogai-kanyo-0022	character	f-u5f2f		表外漢字字体表（2000）簡易慣用字体；JIS C 6226-1983	compilation	
+jp-1983-kakucho-0023	jp-1983-kakucho	jis-asahi	23	jis-asahi-0023	character	f-u226a9			compilation	
+jp-1983-kakucho-0024	jp-1983-kakucho	jis-asahi	24	jis-asahi-0024	character	f-u237ff			compilation	
+jp-1983-kakucho-0025	jp-1983-kakucho	jis-asahi	25	jis-asahi-0025	character	f-u27f73			compilation	
+jp-1983-kakucho-0026	jp-1983-kakucho	jis-asahi	26	jis-asahi-0026	character	f-u28e1f			compilation	
+jp-1983-kakucho-0027	jp-1983-kakucho	jis-asahi	27	jis-asahi-0027	character	f-u4fa0		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0028	jp-1983-kakucho	jis-asahi	28	jis-asahi-0028	character	f-u5036			compilation	
+jp-1983-kakucho-0029	jp-1983-kakucho	jis-asahi	29	jis-asahi-0029	character	f-u4f1c		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0030	jp-1983-kakucho	jis-asahi	30	jis-asahi-0030	character	f-u20213			compilation	
+jp-1983-kakucho-0031	jp-1983-kakucho	jis-asahi	31	jis-asahi-0031	character	f-u50e3		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0032	jp-1983-kakucho	jis-asahi	32	jis-asahi-0032	character	f-u346a			compilation	
+jp-1983-kakucho-0033	jp-1983-kakucho	jis-asahi	33	jis-asahi-0033	character	f-u4fad		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0034	jp-1983-kakucho	jis-asahi	34	jis-asahi-0034	character	f-u2044a			compilation	
+jp-1983-kakucho-0035	jp-1983-kakucho	jis-asahi	35	jis-asahi-0035	character	f-u5265			compilation	
+jp-1983-kakucho-0036	jp-1983-kakucho	jis-asahi	36	jis-asahi-0036	character	f-u5451			compilation	
+jp-1983-kakucho-0037	jp-1983-kakucho	jis-asahi	37	jis-asahi-0037	character	f-u5455			compilation	
+jp-1983-kakucho-0038	jp-1983-kakucho	jis-asahi	38	jis-asahi-0038	character	f-u5618			compilation	
+jp-1983-kakucho-0039	jp-1983-kakucho	jis-asahi	39	jis-asahi-0039	character	f-u20c9d			compilation	
+jp-1983-kakucho-0040	jp-1983-kakucho	jis-asahi	40	jis-asahi-0040	character	f-u2b75a			compilation	
+jp-1983-kakucho-0041	jp-1983-kakucho	jis-asahi	41	jis-asahi-0041	character	f-u2b75c			compilation	
+jp-1983-kakucho-0042	jp-1983-kakucho	jis-asahi	42	jis-asahi-0042	character	f-u56a2		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0043	jp-1983-kakucho	jis-asahi	43	jis-asahi-0043	character	f-u5c2d		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0044	jp-1983-kakucho	jis-asahi	44	jis-asahi-0044	character	f-u586b		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0045	jp-1983-kakucho	jis-asahi	45	jis-asahi-0045	character	f-u212e4			compilation	
+jp-1983-kakucho-0046	jp-1983-kakucho	jis-asahi	46	jis-asahi-0046	character	f-u21274			compilation	
+jp-1983-kakucho-0047	jp-1983-kakucho	jis-asahi	47	jis-asahi-0047	character	f-u58f7		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0048	jp-1983-kakucho	jis-asahi	48	jis-asahi-0048	character	f-u598d			compilation	
+jp-1983-kakucho-0049	jp-1983-kakucho	jis-asahi	49	jis-asahi-0049	character	f-u5c61		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0050	jp-1983-kakucho	jis-asahi	50	jis-asahi-0050	character	f-u21e33			compilation	
+jp-1983-kakucho-0051	jp-1983-kakucho	jis-asahi	51	jis-asahi-0051	character	f-u21d78			compilation	
+jp-1983-kakucho-0052	jp-1983-kakucho	jis-asahi	52	jis-asahi-0052	character	f-u21e34			compilation	
+jp-1983-kakucho-0053	jp-1983-kakucho	jis-asahi	53	jis-asahi-0053	character	f-u5dcc		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0054	jp-1983-kakucho	jis-asahi	54	jis-asahi-0054	character	f-u9f21			compilation	
+jp-1983-kakucho-0055	jp-1983-kakucho	jis-asahi	55	jis-asahi-0055	character	f-u9fee			compilation	
+jp-1983-kakucho-0056	jp-1983-kakucho	jis-asahi	56	jis-asahi-0056	character	f-u5ff0		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0057	jp-1983-kakucho	jis-asahi	57	jis-asahi-0057	character	f-u225dc			compilation	
+jp-1983-kakucho-0058	jp-1983-kakucho	jis-asahi	58	jis-asahi-0058	character	f-u2285b			compilation	
+jp-1983-kakucho-0059	jp-1983-kakucho	jis-asahi	59	jis-asahi-0059	character	f-u22ade			compilation	
+jp-1983-kakucho-0060	jp-1983-kakucho	jis-asahi	60	jis-asahi-0060	character	f-u63b4		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0061	jp-1983-kakucho	jis-asahi	61	jis-asahi-0061	character	f-u22b50			compilation	
+jp-1983-kakucho-0062	jp-1983-kakucho	jis-asahi	62	jis-asahi-0062	character	f-u2b77c			compilation	
+jp-1983-kakucho-0063	jp-1983-kakucho	jis-asahi	63	jis-asahi-0063	character	f-u22ba6			compilation	
+jp-1983-kakucho-0064	jp-1983-kakucho	jis-asahi	64	jis-asahi-0064	character	f-u62ac		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0065	jp-1983-kakucho	jis-asahi	65	jis-asahi-0065	character	f-u22b4f			compilation	
+jp-1983-kakucho-0066	jp-1983-kakucho	jis-asahi	66	jis-asahi-0066	character	f-u22ca3			compilation	
+jp-1983-kakucho-0067	jp-1983-kakucho	jis-asahi	67	jis-asahi-0067	character	f-u6505		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0068	jp-1983-kakucho	jis-asahi	68	jis-asahi-0068	character	f-u663f		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0069	jp-1983-kakucho	jis-asahi	69	jis-asahi-0069	character	f-u2ac68			compilation	
+jp-1983-kakucho-0070	jp-1983-kakucho	jis-asahi	70	jis-asahi-0070	character	f-u2c0b2			compilation	
+jp-1983-kakucho-0071	jp-1983-kakucho	jis-asahi	71	jis-asahi-0071	character	f-u69d9		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0072	jp-1983-kakucho	jis-asahi	72	jis-asahi-0072	character	f-u6922			compilation	
+jp-1983-kakucho-0073	jp-1983-kakucho	jis-asahi	73	jis-asahi-0073	character	f-u2b78b			compilation	
+jp-1983-kakucho-0074	jp-1983-kakucho	jis-asahi	74	jis-asahi-0074	character	f-u234e4			compilation	
+jp-1983-kakucho-0075	jp-1983-kakucho	jis-asahi	75	jis-asahi-0075	character	f-u6863			compilation	
+jp-1983-kakucho-0076	jp-1983-kakucho	jis-asahi	76	jis-asahi-0076	character	f-u6867		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0077	jp-1983-kakucho	jis-asahi	77	jis-asahi-0077	character	f-u68bc		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0078	jp-1983-kakucho	jis-asahi	78	jis-asahi-0078	character	f-u6aaa		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0079	jp-1983-kakucho	jis-asahi	79	jis-asahi-0079	character	f-u69de			compilation	
+jp-1983-kakucho-0080	jp-1983-kakucho	jis-asahi	80	jis-asahi-0080	character	f-ufa14		JIS X 0213／朝日文字（U+FA14は互換領域内の統合漢字）	compilation	
+jp-1983-kakucho-0081	jp-1983-kakucho	jis-asahi	81	jis-asahi-0081	character	f-u23824			compilation	
+jp-1983-kakucho-0082	jp-1983-kakucho	jis-asahi	82	jis-asahi-0082	character	f-u2b794			compilation	
+jp-1983-kakucho-0083	jp-1983-kakucho	jis-asahi	83	jis-asahi-0083	character	f-u23cbe			compilation	
+jp-1983-kakucho-0084	jp-1983-kakucho	jis-asahi	84	jis-asahi-0084	character	f-u6e0a		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0085	jp-1983-kakucho	jis-asahi	85	jis-asahi-0085	character	f-u3d1e			compilation	
+jp-1983-kakucho-0086	jp-1983-kakucho	jis-asahi	86	jis-asahi-0086	character	f-u6e8c		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0087	jp-1983-kakucho	jis-asahi	87	jis-asahi-0087	character	f-u6d9b		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0088	jp-1983-kakucho	jis-asahi	88	jis-asahi-0088	character	f-u6d9c		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0089	jp-1983-kakucho	jis-asahi	89	jis-asahi-0089	character	f-u6f45		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0090	jp-1983-kakucho	jis-asahi	90	jis-asahi-0090	character	f-u7114		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0091	jp-1983-kakucho	jis-asahi	91	jis-asahi-0091	character	f-u2dd11			compilation	
+jp-1983-kakucho-0092	jp-1983-kakucho	jis-asahi	92	jis-asahi-0092	character	f-u3dd4			compilation	
+jp-1983-kakucho-0093	jp-1983-kakucho	jis-asahi	93	jis-asahi-0093	character	f-u3e3f			compilation	
+jp-1983-kakucho-0094	jp-1983-kakucho	jis-asahi	94	jis-asahi-0094	character	f-u7476		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0095	jp-1983-kakucho	jis-asahi	95	jis-asahi-0095	character	f-u73f1		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0096	jp-1983-kakucho	jis-asahi	96	jis-asahi-0096	character	f-u7574		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0097	jp-1983-kakucho	jis-asahi	97	jis-asahi-0097	character	f-u2b7ac			compilation	
+jp-1983-kakucho-0098	jp-1983-kakucho	jis-asahi	98	jis-asahi-0098	character	f-u251a9			compilation	
+jp-1983-kakucho-0099	jp-1983-kakucho	jis-asahi	99	jis-asahi-0099	character	f-u2521e			compilation	
+jp-1983-kakucho-0100	jp-1983-kakucho	jis-asahi	100	jis-asahi-0100	character	f-u251e5			compilation	
+jp-1983-kakucho-0101	jp-1983-kakucho	jis-asahi	101	jis-asahi-0101	character	f-u2548e			compilation	
+jp-1983-kakucho-0102	jp-1983-kakucho	jis-asahi	102	jis-asahi-0102	character	f-u2542e			compilation	
+jp-1983-kakucho-0103	jp-1983-kakucho	jis-asahi	103	jis-asahi-0103	character	f-u783f		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0104	jp-1983-kakucho	jis-asahi	104	jis-asahi-0104	character	f-u783a		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0105	jp-1983-kakucho	jis-asahi	105	jis-asahi-0105	character	f-u9fc6			compilation	
+jp-1983-kakucho-0106	jp-1983-kakucho	jis-asahi	106	jis-asahi-0106	character	f-u7962		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0107	jp-1983-kakucho	jis-asahi	107	jis-asahi-0107	character	f-u7ac3		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0108	jp-1983-kakucho	jis-asahi	108	jis-asahi-0108	character	f-u41f3			compilation	
+jp-1983-kakucho-0109	jp-1983-kakucho	jis-asahi	109	jis-asahi-0109	character	f-u7b5d		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0110	jp-1983-kakucho	jis-asahi	110	jis-asahi-0110	character	f-u7baa			compilation	
+jp-1983-kakucho-0111	jp-1983-kakucho	jis-asahi	111	jis-asahi-0111	character	f-u25ae3			compilation	
+jp-1983-kakucho-0112	jp-1983-kakucho	jis-asahi	112	jis-asahi-0112	character	f-u4264			compilation	
+jp-1983-kakucho-0113	jp-1983-kakucho	jis-asahi	113	jis-asahi-0113	character	f-u7bed		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0114	jp-1983-kakucho	jis-asahi	114	jis-asahi-0114	character	f-u2b0f0			compilation	
+jp-1983-kakucho-0115	jp-1983-kakucho	jis-asahi	115	jis-asahi-0115	character	f-u7e4b		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0116	jp-1983-kakucho	jis-asahi	116	jis-asahi-0116	character	f-u7dd5		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0117	jp-1983-kakucho	jis-asahi	117	jis-asahi-0117	character	f-u7d4b			compilation	
+jp-1983-kakucho-0118	jp-1983-kakucho	jis-asahi	118	jis-asahi-0118	character	f-u42c6			compilation	
+jp-1983-kakucho-0119	jp-1983-kakucho	jis-asahi	119	jis-asahi-0119	character	f-u42dd			compilation	
+jp-1983-kakucho-0120	jp-1983-kakucho	jis-asahi	120	jis-asahi-0120	character	f-u7fc6		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0121	jp-1983-kakucho	jis-asahi	121	jis-asahi-0121	character	f-u43ee			compilation	
+jp-1983-kakucho-0122	jp-1983-kakucho	jis-asahi	122	jis-asahi-0122	character	f-u2667e			compilation	
+jp-1983-kakucho-0123	jp-1983-kakucho	jis-asahi	123	jis-asahi-0123	character	f-u2671d			compilation	
+jp-1983-kakucho-0124	jp-1983-kakucho	jis-asahi	124	jis-asahi-0124	character	f-u2b787			compilation	
+jp-1983-kakucho-0125	jp-1983-kakucho	jis-asahi	125	jis-asahi-0125	character	f-u3aea			compilation	
+jp-1983-kakucho-0126	jp-1983-kakucho	jis-asahi	126	jis-asahi-0126	character	f-u822e		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0127	jp-1983-kakucho	jis-asahi	127	jis-asahi-0127	character	f-u83b1		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0128	jp-1983-kakucho	jis-asahi	128	jis-asahi-0128	character	f-u4525			compilation	
+jp-1983-kakucho-0129	jp-1983-kakucho	jis-asahi	129	jis-asahi-0129	character	f-u85ae		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0130	jp-1983-kakucho	jis-asahi	130	jis-asahi-0130	character	f-u854a		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0131	jp-1983-kakucho	jis-asahi	131	jis-asahi-0131	character	f-u27221			compilation	
+jp-1983-kakucho-0132	jp-1983-kakucho	jis-asahi	132	jis-asahi-0132	character	f-u8749			compilation	
+jp-1983-kakucho-0133	jp-1983-kakucho	jis-asahi	133	jis-asahi-0133	character	f-u877f		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0134	jp-1983-kakucho	jis-asahi	134	jis-asahi-0134	character	f-u86ce		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0135	jp-1983-kakucho	jis-asahi	135	jis-asahi-0135	character	f-u342e			compilation	
+jp-1983-kakucho-0136	jp-1983-kakucho	jis-asahi	136	jis-asahi-0136	character	f-u891d		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0137	jp-1983-kakucho	jis-asahi	137	jis-asahi-0137	character	f-u2770e			compilation	
+jp-1983-kakucho-0138	jp-1983-kakucho	jis-asahi	138	jis-asahi-0138	character	f-u8acc		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0139	jp-1983-kakucho	jis-asahi	139	jis-asahi-0139	character	f-u27985			compilation	
+jp-1983-kakucho-0140	jp-1983-kakucho	jis-asahi	140	jis-asahi-0140	character	f-u8b5b		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0141	jp-1983-kakucho	jis-asahi	141	jis-asahi-0141	character	f-u27bbe			compilation	
+jp-1983-kakucho-0142	jp-1983-kakucho	jis-asahi	142	jis-asahi-0142	character	f-u27bc7			compilation	
+jp-1983-kakucho-0143	jp-1983-kakucho	jis-asahi	143	jis-asahi-0143	character	f-u8cce		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0144	jp-1983-kakucho	jis-asahi	144	jis-asahi-0144	character	f-u280bb			compilation	
+jp-1983-kakucho-0145	jp-1983-kakucho	jis-asahi	145	jis-asahi-0145	character	f-u2808b			compilation	
+jp-1983-kakucho-0146	jp-1983-kakucho	jis-asahi	146	jis-asahi-0146	character	f-u8eaf		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0147	jp-1983-kakucho	jis-asahi	147	jis-asahi-0147	character	f-u8f0c		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0148	jp-1983-kakucho	jis-asahi	148	jis-asahi-0148	character	f-u8ee3		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0149	jp-1983-kakucho	jis-asahi	149	jis-asahi-0149	character	f-u484e			compilation	
+jp-1983-kakucho-0150	jp-1983-kakucho	jis-asahi	150	jis-asahi-0150	character	f-u9065		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0151	jp-1983-kakucho	jis-asahi	151	jis-asahi-0151	character	f-u8fe9		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0152	jp-1983-kakucho	jis-asahi	152	jis-asahi-0152	character	f-u9197		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0153	jp-1983-kakucho	jis-asahi	153	jis-asahi-0153	character	f-u28987			compilation	
+jp-1983-kakucho-0154	jp-1983-kakucho	jis-asahi	154	jis-asahi-0154	character	f-u28a99			compilation	
+jp-1983-kakucho-0155	jp-1983-kakucho	jis-asahi	155	jis-asahi-0155	character	f-u28acd			compilation	
+jp-1983-kakucho-0156	jp-1983-kakucho	jis-asahi	156	jis-asahi-0156	character	f-u922c		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0157	jp-1983-kakucho	jis-asahi	157	jis-asahi-0157	character	f-u2b7f0			compilation	
+jp-1983-kakucho-0158	jp-1983-kakucho	jis-asahi	158	jis-asahi-0158	character	f-u9229		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0159	jp-1983-kakucho	jis-asahi	159	jis-asahi-0159	character	f-u28add			compilation	
+jp-1983-kakucho-0160	jp-1983-kakucho	jis-asahi	160	jis-asahi-0160	character	f-u945a		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0161	jp-1983-kakucho	jis-asahi	161	jis-asahi-0161	character	f-u2b545			compilation	
+jp-1983-kakucho-0162	jp-1983-kakucho	jis-asahi	162	jis-asahi-0162	character	f-u9666		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0163	jp-1983-kakucho	jis-asahi	163	jis-asahi-0163	character	f-u28eeb			compilation	
+jp-1983-kakucho-0164	jp-1983-kakucho	jis-asahi	164	jis-asahi-0164	character	f-u28ff8			compilation	
+jp-1983-kakucho-0165	jp-1983-kakucho	jis-asahi	165	jis-asahi-0165	character	f-u976d		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0166	jp-1983-kakucho	jis-asahi	166	jis-asahi-0166	character	f-u982c		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0167	jp-1983-kakucho	jis-asahi	167	jis-asahi-0167	character	f-u981a		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0168	jp-1983-kakucho	jis-asahi	168	jis-asahi-0168	character	f-u985b		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0169	jp-1983-kakucho	jis-asahi	169	jis-asahi-0169	character	f-u4b3b			compilation	
+jp-1983-kakucho-0170	jp-1983-kakucho	jis-asahi	170	jis-asahi-0170	character	f-u29719			compilation	
+jp-1983-kakucho-0171	jp-1983-kakucho	jis-asahi	171	jis-asahi-0171	character	f-u9a28			compilation	
+jp-1983-kakucho-0172	jp-1983-kakucho	jis-asahi	172	jis-asahi-0172	character	f-u299aa			compilation	
+jp-1983-kakucho-0173	jp-1983-kakucho	jis-asahi	173	jis-asahi-0173	character	f-u4c17			compilation	
+jp-1983-kakucho-0174	jp-1983-kakucho	jis-asahi	174	jis-asahi-0174	character	f-u9bf5		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0175	jp-1983-kakucho	jis-asahi	175	jis-asahi-0175	character	f-u9d2c		JIS C 6226-1983；「鷽」にも類推適用され得るが、一般には「鶯」の拡張新字体として用いられる	compilation	
+jp-1983-kakucho-0176	jp-1983-kakucho	jis-asahi	176	jis-asahi-0176	character	f-u9eb8		JIS C 6226-1983／JIS X 0212対照	compilation	
+jp-1983-kakucho-0177	jp-1983-kakucho	jis-asahi	177	jis-asahi-0177	character	f-u9f21		朝日文字（朝日新聞『統一基準漢字書体帳』）	compilation	
+jp-1983-kakucho-0178	jp-1983-kakucho	jis-asahi	178	jis-asahi-0178	character	f-u2a5f1			compilation	
+jp-1983-kakucho-0179	jp-1983-kakucho	jis-asahi	179	jis-asahi-0179	character	f-u2b81a			compilation	
+jp-1983-kakucho-0180	jp-1983-kakucho	jis-asahi	180	jis-asahi-0180	character	f-u2a602			compilation	
+jp-1983-kakucho-0181	jp-1983-kakucho	jis-asahi	181	jis-asahi-0181	character	f-u2a61a			compilation	
+jp-1983-kakucho-0182	jp-1983-kakucho	jis-asahi	182	jis-asahi-0182	character	f-u20c45			compilation	
+jp-1983-kakucho-0183	jp-1983-kakucho	jis-asahi	183	jis-asahi-0183	character	f-u212d7			compilation	
+jp-1983-kakucho-0184	jp-1983-kakucho	jis-asahi	184	jis-asahi-0184	character	f-u25e65			compilation	
+jp-1983-kakucho-0185	jp-1983-kakucho	jis-asahi	185	jis-asahi-0185	character	f-u2c5d4			compilation	
+jp-1983-kakucho-0186	jp-1983-kakucho	unicode-ext	186	unicode-ext-0186	character	f-u3064a		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0187	jp-1983-kakucho	unicode-ext	187	unicode-ext-0187	character	f-u2e1cb		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0188	jp-1983-kakucho	unicode-ext	188	unicode-ext-0188	character	f-u2e740		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0189	jp-1983-kakucho	unicode-ext	189	unicode-ext-0189	character	f-u2e8d9		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0190	jp-1983-kakucho	unicode-ext	190	unicode-ext-0190	character	f-u311b9		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0191	jp-1983-kakucho	unicode-ext	191	unicode-ext-0191	character	f-u2ebc8		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0192	jp-1983-kakucho	unicode-ext	192	unicode-ext-0192	character	f-u2d497		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0193	jp-1983-kakucho	unicode-ext	193	unicode-ext-0193	character	f-u2cf77		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0194	jp-1983-kakucho	unicode-ext	194	unicode-ext-0194	character	f-u2d028		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0195	jp-1983-kakucho	unicode-ext	195	unicode-ext-0195	character	f-u2d0f2		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0196	jp-1983-kakucho	unicode-ext	196	unicode-ext-0196	character	f-u302f7		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0197	jp-1983-kakucho	unicode-ext	197	unicode-ext-0197	character	f-u2d60d		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0198	jp-1983-kakucho	unicode-ext	198	unicode-ext-0198	character	f-u2d721		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0199	jp-1983-kakucho	unicode-ext	199	unicode-ext-0199	character	f-u2dc11		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0200	jp-1983-kakucho	unicode-ext	200	unicode-ext-0200	character	f-u2dc0e		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0201	jp-1983-kakucho	unicode-ext	201	unicode-ext-0201	character	f-u2dcab		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0202	jp-1983-kakucho	unicode-ext	202	unicode-ext-0202	character	f-u2dfa6		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0203	jp-1983-kakucho	unicode-ext	203	unicode-ext-0203	character	f-u309ea		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0204	jp-1983-kakucho	unicode-ext	204	unicode-ext-0204	character	f-u30a1e		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0205	jp-1983-kakucho	unicode-ext	205	unicode-ext-0205	character	f-u2e215		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0206	jp-1983-kakucho	unicode-ext	206	unicode-ext-0206	character	f-u30d42		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0207	jp-1983-kakucho	unicode-ext	207	unicode-ext-0207	character	f-u2e63e		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0208	jp-1983-kakucho	unicode-ext	208	unicode-ext-0208	character	f-u2e6d9		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0209	jp-1983-kakucho	unicode-ext	209	unicode-ext-0209	character	f-u30e12		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0210	jp-1983-kakucho	unicode-ext	210	unicode-ext-0210	character	f-u2e6e1		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0211	jp-1983-kakucho	unicode-ext	211	unicode-ext-0211	character	f-u2e736		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0212	jp-1983-kakucho	unicode-ext	212	unicode-ext-0212	character	f-u2e833		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0213	jp-1983-kakucho	unicode-ext	213	unicode-ext-0213	character	f-u2e895		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0214	jp-1983-kakucho	unicode-ext	214	unicode-ext-0214	character	f-u31095		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0215	jp-1983-kakucho	unicode-ext	215	unicode-ext-0215	character	f-u31125		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0216	jp-1983-kakucho	unicode-ext	216	unicode-ext-0216	character	f-u31232		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0217	jp-1983-kakucho	unicode-ext	217	unicode-ext-0217	character	f-u2eb84		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0218	jp-1983-kakucho	unicode-ext	218	unicode-ext-0218	character	f-u2eb86		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0219	jp-1983-kakucho	unicode-ext	219	unicode-ext-0219	character	f-u2eb87		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0220	jp-1983-kakucho	unicode-ext	220	unicode-ext-0220	character	f-u301a5		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0221	jp-1983-kakucho	unicode-ext	221	unicode-ext-0221	character	f-u2e13f		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0222	jp-1983-kakucho	unicode-ext	222	unicode-ext-0222	character	f-u2dadd		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0223	jp-1983-kakucho	unicode-ext	223	unicode-ext-0223	character	f-u301dc		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0224	jp-1983-kakucho	unicode-ext	224	unicode-ext-0224	character	f-u2d61a		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0225	jp-1983-kakucho	unicode-ext	225	unicode-ext-0225	character	f-u2dc5d		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0226	jp-1983-kakucho	unicode-ext	226	unicode-ext-0226	character	f-u300ee		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0227	jp-1983-kakucho	unicode-ext	227	unicode-ext-0227	character	f-u2ded4		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0228	jp-1983-kakucho	unicode-ext	228	unicode-ext-0228	character	f-u300ce		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0229	jp-1983-kakucho	unicode-ext	229	unicode-ext-0229	character	f-u2e230		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0230	jp-1983-kakucho	unicode-ext	230	unicode-ext-0230	character	f-u30be4		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0231	jp-1983-kakucho	unicode-ext	231	unicode-ext-0231	character	f-u2e4f9		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0232	jp-1983-kakucho	unicode-ext	232	unicode-ext-0232	character	f-u2e6d7		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0233	jp-1983-kakucho	unicode-ext	233	unicode-ext-0233	character	f-u2e6ce		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0234	jp-1983-kakucho	unicode-ext	234	unicode-ext-0234	character	f-u30e5b		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0235	jp-1983-kakucho	unicode-ext	235	unicode-ext-0235	character	f-u2e864		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0236	jp-1983-kakucho	unicode-ext	236	unicode-ext-0236	character	f-u2e879		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0237	jp-1983-kakucho	unicode-ext	237	unicode-ext-0237	character	f-u2e93e		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0238	jp-1983-kakucho	unicode-ext	238	unicode-ext-0238	character	f-u3104b		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0239	jp-1983-kakucho	unicode-ext	239	unicode-ext-0239	character	f-u312b9		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0240	jp-1983-kakucho	unicode-ext	240	unicode-ext-0240	character	f-u2eb85		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0241	jp-1983-kakucho	unicode-ext	241	unicode-ext-0241	character	f-u2da92		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0242	jp-1983-kakucho	unicode-ext	242	unicode-ext-0242	character	f-u2e38d		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0243	jp-1983-kakucho	unicode-ext	243	unicode-ext-0243	character	f-u311a4		Unicode拡張漢字に符号化された拡張新字体	compilation	
+jp-1983-kakucho-0244	jp-1983-kakucho	unicode-ext	244	unicode-ext-0244	character	f-u29e39		Unicode拡張漢字に符号化された拡張新字体	compilation	

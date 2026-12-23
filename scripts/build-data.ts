@@ -3,6 +3,7 @@ import { mkdir, readdir, unlink, writeFile } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { codepointToText } from '../src/lib/data/forms'
+import { createHeadResolver } from '../src/lib/data/joins'
 import {
   TABLE_COLUMNS,
   TABLE_FILES,
@@ -84,9 +85,7 @@ async function main() {
   await mkdir(STATIC_DATA_DIR, { recursive: true })
 
   // Index auxiliary tables
-  const schemeById = new Map(dataset.schemes.map((s) => [s.id, s]))
   const formById = new Map(dataset.forms.map((f) => [f.id, f]))
-  const headByForm = new Map(dataset.heads.map((h) => [h.form, h]))
 
   const basesByEntry = new Map<string, EntryBaseRow[]>()
   for (const b of dataset.entry_bases) {
@@ -115,24 +114,14 @@ async function main() {
     pageEntryCounts[pk] = set.size
   }
 
-  // Build form -> heads maps from sourced links.tsv.
-  // `formToHeadsSet` includes all links (for char/form reverse lookup), while
-  // `baseFormToHeads` filters out cross-scheme `merge` links when resolving an
-  // entry's printed base so a homophonous merger in one scheme (e.g. jp-1956
-  // 歿->没) never attaches another scheme's entry for 没 onto 歿.
+  // Form -> heads from every sourced link, for char/form reverse lookup.
   const formToHeadsSet = new Map<string, Set<string>>()
-  const baseLinksByForm = new Map<string, LinkRow[]>()
   for (const l of dataset.links) {
-    let set = formToHeadsSet.get(l.form)
-    if (!set) {
-      set = new Set()
-      formToHeadsSet.set(l.form, set)
-    }
+    const set = formToHeadsSet.get(l.form) ?? new Set<string>()
     set.add(l.head)
-    const list = baseLinksByForm.get(l.form) ?? []
-    list.push(l)
-    baseLinksByForm.set(l.form, list)
+    formToHeadsSet.set(l.form, set)
   }
+  const headsOfEntry = createHeadResolver(dataset)
 
   // Group entries, rules, checks by scheme
   const entriesByScheme = new Map<string, EntryRow[]>()
@@ -171,7 +160,6 @@ async function main() {
     const sightings: Record<string, SightingRow[]> = {}
     const forms: Record<string, FormRow> = {}
     const byHead: Record<string, string[]> = {}
-    const isInventory = schemeById.get(schemeId)?.coverage === 'inventory'
 
     const addForm = (fid: string) => {
       if (forms[fid]) return
@@ -195,40 +183,9 @@ async function main() {
       const bs = basesByEntry.get(e.id)
       if (bs && bs.length > 0) {
         bases[e.id] = bs
-        for (const b of bs) {
-          addForm(b.form)
-          // Resolve base -> head(s) through sourced links (or direct head match),
-          // ignoring cross-country merge links (e.g. jp-1956 歿->没 must not
-          // attach cn-1977 没->殳 onto 歿, while cn-1964 merges still feed cn-1977).
-          const directHead = headByForm.get(b.form)
-          if (directHead) {
-            linkEntryToHead(directHead.id, e.id)
-          } else {
-            const curCountry = schemeById.get(schemeId)?.country
-            const links = baseLinksByForm.get(b.form)
-            if (links) {
-              for (const l of links) {
-                if (l.relation === 'merge') {
-                  const linkCountry = schemeById.get(l.source)?.country
-                  if (linkCountry && curCountry && linkCountry !== curCountry) continue
-                }
-                linkEntryToHead(l.head, e.id)
-              }
-            }
-          }
-        }
-      } else if (isInventory) {
-        // Inventory scheme unchanged character (e.g. jp-1949 一, 餐)
-        const directHead = headByForm.get(e.form)
-        if (directHead) {
-          linkEntryToHead(directHead.id, e.id)
-        } else {
-          const linked = formToHeadsSet.get(e.form)
-          if (linked) {
-            for (const hid of linked) linkEntryToHead(hid, e.id)
-          }
-        }
+        for (const b of bs) addForm(b.form)
       }
+      for (const hid of headsOfEntry(e)) linkEntryToHead(hid, e.id)
 
       const ss = sightingsByEntry.get(e.id)
       if (ss && ss.length > 0) {

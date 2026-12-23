@@ -436,4 +436,39 @@ describe('cn-1977 dataset integrity', () => {
     expect(sectionLabel('joyo-1981-base')).toContain('1,850')
     expect(sectionLabel('joyo-1981-added')).toContain('95')
   })
+
+  it('validates jp-2010 against the 2,136 characters the notice prints', async () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+    expect(dataset.schemes.find((s) => s.id === 'jp-2010')?.state).toBe('transcribed')
+
+    const text = new Map(dataset.forms.map((f) => [f.id, codepointToText(f.codepoint)]))
+    const formsOf = (scheme: string) =>
+      new Set(dataset.entries.filter((e) => e.scheme === scheme).map((e) => text.get(e.form)!))
+    const entries = dataset.entries.filter((e) => e.scheme === 'jp-2010')
+    const now = formsOf('jp-2010')
+    const before = formsOf('jp-1981')
+    expect(entries.length).toBe(2136)
+    expect(now.size).toBe(2136)
+    expect([...before].filter((c) => !now.has(c)).sort()).toEqual([...'勺匁脹銑錘'].sort())
+    const added = entries.filter((e) => e.section === 'joyo-2010-added').map((e) => text.get(e.form)!)
+    expect(added.length).toBe(196)
+    expect(added.some((c) => before.has(c))).toBe(false)
+    for (const c of '塡剝頰𠮟') expect(added).toContain(c)
+
+    const bases = new Map<string, string>()
+    for (const b of dataset.entry_bases) {
+      bases.set(b.entry, (bases.get(b.entry) ?? '') + text.get(b.form))
+    }
+    const basesOf = (c: string) => bases.get(entries.find((e) => text.get(e.form) === c)!.id)
+    expect(entries.filter((e) => bases.has(e.id)).length).toBe(362)
+    expect(basesOf('弁')).toBe('辨瓣辯')
+    expect(basesOf('亀')).toBe('龜')
+    expect(basesOf('餅')).toBe('餠')
+    expect(basesOf('漢')).toBe('\uFA47')
+    expect(basesOf('飲')).toBeUndefined()
+    expect(
+      entries.filter((e) => e.footnote.startsWith('許容字体')).map((e) => text.get(e.form)).join(''),
+    ).toBe('餌遡遜謎餅')
+  })
 })

@@ -310,5 +310,29 @@
     "retrieved_on": "2026-12-23",
     "sha256": "da0666d333c330c07efa2184cdc596bb0de245f65b775c0c805b2b11e6b13c4b",
     "note": "Cross-checked traditional Kangxi-dictionary-style parenthesized bases for 1981 Joyo Kanji (319 simplified/variant pairs + 1,626 unchanged; CJK Compatibility Ideograph bases such as 喝/褐/塚/塀/頻 omitted to avoid NFC duplicates)"
+  },
+  {
+    "id": "jp-2010-bunka",
+    "scheme": "jp-2010",
+    "title": "常用漢字表（平成22年11月30日内閣告示第2号）",
+    "imprint": "内閣告示第2号，平成22年（2010年）11月30日，本表2,136字（文化庁公開PDF，全164頁）",
+    "holder": "Agency for Cultural Affairs (文化庁)",
+    "source_url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/joyokanjihyo_20101130.pdf",
+    "supplied_by": "文化庁",
+    "retrieved_on": "2026-12-24",
+    "sha256": "d9f28aeb4ce8250dbde07de20ac66cca71805ba09d94e4942c752dffa84d8d42",
+    "note": "Official PDF; 本表 on PDF pp. 11–161. Characters, parenthesized 康熙字典体 and bracketed 許容字体 read from its text layer; 龜 under 亀 is missing from that layer and was read from the page image"
+  },
+  {
+    "id": "jp-2010-cjkvi",
+    "scheme": "jp-2010",
+    "title": "常用漢字表 字体対照（CJKVI joyo-variants.txt）",
+    "imprint": "CJKVI cjkvi-variants/joyo-variants.txt",
+    "holder": "CJKVI",
+    "source_url": "https://github.com/cjkvi/cjkvi-variants/blob/master/joyo-variants.txt",
+    "supplied_by": "CJKVI",
+    "retrieved_on": "2026-12-24",
+    "sha256": "da0666d333c330c07efa2184cdc596bb0de245f65b775c0c805b2b11e6b13c4b",
+    "note": "Second witness for the parenthesized forms; character list and order also compared with Japanese Wikipedia 常用漢字一覧 (retrieved 2026-12-23)"
   }
 ]

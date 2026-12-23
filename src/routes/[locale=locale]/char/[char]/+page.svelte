@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { page } from '$app/state'
+  import Seo from '$lib/components/Seo.svelte'
   import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import { sectionLabel } from '$lib/data/forms'
   import { schemeLang, type SchemeState } from '$lib/data/schema'
@@ -22,10 +24,10 @@
   }
 </script>
 
-<svelte:head>
-  <title>{data.query} · {t('app.name')}</title>
-  <meta name="description" content={t('app.description')} />
-</svelte:head>
+<Seo
+  title={`${data.query} (${data.codepoints})`}
+  image={`/og/v1/char/${encodeURIComponent(data.query)}.png?lang=${page.params.locale ?? 'en'}`}
+/>
 
 <div class="page stack">
   <nav class="crumb" aria-label={t('nav.navigation')}>

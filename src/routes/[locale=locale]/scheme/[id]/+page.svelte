@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { page } from '$app/state'
+  import Seo from '$lib/components/Seo.svelte'
   import { sectionLabel } from '$lib/data/forms'
   import { schemeLang, type SchemeState } from '$lib/data/schema'
   import { kindBadgeClass, SCHEME_BY_ID } from '$lib/data/schemes'
@@ -17,10 +19,10 @@
   }
 </script>
 
-<svelte:head>
-  <title>{scheme.year} {scheme.title} · {t('app.name')}</title>
-  <meta name="description" content={t('app.description')} />
-</svelte:head>
+<Seo
+  title={`${scheme.year} ${scheme.title}`}
+  image={`/og/v1/scheme/${encodeURIComponent(scheme.id)}.png?lang=${page.params.locale ?? 'en'}`}
+/>
 
 <div class="page stack">
   <nav class="crumb" aria-label={t('nav.navigation')}>

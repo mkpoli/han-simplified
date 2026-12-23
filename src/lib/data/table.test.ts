@@ -131,5 +131,16 @@ describe('comparison table logic', () => {
     const dnCell = resolveCell(dingning, jp56)
     expect(dnCell.state).toBe('forms')
     expect(dnCell.items.map((i) => i.rendered.text)).toEqual(['丁寧'])
+
+    // Variant base searches match via printed entry bases
+    for (const q of ['廻', '顚', '頹', '栖', '叮嚀']) {
+      const hits = heads.heads.filter((h) => matchesSearchQuery(h, allCols, indexes, q, null))
+      expect(hits.length).toBeGreaterThan(0)
+    }
+
+    // jp-1956 歿->没 merge does not leak cn-1977 没->殳 onto 歿
+    const moDead = heads.heads.find((h) => h.text === '歿')!
+    expect(resolveCell(moDead, indexes.get('cn-1977')).state).toBe('not-listed')
+    expect(resolveCell(moDead, jp56).items.map((i) => i.rendered.text)).toEqual(['没'])
   })
 })

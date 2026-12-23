@@ -342,12 +342,19 @@ export function matchesSearchQuery(
     return true
   }
 
-  // Match against any simplified form text or IDS in visible columns
+  // Match against any printed base or simplified form text/IDS in visible columns
   const candidateChars = new Set<string>([...head.text])
   for (const col of visibleCols) {
     const idx = indexes.get(col)
     if (!idx) continue
     for (const eid of idx.bundle.byHead[head.id] ?? []) {
+      for (const b of idx.bundle.bases[eid] ?? []) {
+        const bf = idx.bundle.forms[b.form]
+        if (!bf) continue
+        const br = renderForm(bf)
+        if (br.text.includes(q) || br.ids.includes(q)) return true
+        for (const ch of br.text) candidateChars.add(ch)
+      }
       const e = idx.entryById.get(eid)
       if (!e) continue
       const f = idx.bundle.forms[e.form]

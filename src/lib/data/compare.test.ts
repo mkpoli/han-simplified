@@ -95,5 +95,13 @@ describe('scheme comparison graph clustering', () => {
     const lianHeadIdx = lianCluster!.headNodes.findIndex((h) => h.text === '聯')
     const lianRightEdge = lianCluster!.rightEdges.find((e) => e.fromIdx === lianHeadIdx)
     expect(lianRightEdge?.limited).toBe(false)
+
+    // Merged 回 node preserves conditions from all contributing compound entries
+    const huiCluster = clusters.find((c) => c.headNodes.some((h) => h.text === '恢'))
+    expect(huiCluster).toBeDefined()
+    const huiNode = huiCluster!.rightNodes.find((n) => n.rendered.text === '回')
+    expect(huiNode?.condition).toContain('恢復→回復')
+    expect(huiNode?.condition).toContain('蛔虫→回虫')
+    expect(huiNode?.condition).toContain('彽徊→低回')
   })
 })

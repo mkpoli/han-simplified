@@ -228,12 +228,34 @@ export function buildCompareClusters(
     const leftNodeMap = new Map<string, CompareFormNode>()
     const rightNodeMap = new Map<string, CompareFormNode>()
 
+    const upsertNode = (
+      map: Map<string, CompareFormNode>,
+      side: SideInfo,
+      entry: EntryRow,
+    ) => {
+      const existing = map.get(entry.form)
+      if (!existing) {
+        map.set(entry.form, makeFormNode(side, entry.form, entry))
+        return
+      }
+      if (entry.condition && !existing.condition.includes(entry.condition)) {
+        existing.condition = existing.condition
+          ? `${existing.condition}、${entry.condition}`
+          : entry.condition
+      }
+      if (entry.footnote && !existing.footnote.includes(entry.footnote)) {
+        existing.footnote = existing.footnote
+          ? `${existing.footnote} / ${entry.footnote}`
+          : entry.footnote
+      }
+    }
+
     for (const h of compHeads) {
       for (const e of headLeftEntries.get(h.id) ?? []) {
-        if (!leftNodeMap.has(e.form)) leftNodeMap.set(e.form, makeFormNode(left, e.form, e))
+        upsertNode(leftNodeMap, left, e)
       }
       for (const e of headRightEntries.get(h.id) ?? []) {
-        if (!rightNodeMap.has(e.form)) rightNodeMap.set(e.form, makeFormNode(right, e.form, e))
+        upsertNode(rightNodeMap, right, e)
       }
     }
 

@@ -307,4 +307,46 @@ describe('cn-1977 dataset integrity', () => {
     expect(my81.length).toBe(1)
     expect(formById.get(my81[0].form)?.ids).toBe('⿰哥旡')
   })
+
+  it('validates jp-1983-kakucho (244 extended shinjitai entries across 3 sections, 70 component rules)', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    const scheme = dataset.schemes.find((s) => s.id === 'jp-1983-kakucho')
+    expect(scheme?.state).toBe('transcribed')
+    expect(scheme?.kind).toBe('civic')
+    expect(scheme?.coverage).toBe('diff')
+
+    const entries = dataset.entries.filter((e) => e.scheme === 'jp-1983-kakucho')
+    expect(entries.length).toBe(244)
+    expect(entries.filter((e) => e.section === 'hyogai-kanyo').length).toBe(22)
+    expect(entries.filter((e) => e.section === 'jis-asahi').length).toBe(163)
+    expect(entries.filter((e) => e.section === 'unicode-ext').length).toBe(59)
+    expect(dataset.rules.filter((r) => r.scheme === 'jp-1983-kakucho').length).toBe(70)
+
+    const formById = new Map(dataset.forms.map((f) => [f.id, f]))
+    const baseByEntry = new Map<string, string[]>()
+    for (const b of dataset.entry_bases) {
+      const list = baseByEntry.get(b.entry) ?? []
+      list.push(formById.get(b.form)?.codepoint ?? '')
+      baseByEntry.set(b.entry, list)
+    }
+
+    const findByBase = (cp: string) =>
+      entries.find((e) => (baseByEntry.get(e.id) ?? []).includes(cp))
+
+    expect(formById.get(findByBase('U+9DD7')!.form)?.codepoint).toBe('U+9D0E') // 鷗→鴎
+    expect(formById.get(findByBase('U+7006')!.form)?.codepoint).toBe('U+6D9C') // 瀆→涜
+    expect(formById.get(findByBase('U+652A')!.form)?.codepoint).toBe('U+64B9') // 攪→撹
+    expect(formById.get(findByBase('U+6B05')!.form)?.codepoint).toBe('U+FA14') // 欅→﨔
+    expect(formById.get(findByBase('U+9F20')!.form)?.codepoint).toBe('U+9F21') // 鼠→鼡
+    expect(formById.get(findByBase('U+9F98')!.form)?.codepoint).toBe('U+2E13F') // 龘→𮄿
+
+    expect(sectionLabel('hyogai-kanyo')).toContain('表外漢字字体表')
+    expect(sectionLabel('jis-asahi')).toContain('JIS C 6226-1983')
+    expect(sectionLabel('unicode-ext')).toContain('Unicode')
+
+    const bundlePath = join(DATA_DIR, '../static/data/scheme-jp-1983-kakucho.json')
+    expect(Bun.file(bundlePath).size).toBeGreaterThan(20_000)
+  })
 })

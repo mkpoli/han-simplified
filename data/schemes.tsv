@@ -29,6 +29,7 @@ jp-1947	jp	1947	活字字体整理案	draft	diff	文部省活字字体整理に�
 jp-1949	jp	1949	当用漢字字体表	adopted	inventory	内閣	1949-04-28		jp-1947	checked
 jp-1956	jp	1956	同音の漢字による書きかえ	adopted	diff	国語審議会	1956-07-05			transcribed
 jp-1981	jp	1981	常用漢字表	adopted	inventory	内閣	1981-10-01		jp-1946,jp-1949	listed
+jp-1983-kakucho	jp	1983	拡張新字体	civic	diff	新聞・出版慣用／JIS C 6226-1983（類推新字体）	1983-09-01			transcribed
 jp-2010	jp	2010	常用漢字表	adopted	inventory	内閣	2010-11-30		jp-1981	listed
 kr-1967-11	kr	1967	한자 약자 시안 (542자)	draft	diff	대한민국 문교부				listed
 kr-1967-12	kr	1967	한자 약자 수정안 (198자)	draft	diff	대한민국 문교부			kr-1967-11	listed

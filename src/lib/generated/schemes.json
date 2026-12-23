@@ -417,6 +417,19 @@
     "state": "listed"
   },
   {
+    "id": "jp-1983-kakucho",
+    "country": "jp",
+    "year": 1983,
+    "title": "拡張新字体",
+    "kind": "civic",
+    "coverage": "diff",
+    "body": "新聞・出版慣用／JIS C 6226-1983（類推新字体）",
+    "adopted_on": "1983-09-01",
+    "withdrawn_on": "",
+    "replaces": [],
+    "state": "transcribed"
+  },
+  {
     "id": "jp-2010",
     "country": "jp",
     "year": 2010,

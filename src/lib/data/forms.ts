@@ -119,6 +119,10 @@ const SECTION_LABELS: Record<string, string> = {
   'single-char': '1字の書きかえ（無条件）',
   'compound-char': '漢語中の書きかえ（語例限定）',
   'compound-word': '二字書きかえ（熟語）',
+  // jp-1983-kakucho
+  'hyogai-kanyo': '表外漢字字体表 簡易慣用字体（2000年）',
+  'jis-asahi': 'JIS C 6226-1983・朝日文字等',
+  'unicode-ext': 'Unicode拡張漢字（類推新字体）',
 }
 
 export function sectionLabel(section: string): string {

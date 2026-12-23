@@ -226,4 +226,29 @@
     flex: none !important;
     color: var(--ink-muted);
   }
+
+  @media (max-width: 640px) {
+    .by {
+      display: none;
+    }
+  }
+
+  /* The header measures its full width before choosing a layout, so the name shrinks only once it is compact. */
+  @media (max-width: 480px) {
+    :global(.site-header:not(.is-wide):not(.is-measuring)) .site-select {
+      flex-shrink: 1;
+      min-inline-size: 0;
+    }
+    :global(.site-header:not(.is-wide):not(.is-measuring)) .wordmark {
+      max-inline-size: 100%;
+    }
+    .wordmark > :global(svg) {
+      flex-shrink: 0;
+    }
+    .name {
+      overflow: hidden;
+      font-size: 15px;
+      text-overflow: ellipsis;
+    }
+  }
 </style>

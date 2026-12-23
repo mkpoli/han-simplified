@@ -129,6 +129,9 @@ const SECTION_LABELS: Record<string, string> = {
   // jp-1981
   'joyo-1981-base': '本表（当用漢字1,850字継承、燈→灯改定）',
   'joyo-1981-added': '本表（1981年追加95字）',
+  // jp-2010
+  'joyo-2010-base': '本表（1981年表から継承1,940字）',
+  'joyo-2010-added': '本表（2010年追加196字）',
 }
 
 export function sectionLabel(section: string): string {

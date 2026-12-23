@@ -48,7 +48,7 @@ export function schemesForPreset(preset: ColumnPreset): string[] {
     case 'cn':
       return ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977']
     case 'jp':
-      return ['jp-1949', 'jp-1956', 'jp-1981']
+      return ['jp-1949', 'jp-1956', 'jp-1981', 'jp-2010']
     case 'drafts':
       return ['cn-1935', 'cn-1977']
     case 'cn-jp':

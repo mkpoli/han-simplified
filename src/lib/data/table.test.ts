@@ -78,7 +78,7 @@ describe('comparison table logic', () => {
     })
     expect(parseColsParam('jp')).toEqual({
       preset: 'jp',
-      cols: ['jp-1949', 'jp-1956', 'jp-1981'],
+      cols: ['jp-1949', 'jp-1956', 'jp-1981', 'jp-2010'],
     })
 
     const custom = parseColsParam('cn-1964,sg-1969,cn-1936-dict,unknown,sg-1969', [
@@ -98,7 +98,7 @@ describe('comparison table logic', () => {
     expect(
       serializeColsParam(['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956']),
     ).toBeNull()
-    expect(serializeColsParam(['jp-1949', 'jp-1956', 'jp-1981'])).toBe('jp')
+    expect(serializeColsParam(['jp-1949', 'jp-1956', 'jp-1981', 'jp-2010'])).toBe('jp')
     expect(serializeColsParam(['cn-1964', 'sg-1969'])).toBe('cn-1964,sg-1969')
   })
 

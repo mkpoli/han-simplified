@@ -1,5 +1,7 @@
 <script lang="ts">
+  import { page } from '$app/state'
   import CompareView from '$lib/components/CompareView.svelte'
+  import Seo from '$lib/components/Seo.svelte'
   import { SCHEME_BY_ID } from '$lib/data/schemes'
   import { t } from '$lib/t'
 
@@ -8,10 +10,10 @@
   const right = $derived(SCHEME_BY_ID.get(data.rightId))
 </script>
 
-<svelte:head>
-  <title>{left?.year ?? data.leftId} vs {right?.year ?? data.rightId} · {t('page.graphTitle')} · {t('app.name')}</title>
-  <meta name="description" content={t('app.description')} />
-</svelte:head>
+<Seo
+  title={`${left?.year ?? data.leftId} vs ${right?.year ?? data.rightId} · ${t('page.graphTitle')}`}
+  image={`/og/v1/compare/${encodeURIComponent(data.leftId)}/${encodeURIComponent(data.rightId)}.png?lang=${page.params.locale ?? 'en'}`}
+/>
 
 <CompareView
   leftId={data.leftId}

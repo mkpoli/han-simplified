@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { page } from '$app/state'
+  import Seo from '$lib/components/Seo.svelte'
   import GlyphCrop from '$lib/components/GlyphCrop.svelte'
   import { editionGlyphRotation } from '$lib/crop'
   import IdsGlyph from '$lib/components/IdsGlyph.svelte'
@@ -26,10 +28,10 @@
   const displayLabel = $derived(data.rendered.text || data.rendered.ids || data.formId)
 </script>
 
-<svelte:head>
-  <title>{displayLabel} · {t('app.name')}</title>
-  <meta name="description" content={t('app.description')} />
-</svelte:head>
+<Seo
+  title={displayLabel}
+  image={data.rendered.text ? `/og/v1/char/${encodeURIComponent(data.rendered.text)}.png?lang=${page.params.locale ?? 'en'}` : `/og/v1/section/home.png?lang=${page.params.locale ?? 'en'}`}
+/>
 
 <div class="page stack">
   <nav class="crumb" aria-label={t('nav.navigation')}>

@@ -1,6 +1,8 @@
 <script lang="ts">
   import { goto, replaceState } from '$app/navigation'
   import { tick } from 'svelte'
+  import { page } from '$app/state'
+  import Seo from '$lib/components/Seo.svelte'
   import IdsGlyph from '$lib/components/IdsGlyph.svelte'
   import ZoomablePicture from '$lib/components/ZoomablePicture.svelte'
   import { sectionLabel } from '$lib/data/forms'
@@ -213,10 +215,10 @@
 
 <svelte:window onkeydown={onKeydown} />
 
-<svelte:head>
-  <title>{current.printed_label} · {scheme.year} {scheme.title} · {t('app.name')}</title>
-  <meta name="description" content={t('app.description')} />
-</svelte:head>
+<Seo
+  title={`${current.printed_label} · ${scheme.year} ${scheme.title}`}
+  image={`/og/v1/page/${encodeURIComponent(scheme.id)}/${current.seq}.png?lang=${page.params.locale ?? 'en'}`}
+/>
 
 <div class="book-page">
   <header class="book-bar">

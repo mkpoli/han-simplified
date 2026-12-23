@@ -1,6 +1,8 @@
 <script lang="ts">
   import { replaceState } from '$app/navigation'
   import { onMount, untrack } from 'svelte'
+  import { page } from '$app/state'
+  import Seo from '$lib/components/Seo.svelte'
   import GlyphCrop from '$lib/components/GlyphCrop.svelte'
   import { editionGlyphRotation } from '$lib/crop'
   import IdsGlyph from '$lib/components/IdsGlyph.svelte'
@@ -287,10 +289,10 @@
   })
 </script>
 
-<svelte:head>
-  <title>{t('page.tableTitle')} · {t('app.name')}</title>
-  <meta name="description" content={t('app.description')} />
-</svelte:head>
+<Seo
+  title={t('page.tableTitle')}
+  image={`/og/v1/section/home.png?lang=${page.params.locale ?? 'en'}`}
+/>
 
 <div class="table-page">
   <section class="controls" aria-label={t('page.tableTitle')}>

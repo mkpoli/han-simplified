@@ -1,5 +1,6 @@
 <script lang="ts">
   import { page } from '$app/state'
+  import Seo from '$lib/components/Seo.svelte'
   import { pageCountOfScheme } from '$lib/data/books'
   import {
     COUNTRIES,
@@ -72,10 +73,10 @@
   }
 </script>
 
-<svelte:head>
-  <title>{t('page.schemesTitle')} · {t('app.name')}</title>
-  <meta name="description" content={t('app.description')} />
-</svelte:head>
+<Seo
+  title={t('page.schemesTitle')}
+  image={`/og/v1/section/schemes.png?lang=${page.params.locale ?? 'en'}`}
+/>
 
 <div class="page stack">
   <header class="head-row">

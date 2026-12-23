@@ -349,4 +349,43 @@ describe('cn-1977 dataset integrity', () => {
     const bundlePath = join(DATA_DIR, '../static/data/scheme-jp-1983-kakucho.json')
     expect(Bun.file(bundlePath).size).toBeGreaterThan(20_000)
   })
+
+  it('validates cn-1977-leitui (70 analogical Second-Round Simplified entries, 14 component rules)', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    const scheme = dataset.schemes.find((s) => s.id === 'cn-1977-leitui')
+    expect(scheme?.state).toBe('transcribed')
+    expect(scheme?.kind).toBe('civic')
+    expect(scheme?.coverage).toBe('diff')
+
+    const entries = dataset.entries.filter((e) => e.scheme === 'cn-1977-leitui')
+    expect(entries.length).toBe(70)
+    expect(entries.filter((e) => e.section === 'table1-2-analogical-ext').length).toBe(30)
+    expect(entries.filter((e) => e.section === 'table2-8-analogical-ext').length).toBe(40)
+    expect(dataset.rules.filter((r) => r.scheme === 'cn-1977-leitui').length).toBe(14)
+
+    const formById = new Map(dataset.forms.map((f) => [f.id, f]))
+    const baseByEntry = new Map<string, string[]>()
+    for (const b of dataset.entry_bases) {
+      const list = baseByEntry.get(b.entry) ?? []
+      list.push(formById.get(b.form)?.codepoint ?? '')
+      baseByEntry.set(b.entry, list)
+    }
+
+    const findByBase = (cp: string) =>
+      entries.find((e) => (baseByEntry.get(e.id) ?? []).includes(cp))
+
+    expect(formById.get(findByBase('U+6DEC')!.form)?.codepoint).toBe('U+3CC3') // 淬→㳃
+    expect(formById.get(findByBase('U+57F8')!.form)?.codepoint).toBe('U+573A') // 埸→场
+    expect(formById.get(findByBase('U+748E')!.form)?.codepoint).toBe('U+73F1') // 璎→珱
+    expect(formById.get(findByBase('U+8C98')!.form)?.codepoint).toBe('U+734F') // 貘→獏
+    expect(formById.get(findByBase('U+8568')!.form)?.codepoint).toBe('U+82B5') // 蕨→芵
+
+    expect(sectionLabel('table1-2-analogical-ext')).toContain('第一表')
+    expect(sectionLabel('table2-8-analogical-ext')).toContain('第二表')
+
+    const bundlePath = join(DATA_DIR, '../static/data/scheme-cn-1977-leitui.json')
+    expect(Bun.file(bundlePath).size).toBeGreaterThan(8_000)
+  })
 })

@@ -12,11 +12,11 @@ import {
 import { schemeLang, type SchemeRow } from './schema'
 
 describe('schemes index helpers', () => {
-  test('contains all 42 schemes grouped across five countries', () => {
-    expect(SCHEMES.length).toBe(42)
+  test('contains all 43 schemes grouped across five countries', () => {
+    expect(SCHEMES.length).toBe(43)
     const groups = groupSchemesByCountry(SCHEMES)
     expect(groups.map((g) => [g.country, g.schemes.length])).toEqual([
-      ['cn', 21],
+      ['cn', 22],
       ['jp', 13],
       ['kr', 2],
       ['sg', 5],
@@ -40,7 +40,8 @@ describe('schemes index helpers', () => {
     expect(checked.some((s) => s.id === 'sg-1969')).toBe(true)
     expect(transcribed.some((s) => s.id === 'jp-1956')).toBe(true)
     expect(transcribed.some((s) => s.id === 'jp-1983-kakucho')).toBe(true)
-    expect(checked.length + transcribed.length + listed.length).toBe(42)
+    expect(transcribed.some((s) => s.id === 'cn-1977-leitui')).toBe(true)
+    expect(checked.length + transcribed.length + listed.length).toBe(43)
   })
 
   test('picks regional lang tags for each scheme', () => {
@@ -77,6 +78,7 @@ describe('schemes index helpers', () => {
     expect(AVAILABLE_SCHEME_IDS).toContain('my-1981')
     expect(AVAILABLE_SCHEME_IDS).toContain('jp-1956')
     expect(AVAILABLE_SCHEME_IDS).toContain('jp-1983-kakucho')
-    expect(AVAILABLE_SCHEME_IDS.length).toBe(16)
+    expect(AVAILABLE_SCHEME_IDS).toContain('cn-1977-leitui')
+    expect(AVAILABLE_SCHEME_IDS.length).toBe(17)
   })
 })

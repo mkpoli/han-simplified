@@ -14,6 +14,7 @@ cn-1963	cn	1963	简化汉字修订方案（草案）	draft	diff	中国文字改�
 cn-1964	cn	1964	简化字总表	adopted	diff	中国文字改革委员会	1964-05		cn-1956	checked
 cn-1975	cn	1975	第二次汉字简化方案（草案）	draft	diff	中国文字改革委员会				listed
 cn-1977	cn	1977	第二次汉字简化方案（草案）	withdrawn	diff	中国文字改革委员会	1977-12-20	1986-06-24	cn-1975	checked
+cn-1977-leitui	cn	1977	第二次汉字简化方案（类推扩展）	civic	diff	按1977年二简草案偏旁规则类推（Unicode已编码）	1977-12-20			transcribed
 cn-1981	cn	1981	第二次汉字简化方案（修订草案）征求意见表	draft	diff	中国文字改革委员会			cn-1977	listed
 cn-1985	cn	1985	增订汉字简化方案（征求意见稿）	draft	diff	中国文字改革委员会				listed
 cn-1986	cn	1986	简化字总表	adopted	diff	国家语言文字工作委员会	1986-10-10		cn-1964	listed

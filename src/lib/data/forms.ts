@@ -123,6 +123,9 @@ const SECTION_LABELS: Record<string, string> = {
   'hyogai-kanyo': '表外漢字字体表 簡易慣用字体（2000年）',
   'jis-asahi': 'JIS C 6226-1983・朝日文字等',
   'unicode-ext': 'Unicode拡張漢字（類推新字体）',
+  // cn-1977-leitui
+  'table1-2-analogical-ext': '第一表 (2) 类推扩展（未列例字）',
+  'table2-8-analogical-ext': '第二表 (8) 类推扩展（未列例字）',
 }
 
 export function sectionLabel(section: string): string {

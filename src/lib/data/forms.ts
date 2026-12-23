@@ -137,3 +137,32 @@ const SECTION_LABELS: Record<string, string> = {
 export function sectionLabel(section: string): string {
   return SECTION_LABELS[section] ?? (section || '—')
 }
+
+/** Sections whose entries alternate within one printed list, so they share a heading there. */
+const INTERLEAVED_SECTIONS: Record<string, { heading: string; tag: string }> = {
+  'joyo-1981-base': { heading: '本表', tag: '' },
+  'joyo-1981-added': { heading: '本表', tag: '1981年追加' },
+  'joyo-2010-base': { heading: '本表', tag: '' },
+  'joyo-2010-added': { heading: '本表', tag: '2010年追加' },
+}
+
+/** Mark for an entry whose section has no heading of its own on the page. */
+export function sectionTag(section: string): string {
+  return INTERLEAVED_SECTIONS[section]?.tag ?? ''
+}
+
+/** Runs of consecutive items under one printed heading. */
+export function groupBySection<T>(
+  items: readonly T[],
+  sectionOf: (item: T) => string,
+): Array<{ heading: string; items: T[] }> {
+  const groups: Array<{ heading: string; items: T[] }> = []
+  for (const item of items) {
+    const section = sectionOf(item)
+    const heading = INTERLEAVED_SECTIONS[section]?.heading ?? sectionLabel(section)
+    const last = groups.at(-1)
+    if (last?.heading === heading) last.items.push(item)
+    else groups.push({ heading, items: [item] })
+  }
+  return groups
+}

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'bun:test'
 import { join, resolve } from 'node:path'
-import { codepointToText, renderForm, sectionLabel } from './forms'
+import { codepointToText, groupBySection, renderForm, sectionLabel, sectionTag } from './forms'
 import { validateDataDir } from './validate'
 
 const DATA_DIR = resolve(import.meta.dir, '../../../data')
@@ -34,6 +34,15 @@ describe('forms helpers', () => {
   it('returns section labels', () => {
     expect(sectionLabel('table1-1')).toContain('第一表')
     expect(sectionLabel('')).toBe('—')
+  })
+
+  it('groups interleaved sections under one heading and keeps the others apart', () => {
+    const id = (s: string) => s
+    const joyo = groupBySection(['joyo-2010-base', 'joyo-2010-added', 'joyo-2010-base'], id)
+    expect(joyo.map((g) => [g.heading, g.items.length])).toEqual([['本表', 3]])
+    expect(sectionTag('joyo-2010-added')).toBe('2010年追加')
+    expect(sectionTag('joyo-2010-base')).toBe('')
+    expect(groupBySection(['table1-1', 'table1-1', 'table1-2'], id).map((g) => g.items.length)).toEqual([2, 1])
   })
 })
 

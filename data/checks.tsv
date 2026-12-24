@@ -34,3 +34,7 @@ jp-1983-kakucho		rules	70	70	当用・常用漢字新字体の主要類推簡略
 cn-1977-leitui		rules	14	14	本类推扩展所涉1977年二简草案偏旁规则（14条）
 jp-2010		entries	2136	2136	「本表」には，字種2136字を掲げ（表の見方及び使い方 2）
 jp-1981		entries	1945	1945	「本表」には，字種1945字を掲げ（表の見方及び使い方）
+cn-1956	fangan-table1	entries	230	230	Preface of the first table: 230 simplified characters.
+cn-1956	fangan-table2	entries	285	285	Preface of the second table: 285 simplified characters.
+cn-1956	fangan-components	entries	54	54	Preface of the component table: 54 simplified components.
+cn-1956		rules	54	54	One rule per printed component.

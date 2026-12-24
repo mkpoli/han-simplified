@@ -83,6 +83,43 @@ describe('cn-1977 dataset integrity', () => {
     expect(Bun.file(bundlePath).size).toBeGreaterThan(100_000)
   })
 
+  it('validates cn-1956 totals (230, 285, 54) and readings taken from the print', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    const entries = dataset.entries.filter((e) => e.scheme === 'cn-1956')
+    const inSection = (s: string) => entries.filter((e) => e.section === s)
+    expect(inSection('fangan-table1').length).toBe(230)
+    expect(inSection('fangan-table2').length).toBe(285)
+    expect(inSection('fangan-components').length).toBe(54)
+    expect(inSection('fangan-components').filter((e) => e.footnote).length).toBe(4)
+
+    const forms = new Map(dataset.forms.map((f) => [f.id, f]))
+    const show = (id: string) => codepointToText(forms.get(id)!.codepoint) || forms.get(id)!.ids
+    const formOf = (base: string) =>
+      dataset.entry_bases
+        .filter((b) => b.entry.startsWith('cn-1956-') && show(b.form) === base)
+        .map((b) => show(entries.find((e) => e.id === b.entry)!.form))
+    expect(formOf('轟')).toEqual(['𨋌'])
+    expect(formOf('鷄')).toEqual(['鳮'])
+    expect(formOf('層')).toEqual(['层'])
+    expect(formOf('歷')).toEqual(['历'])
+    // Left-hand 言, 金 and 糸 were still printed in full inside whole characters.
+    expect(formOf('認')).toEqual(['⿰訁人'])
+    expect(formOf('言')).toEqual(['讠'])
+
+    // Every printed character has a box on the scan.
+    const boxed = new Set(
+      dataset.sightings.map((s) => `${s.entry}#${s.role}#${s.pos}`),
+    )
+    expect(entries.every((e) => boxed.has(`${e.id}#form#1`))).toBe(true)
+    expect(
+      dataset.entry_bases
+        .filter((b) => b.entry.startsWith('cn-1956-'))
+        .every((b) => boxed.has(`${b.entry}#base#${b.pos}`)),
+    ).toBe(true)
+  })
+
   it('validates cn-1964 totals (352, 132, 14, 1754, 39, 146 rules) and cn-1935 (324, 鹽->𥂁)', () => {
     const { dataset, errors } = validateDataDir(DATA_DIR)
     expect(errors).toEqual([])

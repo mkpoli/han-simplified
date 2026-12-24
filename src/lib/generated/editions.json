@@ -334,5 +334,29 @@
     "retrieved_on": "2026-12-24",
     "sha256": "da0666d333c330c07efa2184cdc596bb0de245f65b775c0c805b2b11e6b13c4b",
     "note": "Second witness for the parenthesized forms; character list and order also compared with Japanese Wikipedia 常用漢字一覧 (retrieved 2026-12-23)"
+  },
+  {
+    "id": "cn-1956-ia",
+    "scheme": "cn-1956",
+    "title": "漢字簡化方案",
+    "imprint": "中華人民共和國國务院公布，1956年（无版权页）",
+    "holder": "Internet Archive",
+    "source_url": "https://archive.org/details/hanzi_jianhua_fangan_1956_20220420",
+    "supplied_by": "",
+    "retrieved_on": "2026-12-24",
+    "sha256": "c0242af4db1900c9bbcd55dce6e74501bb808648873c537162fe3199eb06075c",
+    "note": "Colour scan, 13 pages including cover"
+  },
+  {
+    "id": "cn-1956-wikisource",
+    "scheme": "cn-1956",
+    "title": "漢字簡化方案",
+    "imprint": "中文维基文库据同一小册子校对的录文",
+    "holder": "Chinese Wikisource",
+    "source_url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E5%AD%97%E7%B0%A1%E5%8C%96%E6%96%B9%E6%A1%88",
+    "supplied_by": "",
+    "retrieved_on": "2026-12-24",
+    "sha256": "",
+    "note": "Source of the transcription, compared with the scan character by character; five readings follow the print instead: 達, 鬱, 𨋌, 鷄, 層"
   }
 ]

@@ -25,7 +25,7 @@ describe('comparison table logic', () => {
   ) as SearchIndexPayload
 
   const indexes = new Map(
-    ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956'].map((id) => {
+    ['cn-1934', 'cn-1935', 'cn-1956', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956'].map((id) => {
       const b = JSON.parse(readFileSync(join(STATIC_DATA, `scheme-${id}.json`), 'utf8')) as SchemeBundle
       return [id, indexSchemeBundle(b)]
     }),
@@ -70,11 +70,11 @@ describe('comparison table logic', () => {
   it('parses and serializes preset and custom column lists including optional schemes and dictionaries', () => {
     expect(parseColsParam(null)).toEqual({
       preset: 'all',
-      cols: ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956'],
+      cols: ['cn-1934', 'cn-1935', 'cn-1956', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956'],
     })
     expect(parseColsParam('cn')).toEqual({
       preset: 'cn',
-      cols: ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977'],
+      cols: ['cn-1934', 'cn-1935', 'cn-1956', 'cn-1964', 'cn-1977'],
     })
     expect(parseColsParam('jp')).toEqual({
       preset: 'jp',
@@ -92,11 +92,11 @@ describe('comparison table logic', () => {
     })
 
     expect(
-      detectPreset(['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956']),
+      detectPreset(['cn-1934', 'cn-1935', 'cn-1956', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956']),
     ).toBe('all')
     expect(detectPreset(['cn-1964', 'sg-1969'])).toBe('custom')
     expect(
-      serializeColsParam(['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956']),
+      serializeColsParam(['cn-1934', 'cn-1935', 'cn-1956', 'cn-1964', 'cn-1977', 'jp-1949', 'jp-1956']),
     ).toBeNull()
     expect(serializeColsParam(['jp-1949', 'jp-1956', 'jp-1981', 'jp-2010'])).toBe('jp')
     expect(serializeColsParam(['cn-1964', 'sg-1969'])).toBe('cn-1964,sg-1969')

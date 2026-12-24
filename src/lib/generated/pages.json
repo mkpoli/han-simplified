@@ -6059,5 +6059,148 @@
     "width": 2476,
     "height": 3506,
     "image_key": "pages/943f71e4e4bbd45c08fa14deeb549623a2b33ee41c1d3edb50c7c66b97b61d82"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 1,
+    "printed_label": "封面",
+    "side": "full",
+    "raw_sha256": "79ab7f5b1227e471f817d2e61da40fa7bc3919f4f559491585d4174e14d55da2",
+    "transform": "none",
+    "width": 2164,
+    "height": 3080,
+    "image_key": "pages/79ab7f5b1227e471f817d2e61da40fa7bc3919f4f559491585d4174e14d55da2"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 2,
+    "printed_label": "封二",
+    "side": "full",
+    "raw_sha256": "1489f7496851014c6f09b4ca14ae5a946ed4dd23a95150f4b2c823551a1c38a6",
+    "transform": "none",
+    "width": 2140,
+    "height": 3160,
+    "image_key": "pages/1489f7496851014c6f09b4ca14ae5a946ed4dd23a95150f4b2c823551a1c38a6"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 3,
+    "printed_label": "决議",
+    "side": "full",
+    "raw_sha256": "9ce44d41960d79fee7e9457c703abaa21638620a613994d6aa7de59e56548a82",
+    "transform": "none",
+    "width": 2236,
+    "height": 3228,
+    "image_key": "pages/9ce44d41960d79fee7e9457c703abaa21638620a613994d6aa7de59e56548a82"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 4,
+    "printed_label": "1",
+    "side": "full",
+    "raw_sha256": "205809de2021238da7b5db00f7d1518b3df739371dc1a85f757d458083c63239",
+    "transform": "none",
+    "width": 2264,
+    "height": 3296,
+    "image_key": "pages/205809de2021238da7b5db00f7d1518b3df739371dc1a85f757d458083c63239"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 5,
+    "printed_label": "2",
+    "side": "full",
+    "raw_sha256": "b87993810f74e814ffada8cf41551f43892e900adfd3b9773e470bee0c26d92a",
+    "transform": "none",
+    "width": 2148,
+    "height": 3176,
+    "image_key": "pages/b87993810f74e814ffada8cf41551f43892e900adfd3b9773e470bee0c26d92a"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 6,
+    "printed_label": "3",
+    "side": "full",
+    "raw_sha256": "30d0264c6e9cc5df2553b9ea960fe053764f611498c2da481ec951a8647a7d97",
+    "transform": "none",
+    "width": 2224,
+    "height": 3164,
+    "image_key": "pages/30d0264c6e9cc5df2553b9ea960fe053764f611498c2da481ec951a8647a7d97"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 7,
+    "printed_label": "4",
+    "side": "full",
+    "raw_sha256": "66fc4f938f6fb20e4e846594b58f6a08626d57818e9bbc3313a14387bcceb8a7",
+    "transform": "none",
+    "width": 2084,
+    "height": 3124,
+    "image_key": "pages/66fc4f938f6fb20e4e846594b58f6a08626d57818e9bbc3313a14387bcceb8a7"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 8,
+    "printed_label": "5",
+    "side": "full",
+    "raw_sha256": "1dccabddcc81d2d680605025b1f7fc4b84a3ed651094f557e2cc829882596c77",
+    "transform": "none",
+    "width": 2200,
+    "height": 3156,
+    "image_key": "pages/1dccabddcc81d2d680605025b1f7fc4b84a3ed651094f557e2cc829882596c77"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 9,
+    "printed_label": "6",
+    "side": "full",
+    "raw_sha256": "89ad7eff5ca996146fba8e8934ea83f767d4a25d74aca9991a71010ddb32a08a",
+    "transform": "none",
+    "width": 2088,
+    "height": 3204,
+    "image_key": "pages/89ad7eff5ca996146fba8e8934ea83f767d4a25d74aca9991a71010ddb32a08a"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 10,
+    "printed_label": "7",
+    "side": "full",
+    "raw_sha256": "f6c9abbd403948d7a60255faebad7ca70caaede59491df8efcbf0bae9547788d",
+    "transform": "none",
+    "width": 2180,
+    "height": 3144,
+    "image_key": "pages/f6c9abbd403948d7a60255faebad7ca70caaede59491df8efcbf0bae9547788d"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 11,
+    "printed_label": "8",
+    "side": "full",
+    "raw_sha256": "e5b206f568b6152a097c00967d5c5f834f1768e739a760057427cd0fe604f190",
+    "transform": "none",
+    "width": 2052,
+    "height": 3104,
+    "image_key": "pages/e5b206f568b6152a097c00967d5c5f834f1768e739a760057427cd0fe604f190"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 12,
+    "printed_label": "9",
+    "side": "full",
+    "raw_sha256": "a1c4f391068ae2dc8962c72661c278612a73b250b676ca25f65e2c2811e6cc7f",
+    "transform": "none",
+    "width": 2128,
+    "height": 3156,
+    "image_key": "pages/a1c4f391068ae2dc8962c72661c278612a73b250b676ca25f65e2c2811e6cc7f"
+  },
+  {
+    "edition": "cn-1956-ia",
+    "seq": 13,
+    "printed_label": "10",
+    "side": "full",
+    "raw_sha256": "e47840a4a0375a2073ebf2dea814258ac40284a850c58c402be7c1fc030802a1",
+    "transform": "none",
+    "width": 2004,
+    "height": 3008,
+    "image_key": "pages/e47840a4a0375a2073ebf2dea814258ac40284a850c58c402be7c1fc030802a1"
   }
 ]

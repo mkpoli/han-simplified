@@ -104,7 +104,10 @@ describe('cn-1977 dataset integrity', () => {
     expect(formOf.get('歷')).toBe('历')
     expect(formOf.get('鬱')).toBe('玉')
     expect(formOf.get('鬮')).toBe('⿵鬥九')
-    expect(formOf.get('寧')).toBe('⿳宀血亅')
+    expect(formOf.get('寧')).toBe('⿱宀⿳丆皿亅')
+    expect(formOf.get('場')).toBe('㘯')
+    expect(formOf.get('廳')).toBe('厛')
+    expect(formOf.get('鑒')).toBe('鉴')
 
     const boxes = dataset.sightings.filter((s) => s.entry.startsWith('cn-1955-draft-'))
     expect(boxes.length).toBe(798 * 2)

@@ -43,13 +43,17 @@ export function createHeadResolver(
       .map((l) => l.head)
   }
 
-  /** A merge made in one country never carries another country's entry with it. */
+  /**
+   * A merge made in one country never carries another country's entry with it, and
+   * a draft's pairs carry only its own entries.
+   */
   function linkedHeads(formId: string, schemeId: string): string[] {
     const country = schemeById.get(schemeId)?.country
     return (linksByForm.get(formId) ?? [])
       .filter((l) => {
-        const source = schemeById.get(l.source)?.country
-        return l.relation !== 'merge' || !source || !country || source === country
+        const source = schemeById.get(l.source)
+        if (source?.kind === 'draft' && source.id !== schemeId) return false
+        return l.relation !== 'merge' || !source || !country || source.country === country
       })
       .map((l) => l.head)
   }

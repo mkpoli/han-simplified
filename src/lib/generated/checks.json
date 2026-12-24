@@ -310,5 +310,13 @@
     "printed": 54,
     "counted": 54,
     "note": "One rule per printed component."
+  },
+  {
+    "scheme": "cn-1955-draft",
+    "section": "caoan-798",
+    "metric": "entries",
+    "printed": 798,
+    "counted": 798,
+    "note": "Title of the table: 798 simplified characters."
   }
 ]

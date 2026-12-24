@@ -83,6 +83,33 @@ describe('cn-1977 dataset integrity', () => {
     expect(Bun.file(bundlePath).size).toBeGreaterThan(100_000)
   })
 
+  it('validates the 798 characters of the cn-1955-draft table and readings taken from the print', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    const entries = dataset.entries.filter((e) => e.scheme === 'cn-1955-draft')
+    expect(entries.length).toBe(798)
+    // 乾 and 繳 keep the old character in some words.
+    expect(entries.filter((e) => e.footnote).length).toBe(2)
+
+    const forms = new Map(dataset.forms.map((f) => [f.id, f]))
+    const show = (id: string) => codepointToText(forms.get(id)!.codepoint) || forms.get(id)!.ids
+    const formOf = new Map(
+      dataset.entry_bases
+        .filter((b) => b.entry.startsWith('cn-1955-draft-'))
+        .map((b) => [show(b.form), show(entries.find((e) => e.id === b.entry)!.form)]),
+    )
+    expect(formOf.size).toBe(798)
+    expect(formOf.get('藥')).toBe('葯')
+    expect(formOf.get('歷')).toBe('历')
+    expect(formOf.get('鬱')).toBe('玉')
+    expect(formOf.get('鬮')).toBe('⿵鬥九')
+    expect(formOf.get('寧')).toBe('⿳宀血亅')
+
+    const boxes = dataset.sightings.filter((s) => s.entry.startsWith('cn-1955-draft-'))
+    expect(boxes.length).toBe(798 * 2)
+  })
+
   it('validates cn-1956 totals (230, 285, 54) and readings taken from the print', () => {
     const { dataset, errors } = validateDataDir(DATA_DIR)
     expect(errors).toEqual([])

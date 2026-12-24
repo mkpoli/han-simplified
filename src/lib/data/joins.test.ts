@@ -19,6 +19,12 @@ describe('head resolution', () => {
     expect(heads('jp-2010', 'f-u6ca1')).toEqual(['h-u6c92']) // 没 → 沒, never 歿
   })
 
+  it('keeps the pairs of a draft off the rows of other schemes', () => {
+    // The 1955 draft writes 歿 as 没; the 1977 entry 没 → 殳 stays on 沒.
+    expect(heads('cn-1977', 'f-u6bb3')).not.toContain('h-u6b7f')
+    expect(heads('cn-1955-draft', 'f-u6ca1')).toEqual(['h-u6b7f'])
+  })
+
   it('puts a differing 康熙字典体 on the existing row', () => {
     expect(heads('jp-2010', 'f-u6f22')).toEqual(['h-u6f22']) // 漢（U+FA47）
     expect(heads('jp-2010', 'f-u65e2')).toEqual(['h-u65e3']) // 既（U+FA42）→ 旣

@@ -1,6 +1,6 @@
 # 簡化字譜 · Simplified Han Compared
 
-Status: plan. Nothing is built. Site: `https://hans.glyphatlas.org`. Repository: `mkpoli/han-simplified`, in `~/projects/Philology/han-simplified`.
+Status: live; `data/schemes.tsv` records the state of each scheme. Site: `https://hans.glyphatlas.org`. Repository: `mkpoli/han-simplified`, in `~/projects/Philology/han-simplified`.
 
 ## 1. What it is
 

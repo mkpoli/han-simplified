@@ -46,6 +46,15 @@ describe('head resolution', () => {
     expect(rows('f-u8511')).toEqual(['h-u8511', 'h-u884a', 'h-u7bfe']) // 蔑, 衊, 篾
   })
 
+  it('keeps cn-1964 須 off the row of 鬚, which cn-1964 lists itself', () => {
+    const byBase = (base: string) => {
+      const ids = dataset.entry_bases.filter((b) => b.form === base).map((b) => b.entry)
+      return headsOf(dataset.entries.find((e) => e.scheme === 'cn-1964' && ids.includes(e.id))!)
+    }
+    expect(byBase('f-u9808')).toEqual(['h-u9808'])
+    expect(byBase('f-u9b1a')).toEqual(['h-u9b1a'])
+  })
+
   it('ships bundles that match the resolver', async () => {
     const schemes = new Set(dataset.entries.map((e) => e.scheme))
     for (const scheme of schemes) {

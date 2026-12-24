@@ -278,5 +278,37 @@
     "printed": 1945,
     "counted": 1945,
     "note": "「本表」には，字種1945字を掲げ（表の見方及び使い方）"
+  },
+  {
+    "scheme": "cn-1956",
+    "section": "fangan-table1",
+    "metric": "entries",
+    "printed": 230,
+    "counted": 230,
+    "note": "Preface of the first table: 230 simplified characters."
+  },
+  {
+    "scheme": "cn-1956",
+    "section": "fangan-table2",
+    "metric": "entries",
+    "printed": 285,
+    "counted": 285,
+    "note": "Preface of the second table: 285 simplified characters."
+  },
+  {
+    "scheme": "cn-1956",
+    "section": "fangan-components",
+    "metric": "entries",
+    "printed": 54,
+    "counted": 54,
+    "note": "Preface of the component table: 54 simplified components."
+  },
+  {
+    "scheme": "cn-1956",
+    "section": "",
+    "metric": "rules",
+    "printed": 54,
+    "counted": 54,
+    "note": "One rule per printed component."
   }
 ]

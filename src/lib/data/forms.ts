@@ -59,6 +59,10 @@ const SECTION_LABELS: Record<string, string> = {
   'table2-7': '第二表 7. 符号字',
   'table2-8-2-comp': '第二表 8(2) 不能单独成字的简化偏旁',
   'table2-8-analogical': '第二表 8. 类推简化字',
+  // cn-1956
+  'fangan-table1': '漢字簡化第一表',
+  'fangan-table2': '漢字簡化第二表',
+  'fangan-components': '漢字偏旁簡化表',
   // cn-1964
   table1: '第一表 不作简化偏旁用的简化字',
   'table2-chars': '第二表 可作简化偏旁用的简化字',

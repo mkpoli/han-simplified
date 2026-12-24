@@ -28,6 +28,7 @@ export interface SearchIndexPayload {
 export const ACTIVE_SCHEME_IDS = [
   'cn-1934',
   'cn-1935',
+  'cn-1956',
   'cn-1964',
   'cn-1977',
   'jp-1949',
@@ -46,7 +47,7 @@ export type ViewMode = (typeof VIEW_MODES)[number]
 export function schemesForPreset(preset: ColumnPreset): string[] {
   switch (preset) {
     case 'cn':
-      return ['cn-1934', 'cn-1935', 'cn-1964', 'cn-1977']
+      return ['cn-1934', 'cn-1935', 'cn-1956', 'cn-1964', 'cn-1977']
     case 'jp':
       return ['jp-1949', 'jp-1956', 'jp-1981', 'jp-2010']
     case 'drafts':

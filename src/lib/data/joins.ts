@@ -2,7 +2,7 @@ import type { Dataset, EntryRow, LinkRow } from './schema'
 
 /** Resolve an entry to the head rows it belongs on, through sourced links. */
 export function createHeadResolver(
-  dataset: Pick<Dataset, 'schemes' | 'heads' | 'links' | 'entry_bases'>,
+  dataset: Pick<Dataset, 'schemes' | 'heads' | 'links' | 'entries' | 'entry_bases'>,
 ): (entry: Pick<EntryRow, 'id' | 'scheme' | 'form'>) => string[] {
   const schemeById = new Map(dataset.schemes.map((s) => [s.id, s]))
   const headByForm = new Map(dataset.heads.map((h) => [h.form, h.id]))
@@ -11,6 +11,12 @@ export function createHeadResolver(
     const list = linksByForm.get(l.form) ?? []
     list.push(l)
     linksByForm.set(l.form, list)
+  }
+  const schemeByEntry = new Map(dataset.entries.map((e) => [e.id, e.scheme]))
+  const listedHeads = new Set<string>()
+  for (const b of dataset.entry_bases) {
+    const head = headByForm.get(b.form)
+    if (head) listedHeads.add(`${schemeByEntry.get(b.entry)}#${head}`)
   }
   const basesByEntry = new Map<string, { pos: number; form: string }[]>()
   for (const b of dataset.entry_bases) {
@@ -53,11 +59,14 @@ export function createHeadResolver(
     const heads = new Set<string>()
     if (bases) {
       // A base with its own row also stays on the rows an earlier official table
-      // reduced to it: cn-1977 惧 belongs to 懼 as well as 惧.
+      // reduced to it: cn-1977 惧 belongs to 懼 as well as 惧. A row the scheme lists
+      // itself is left alone: cn-1964 has its own 鬚, so its 須 stays off that row.
       for (const b of bases) {
         const own = headByForm.get(b.form)
         const found = own
-          ? [own, ...earlierOfficialHeads(b.form, entry.scheme)]
+          ? [own, ...earlierOfficialHeads(b.form, entry.scheme).filter(
+                (h) => !listedHeads.has(`${entry.scheme}#${h}`),
+              )]
           : linkedHeads(b.form, entry.scheme)
         for (const h of found) heads.add(h)
       }

@@ -7152,5 +7152,174 @@
       1600,
       2476
     ]
+  },
+  {
+    "image_key": "pages/79ab7f5b1227e471f817d2e61da40fa7bc3919f4f559491585d4174e14d55da2",
+    "edition": "cn-1956-ia",
+    "page": 1,
+    "sha256": "f6da6b4315c0c742d56171d48445e77c3e9e3dc9985eccabd7d41690beadf876",
+    "width": 2164,
+    "height": 3080,
+    "widths": [
+      320,
+      1600,
+      2164
+    ]
+  },
+  {
+    "image_key": "pages/1489f7496851014c6f09b4ca14ae5a946ed4dd23a95150f4b2c823551a1c38a6",
+    "edition": "cn-1956-ia",
+    "page": 2,
+    "sha256": "eb83b2008674cbc54e48c0f45bdf4b4047d6939939f50fc8537ce95e151274f1",
+    "width": 2140,
+    "height": 3160,
+    "widths": [
+      320,
+      1600,
+      2140
+    ]
+  },
+  {
+    "image_key": "pages/9ce44d41960d79fee7e9457c703abaa21638620a613994d6aa7de59e56548a82",
+    "edition": "cn-1956-ia",
+    "page": 3,
+    "sha256": "697fafa724e866ffe8b4f091c03e7538d5a75eba42d7f20c31169c484dd3ae21",
+    "width": 2236,
+    "height": 3228,
+    "widths": [
+      320,
+      1600,
+      2236
+    ]
+  },
+  {
+    "image_key": "pages/205809de2021238da7b5db00f7d1518b3df739371dc1a85f757d458083c63239",
+    "edition": "cn-1956-ia",
+    "page": 4,
+    "sha256": "1e2e89005f8db53a23a371b80d8ac8a6ae6fe202b8e3ac2c1c042f97fcf4e3b8",
+    "width": 2264,
+    "height": 3296,
+    "widths": [
+      320,
+      1600,
+      2264
+    ]
+  },
+  {
+    "image_key": "pages/b87993810f74e814ffada8cf41551f43892e900adfd3b9773e470bee0c26d92a",
+    "edition": "cn-1956-ia",
+    "page": 5,
+    "sha256": "cb69582c958463542fffe129671334cce2e44a500bf113f990d078cd874155ef",
+    "width": 2148,
+    "height": 3176,
+    "widths": [
+      320,
+      1600,
+      2148
+    ]
+  },
+  {
+    "image_key": "pages/30d0264c6e9cc5df2553b9ea960fe053764f611498c2da481ec951a8647a7d97",
+    "edition": "cn-1956-ia",
+    "page": 6,
+    "sha256": "f522991e9c517efb35dc19a39bc33b16942a3574d2062d31581c9c3610318558",
+    "width": 2224,
+    "height": 3164,
+    "widths": [
+      320,
+      1600,
+      2224
+    ]
+  },
+  {
+    "image_key": "pages/66fc4f938f6fb20e4e846594b58f6a08626d57818e9bbc3313a14387bcceb8a7",
+    "edition": "cn-1956-ia",
+    "page": 7,
+    "sha256": "f8cce1df8c1e8c32b2b9c6f35a5e9d55abfc8234ca40a02472dee6fb0fdfcc82",
+    "width": 2084,
+    "height": 3124,
+    "widths": [
+      320,
+      1600,
+      2084
+    ]
+  },
+  {
+    "image_key": "pages/1dccabddcc81d2d680605025b1f7fc4b84a3ed651094f557e2cc829882596c77",
+    "edition": "cn-1956-ia",
+    "page": 8,
+    "sha256": "1bd9c3847c1f5f0aa4188f20d79fb8ea80c1da23401108d285870ac312fb16f3",
+    "width": 2200,
+    "height": 3156,
+    "widths": [
+      320,
+      1600,
+      2200
+    ]
+  },
+  {
+    "image_key": "pages/89ad7eff5ca996146fba8e8934ea83f767d4a25d74aca9991a71010ddb32a08a",
+    "edition": "cn-1956-ia",
+    "page": 9,
+    "sha256": "1f2841f3eb80d1742796f2abe50aff109b91605e91cfaa1a041ee7d9dcd8809d",
+    "width": 2088,
+    "height": 3204,
+    "widths": [
+      320,
+      1600,
+      2088
+    ]
+  },
+  {
+    "image_key": "pages/f6c9abbd403948d7a60255faebad7ca70caaede59491df8efcbf0bae9547788d",
+    "edition": "cn-1956-ia",
+    "page": 10,
+    "sha256": "884a2fe99acc830540963ca64a1d8b538643474a5ef43fa2bf27bc420b5783ef",
+    "width": 2180,
+    "height": 3144,
+    "widths": [
+      320,
+      1600,
+      2180
+    ]
+  },
+  {
+    "image_key": "pages/e5b206f568b6152a097c00967d5c5f834f1768e739a760057427cd0fe604f190",
+    "edition": "cn-1956-ia",
+    "page": 11,
+    "sha256": "6a38c14fdd2041aec2ca95503eff15411c0493ffb3e1ab053be524d2412808b8",
+    "width": 2052,
+    "height": 3104,
+    "widths": [
+      320,
+      1600,
+      2052
+    ]
+  },
+  {
+    "image_key": "pages/a1c4f391068ae2dc8962c72661c278612a73b250b676ca25f65e2c2811e6cc7f",
+    "edition": "cn-1956-ia",
+    "page": 12,
+    "sha256": "b7faf545aad5294508e09a35566ba7b1cb806ea7971ff24bfda88083e8d027e2",
+    "width": 2128,
+    "height": 3156,
+    "widths": [
+      320,
+      1600,
+      2128
+    ]
+  },
+  {
+    "image_key": "pages/e47840a4a0375a2073ebf2dea814258ac40284a850c58c402be7c1fc030802a1",
+    "edition": "cn-1956-ia",
+    "page": 13,
+    "sha256": "572748e75bc197fdfbff2f24f5c99d17a6e624f4c7e002a1d63c3e930890fe2e",
+    "width": 2004,
+    "height": 3008,
+    "widths": [
+      320,
+      1600,
+      2004
+    ]
   }
 ]

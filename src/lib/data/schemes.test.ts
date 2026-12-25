@@ -50,6 +50,7 @@ describe('schemes index helpers', () => {
 
   test('picks regional lang tags for each scheme', () => {
     expect(schemeLang({ country: 'cn', year: 1935 })).toBe('zh-Hant')
+    expect(schemeLang({ country: 'cn', year: 1937 })).toBe('zh-Hant')
     expect(schemeLang({ country: 'cn', year: 1964 })).toBe('zh-Hans')
     expect(schemeLang({ country: 'jp', year: 1949 })).toBe('ja')
     expect(schemeLang({ country: 'kr', year: 1967 })).toBe('ko')

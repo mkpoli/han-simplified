@@ -54,6 +54,11 @@ describe('head resolution', () => {
     expect(moved.map((e) => e.form)).toEqual([])
   })
 
+  it('keeps a base with its own row on the row a reference work gives', () => {
+    // 潜 is a base of cn-1937; Unihan gives 潛 as its regular form.
+    expect(heads('cn-1977', 'f-u6c58')).toEqual(['h-u6f5b', 'h-u6f5c'])
+  })
+
   it('keeps cn-1977 on the rows cn-1964 reduced to its bases', () => {
     const rows = (base: string) => {
       const ids = dataset.entry_bases.filter((b) => b.form === base).map((b) => b.entry)

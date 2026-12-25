@@ -66,6 +66,12 @@ const SECTION_LABELS: Record<string, string> = {
   'table2-7': '第二表 7. 符号字',
   'table2-8-2-comp': '第二表 8(2) 不能单独成字的简化偏旁',
   'table2-8-analogical': '第二表 8. 类推简化字',
+  // cn-1937
+  'ziti-heng': '橫起',
+  'ziti-zhi': '直起',
+  'ziti-qu': '曲起',
+  'ziti-dian': '點起',
+  'ziti-pie': '撇起',
   // cn-1955-draft
   'caoan-798': '798個漢字簡化表草案',
   // cn-1956

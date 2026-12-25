@@ -47,6 +47,7 @@ Each scheme has a coverage: `diff` lists only the characters it changes (1935, 1
 |---|---|---|---|
 | 1934 手頭字 | local scan, 4 pp., 1419×2166 colour, library watermark | yes (signatory page only; locate the appended table) | none |
 | 1935 第一批簡體字表 | Commons `NLC416-08jh009497-19562 簡體字表.pdf`, 36 pp., 1645×2271 bilevel; two other copies on Commons | file only | 635 (compilation heads it 1936; Wikisource gives 民國24年8月21日) |
+| 1937 簡體字表 | local scan, 189 pp., 1520×3015 greyscale | yes | none |
 | 1955 汉字简化方案草案 | IA `20220420_20220420_0258`, 16 pp., 2149×3035 colour | yes | 1,523 |
 | 1955 修正草案 | none held; the compilation marks it missing | – | none |
 | 1956 汉字简化方案 | IA `hanzi_jianhua_fangan_1956_20220420`; Commons djvu, 11 pp., 2982×4350 | no | 567 |

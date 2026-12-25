@@ -83,6 +83,36 @@ describe('cn-1977 dataset integrity', () => {
     expect(Bun.file(bundlePath).size).toBeGreaterThan(100_000)
   })
 
+  it('validates the 1,422 pairs of the cn-1937 table and readings taken from the print', () => {
+    const { dataset, errors } = validateDataDir(DATA_DIR)
+    expect(errors).toEqual([])
+
+    const entries = dataset.entries.filter((e) => e.scheme === 'cn-1937')
+    const inSection = (s: string) => entries.filter((e) => e.section === s).length
+    expect(entries.length).toBe(1422)
+    expect(['heng', 'zhi', 'qu', 'dian', 'pie'].map((s) => inSection(`ziti-${s}`))).toEqual([
+      381, 299, 144, 344, 254,
+    ])
+
+    const forms = new Map(dataset.forms.map((f) => [f.id, f]))
+    const show = (id: string) => codepointToText(forms.get(id)!.codepoint) || forms.get(id)!.ids
+    const bases = new Map(dataset.entry_bases.map((b) => [b.entry, show(b.form)]))
+    const formsOf = (base: string) =>
+      entries.filter((e) => bases.get(e.id) === base).map((e) => show(e.form))
+    // 獲 and 婁 are each printed twice.
+    expect(new Set(entries.map((e) => bases.get(e.id))).size).toBe(1420)
+    expect(formsOf('獲').length).toBe(2)
+    expect(formsOf('婁').length).toBe(2)
+    expect(formsOf('體')).toEqual(['体'])
+    expect(formsOf('定')).toEqual(['㝎'])
+    expect(formsOf('堤')).toEqual(['⿰土⿱旦⿱㇇㇏'])
+    expect(formsOf('瓏')).toEqual(['⿰王尨'])
+    expect(formsOf('愛')).toEqual(['爱'])
+
+    const boxes = dataset.sightings.filter((s) => s.edition === 'cn-1937-bpyjy')
+    expect(boxes.length).toBe(1422 * 2)
+  })
+
   it('validates the 798 characters of the cn-1955-draft table and readings taken from the print', () => {
     const { dataset, errors } = validateDataDir(DATA_DIR)
     expect(errors).toEqual([])

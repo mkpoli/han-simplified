@@ -1,11 +1,16 @@
-import type { CheckRow, EntryBaseRow, EntryRow, FormRow, RuleRow, SightingRow } from './schema'
+import type { CheckRow, Drawing, EntryBaseRow, EntryRow, FormRow, RuleRow, SightingRow } from './schema'
+
+/** A form as the scheme bundles carry it. */
+export interface BundleForm extends FormRow {
+  drawing?: Drawing
+}
 
 export interface SchemeBundle {
   scheme: string
   entries: EntryRow[]
   bases: Record<string, EntryBaseRow[]>
   sightings: Record<string, SightingRow[]>
-  forms: Record<string, FormRow>
+  forms: Record<string, BundleForm>
   rules: RuleRow[]
   checks: CheckRow[]
   byHead: Record<string, string[]>
@@ -27,9 +32,10 @@ export interface RenderedForm {
   text: string
   isEncoded: boolean
   ids: string
+  drawing?: Drawing
 }
 
-export function renderForm(form: FormRow | undefined): RenderedForm {
+export function renderForm(form: BundleForm | undefined): RenderedForm {
   if (!form) return { text: '', isEncoded: false, ids: '' }
   if (form.codepoint) {
     return {
@@ -42,6 +48,7 @@ export function renderForm(form: FormRow | undefined): RenderedForm {
     text: '',
     isEncoded: false,
     ids: form.ids,
+    drawing: form.drawing,
   }
 }
 

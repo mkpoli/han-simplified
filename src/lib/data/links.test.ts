@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'bun:test'
 import { readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
-import type { HeadsPayload, SchemeBundle } from '../../../scripts/build-data'
+import type { HeadsPayload } from '../../../scripts/build-data'
+import type { SchemeBundle } from './forms'
 import { validateDataDir } from './validate'
 
 const DATA_DIR = resolve(import.meta.dir, '../../../data')

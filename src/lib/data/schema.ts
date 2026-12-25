@@ -192,6 +192,12 @@ export interface FormRow {
   compendium_record: string
 }
 
+/** SVG outline of an unencoded form. */
+export interface Drawing {
+  vb: string
+  d: string
+}
+
 export interface HeadRow {
   id: string
   form: string

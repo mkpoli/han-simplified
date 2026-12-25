@@ -64,7 +64,7 @@
           <a class="glyph-link" href={charHref(data.rendered.text)}>{data.rendered.text}</a>
         </h1>
       {:else if data.rendered.ids}
-        <h1 class="form-ids-title"><IdsGlyph ids={data.rendered.ids} size={52} /></h1>
+        <h1 class="form-ids-title"><IdsGlyph ids={data.rendered.ids} drawing={data.rendered.drawing} size={52} /></h1>
       {:else}
         <h1 class="form-id-title mono">{data.formId}</h1>
       {/if}
@@ -154,7 +154,7 @@
                               </a>
                             {:else if base.rendered.ids}
                               <a class="form-link form-ids" href={formHref(base.formId)}>
-                                <IdsGlyph ids={base.rendered.ids} size={24} />
+                                <IdsGlyph ids={base.rendered.ids} drawing={base.rendered.drawing} size={24} />
                               </a>
                             {:else}
                               <a class="form-link form-ids" href={formHref(base.formId)}>
@@ -174,7 +174,7 @@
                           </a>
                         {:else if item.formRendered.ids}
                           <a class="form-link form-ids" href={formHref(item.entry.form)}>
-                            <IdsGlyph ids={item.formRendered.ids} size={28} />
+                            <IdsGlyph ids={item.formRendered.ids} drawing={item.formRendered.drawing} size={28} />
                           </a>
                         {:else}
                           <a class="form-link form-ids" href={formHref(item.entry.form)}>

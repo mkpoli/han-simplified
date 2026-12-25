@@ -2,15 +2,16 @@
 import { mkdir, readdir, unlink, writeFile } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { codepointToText } from '../src/lib/data/forms'
+import drawings from '../data/drawings.json'
+import { codepointToText, type BundleForm, type SchemeBundle } from '../src/lib/data/forms'
 import { createHeadResolver } from '../src/lib/data/joins'
 import {
   TABLE_COLUMNS,
   TABLE_FILES,
   type CheckRow,
+  type Drawing,
   type EntryBaseRow,
   type EntryRow,
-  type FormRow,
   type HeadRow,
   type LinkRow,
   type RuleRow,
@@ -23,24 +24,13 @@ const DATA_DIR = join(ROOT, 'data')
 const OUT_DIR = join(ROOT, 'src', 'lib', 'generated')
 const STATIC_DATA_DIR = join(ROOT, 'static', 'data')
 
-export interface SchemeBundle {
-  scheme: string
-  entries: EntryRow[]
-  bases: Record<string, EntryBaseRow[]>
-  sightings: Record<string, SightingRow[]>
-  forms: Record<string, FormRow>
-  rules: RuleRow[]
-  checks: CheckRow[]
-  /** Maps head ID -> entry IDs in this scheme (computed via sourced links.tsv). */
-  byHead: Record<string, string[]>
-}
-
 export interface HeadSummary {
   id: string
   form: string
   cp: string
   text: string
   ids: string
+  drawing?: Drawing
   kind: HeadRow['kind']
   /** Schemes that list this head (diff or inventory), for fast filtering before loading bundles. */
   schemes: string[]
@@ -52,6 +42,15 @@ export interface HeadsPayload {
   charToHeads: Record<string, string[]>
   /** Maps unencoded form ID -> head IDs and scheme IDs. */
   formToHeads: Record<string, string[]>
+}
+
+const DRAWINGS: Record<string, Drawing | null> = drawings
+
+/** Drawing of an unencoded form, in whole units of its 1,000-unit box. */
+function drawingOf(form: { codepoint: string; ids: string }): Drawing | undefined {
+  const drawing = form.codepoint ? null : DRAWINGS[form.ids]
+  if (!drawing) return undefined
+  return { vb: drawing.vb, d: drawing.d.replace(/\d+\.\d+/g, (n) => String(Math.round(Number(n)))) }
 }
 
 async function main() {
@@ -158,13 +157,13 @@ async function main() {
     activeBundleNames.add(fileName)
     const bases: Record<string, EntryBaseRow[]> = {}
     const sightings: Record<string, SightingRow[]> = {}
-    const forms: Record<string, FormRow> = {}
+    const forms: Record<string, BundleForm> = {}
     const byHead: Record<string, string[]> = {}
 
     const addForm = (fid: string) => {
       if (forms[fid]) return
       const f = formById.get(fid)
-      if (f) forms[fid] = f
+      if (f) forms[fid] = { ...f, drawing: drawingOf(f) }
     }
 
     const linkEntryToHead = (headId: string, entryId: string) => {
@@ -227,6 +226,7 @@ async function main() {
       cp,
       text: codepointToText(cp),
       ids: f?.ids ?? '',
+      drawing: f && drawingOf(f),
       kind: h.kind,
       schemes: [...(headSchemes.get(h.id) ?? [])].sort(),
     }

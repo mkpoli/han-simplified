@@ -1,6 +1,6 @@
 import { primaryEditionOf, pagesOfEdition } from './books'
 import { renderForm, type RenderedForm, type SchemeBundle } from './forms'
-import type { EntryRow, FormRow, HeadRow, PageRow, SightingRow } from './schema'
+import type { Drawing, EntryRow, FormRow, HeadRow, PageRow, SightingRow } from './schema'
 import { AVAILABLE_SCHEME_IDS, SCHEME_BY_ID } from './schemes'
 
 export interface HeadSummary {
@@ -9,6 +9,7 @@ export interface HeadSummary {
   cp: string
   text: string
   ids: string
+  drawing?: Drawing
   kind: HeadRow['kind']
   schemes: string[]
 }

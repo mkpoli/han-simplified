@@ -122,7 +122,7 @@
                               </a>
                             {:else if base.rendered.ids}
                               <a class="form-link form-ids" href={formHref(base.formId)}>
-                                <IdsGlyph ids={base.rendered.ids} size={24} />
+                                <IdsGlyph ids={base.rendered.ids} drawing={base.rendered.drawing} size={24} />
                               </a>
                             {:else}
                               <a class="form-link form-ids" href={formHref(base.formId)}>
@@ -142,7 +142,7 @@
                           </a>
                         {:else if item.formRendered.ids}
                           <a class="form-link form-ids" href={formHref(item.entry.form)}>
-                            <IdsGlyph ids={item.formRendered.ids} size={28} />
+                            <IdsGlyph ids={item.formRendered.ids} drawing={item.formRendered.drawing} size={28} />
                           </a>
                         {:else}
                           <a class="form-link form-ids" href={formHref(item.entry.form)}>

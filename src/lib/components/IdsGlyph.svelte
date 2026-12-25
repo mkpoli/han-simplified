@@ -1,19 +1,19 @@
 <script lang="ts">
-  import { composedGlyphOf } from '$lib/data/composed'
+  import type { Drawing } from '$lib/data/schema'
 
   let {
     ids,
+    drawing,
     size = 24,
     showSequence = true,
     compact = false,
   }: {
     ids: string
+    drawing?: Drawing
     size?: number
     showSequence?: boolean
     compact?: boolean
   } = $props()
-
-  const drawing = $derived(composedGlyphOf(ids))
 </script>
 
 <span

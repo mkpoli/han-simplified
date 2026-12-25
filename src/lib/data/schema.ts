@@ -192,6 +192,12 @@ export interface FormRow {
   compendium_record: string
 }
 
+/** SVG outline of an unencoded form. */
+export interface Drawing {
+  vb: string
+  d: string
+}
+
 export interface HeadRow {
   id: string
   form: string
@@ -253,6 +259,6 @@ export interface Dataset {
 export function schemeLang(scheme: Pick<SchemeRow, 'country' | 'year'>): string {
   if (scheme.country === 'jp') return 'ja'
   if (scheme.country === 'kr') return 'ko'
-  if (scheme.country === 'cn' && scheme.year <= 1935) return 'zh-Hant'
+  if (scheme.country === 'cn' && scheme.year < 1949) return 'zh-Hant'
   return 'zh-Hans'
 }

@@ -355,7 +355,7 @@
                                   {#if b.rendered.isEncoded}
                                     {b.rendered.text}
                                   {:else if b.rendered.ids}
-                                    <IdsGlyph ids={b.rendered.ids} size={26} />
+                                    <IdsGlyph ids={b.rendered.ids} drawing={b.rendered.drawing} size={26} />
                                   {:else}
                                     <span class="photo-tag">{t('book.unencoded')}</span>
                                   {/if}
@@ -368,7 +368,7 @@
                             {#if item.formRendered.isEncoded}
                               <span class="han-glyph is-form">{item.formRendered.text}</span>
                             {:else if item.formRendered.ids}
-                              <IdsGlyph ids={item.formRendered.ids} size={26} />
+                              <IdsGlyph ids={item.formRendered.ids} drawing={item.formRendered.drawing} size={26} />
                             {:else}
                               <span class="photo-tag">{t('book.unencoded')}</span>
                             {/if}

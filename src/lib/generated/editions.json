@@ -370,5 +370,17 @@
     "retrieved_on": "2026-12-25",
     "sha256": "8a2761dcf2461f4fee40231557af562c50bb7cbd72d936faac7effbf25e84430",
     "note": "Colour scan, 16 pages including covers. Only the first of its three tables, 798個漢字簡化表草案, is transcribed, read directly from this scan. The 400 variant characters to be abolished (pp. 8–10) and the handwritten components (pp. 11–14) are not. Printed 塲 is entered as 場, and the flat-topped 虍 of the forms for 虜, 慮 and 膚 as 虍. 賎 and 銭 are printed with two horizontal strokes in 戋, 寐 with 丬."
+  },
+  {
+    "id": "cn-1937-bpyjy",
+    "scheme": "cn-1937",
+    "title": "簡體字表",
+    "imprint": "國立北平研究院字體研究會編，1937年",
+    "holder": "Local scan copy",
+    "source_url": "",
+    "supplied_by": "渚",
+    "retrieved_on": "2026-12-25",
+    "sha256": "317897286eda135640e5f4fb43938569699b8b6911738d6a4a3c24e78e746340",
+    "note": "Greyscale scan, 189 pages; the two blank cover pages are left out. The scan has no colophon or printed date. The year 1937 is from the library record and 汉字学词典 (2026), p. 60. The 凡例 calls this the first of three planned tables. The source notes in small type under each pair are not transcribed. The two-stroke left-hand 阝 of the simplified forms is entered as 阝. Unencoded shapes are described by IDS, with a drawing only where it matches the print."
   }
 ]

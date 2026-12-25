@@ -1,11 +1,16 @@
-import type { CheckRow, EntryBaseRow, EntryRow, FormRow, RuleRow, SightingRow } from './schema'
+import type { CheckRow, Drawing, EntryBaseRow, EntryRow, FormRow, RuleRow, SightingRow } from './schema'
+
+/** A form as the scheme bundles carry it. */
+export interface BundleForm extends FormRow {
+  drawing?: Drawing
+}
 
 export interface SchemeBundle {
   scheme: string
   entries: EntryRow[]
   bases: Record<string, EntryBaseRow[]>
   sightings: Record<string, SightingRow[]>
-  forms: Record<string, FormRow>
+  forms: Record<string, BundleForm>
   rules: RuleRow[]
   checks: CheckRow[]
   byHead: Record<string, string[]>
@@ -27,9 +32,10 @@ export interface RenderedForm {
   text: string
   isEncoded: boolean
   ids: string
+  drawing?: Drawing
 }
 
-export function renderForm(form: FormRow | undefined): RenderedForm {
+export function renderForm(form: BundleForm | undefined): RenderedForm {
   if (!form) return { text: '', isEncoded: false, ids: '' }
   if (form.codepoint) {
     return {
@@ -42,6 +48,7 @@ export function renderForm(form: FormRow | undefined): RenderedForm {
     text: '',
     isEncoded: false,
     ids: form.ids,
+    drawing: form.drawing,
   }
 }
 
@@ -59,6 +66,12 @@ const SECTION_LABELS: Record<string, string> = {
   'table2-7': '第二表 7. 符号字',
   'table2-8-2-comp': '第二表 8(2) 不能单独成字的简化偏旁',
   'table2-8-analogical': '第二表 8. 类推简化字',
+  // cn-1937
+  'ziti-heng': '橫起',
+  'ziti-zhi': '直起',
+  'ziti-qu': '曲起',
+  'ziti-dian': '點起',
+  'ziti-pie': '撇起',
   // cn-1955-draft
   'caoan-798': '798個漢字簡化表草案',
   // cn-1956

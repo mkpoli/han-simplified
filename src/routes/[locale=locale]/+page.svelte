@@ -485,7 +485,7 @@
                   {#if head.text}
                     <span class="head-glyph">{head.text}</span>
                   {:else if head.ids}
-                    <IdsGlyph ids={head.ids} size={24} compact />
+                    <IdsGlyph ids={head.ids} drawing={head.drawing} size={24} compact />
                   {:else}
                     <span class="mono small">{head.id}</span>
                   {/if}
@@ -544,7 +544,7 @@
                                 {#if item.rendered.isEncoded}
                                   <span class="form-glyph" lang={cellLang}>{item.rendered.text}</span>
                                 {:else if item.rendered.ids}
-                                  <IdsGlyph ids={item.rendered.ids} size={22} compact />
+                                  <IdsGlyph ids={item.rendered.ids} drawing={item.rendered.drawing} size={22} compact />
                                 {/if}
                                 <span class="no-scan-tag">{t('table.noScan')}</span>
                               </span>
@@ -554,7 +554,7 @@
                               {#if item.rendered.isEncoded}
                                 <span class="form-glyph" lang={cellLang}>{item.rendered.text}</span>
                               {:else if item.rendered.ids}
-                                <IdsGlyph ids={item.rendered.ids} size={22} compact />
+                                <IdsGlyph ids={item.rendered.ids} drawing={item.rendered.drawing} size={22} compact />
                               {:else if view === 'type'}
                                 <span class="no-scan-tag">{t('book.unencoded')}</span>
                               {/if}
@@ -573,7 +573,7 @@
                             {#if item.rendered.isEncoded}
                               <span class="form-glyph" lang={cellLang}>{item.rendered.text}</span>
                             {:else if item.rendered.ids}
-                              <IdsGlyph ids={item.rendered.ids} size={22} compact />
+                              <IdsGlyph ids={item.rendered.ids} drawing={item.rendered.drawing} size={22} compact />
                             {/if}
                             {#if view === 'photo'}
                               <span class="no-scan-tag">{t('table.noScan')}</span>

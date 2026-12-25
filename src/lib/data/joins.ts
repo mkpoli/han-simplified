@@ -43,6 +43,13 @@ export function createHeadResolver(
       .map((l) => l.head)
   }
 
+  /** Heads a reference work outside the schemes gives as the regular form. */
+  function referenceHeads(formId: string): string[] {
+    return (linksByForm.get(formId) ?? [])
+      .filter((l) => l.relation === 'variant' && !schemeById.has(l.source))
+      .map((l) => l.head)
+  }
+
   /** The pairs of a draft carry only its own entries. */
   function usableLinks(formId: string, schemeId: string): LinkRow[] {
     return (linksByForm.get(formId) ?? []).filter(
@@ -66,14 +73,18 @@ export function createHeadResolver(
     const heads = new Set<string>()
     if (bases) {
       // A base with its own row also stays on the rows an earlier official table
-      // reduced to it: cn-1977 惧 belongs to 懼 as well as 惧. A row the scheme lists
+      // or a reference work reduces to it: cn-1977 惧 belongs to 懼 as well as 惧, and
+      // 潜 to 潛 as well as 潜. A row the scheme lists
       // itself is left alone: cn-1964 has its own 鬚, so its 須 stays off that row.
       for (const b of bases) {
         const own = headByForm.get(b.form)
         const found = own
-          ? [own, ...earlierOfficialHeads(b.form, entry.scheme).filter(
+          ? [
+              own,
+              ...[...earlierOfficialHeads(b.form, entry.scheme), ...referenceHeads(b.form)].filter(
                 (h) => !listedHeads.has(`${entry.scheme}#${h}`),
-              )]
+              ),
+            ]
           : linkedHeads(b.form, entry.scheme)
         for (const h of found) heads.add(h)
       }

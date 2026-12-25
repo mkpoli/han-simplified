@@ -358,5 +358,17 @@
     "retrieved_on": "2026-12-24",
     "sha256": "",
     "note": "Source of the transcription, compared with the scan character by character; five readings follow the print instead: 達, 鬱, 𨋌, 鷄, 層"
+  },
+  {
+    "id": "cn-1955-draft-ia",
+    "scheme": "cn-1955-draft",
+    "title": "漢字簡化方案草案",
+    "imprint": "中國文字改革委員會編印，1955年，印數300,000",
+    "holder": "Internet Archive",
+    "source_url": "https://archive.org/details/20220420_20220420_0258",
+    "supplied_by": "",
+    "retrieved_on": "2026-12-25",
+    "sha256": "8a2761dcf2461f4fee40231557af562c50bb7cbd72d936faac7effbf25e84430",
+    "note": "Colour scan, 16 pages including covers. Only the first of its three tables, 798個漢字簡化表草案, is transcribed, read directly from this scan. The 400 variant characters to be abolished (pp. 8–10) and the handwritten components (pp. 11–14) are not. Printed 塲 is entered as 場, and the flat-topped 虍 of the forms for 虜, 慮 and 膚 as 虍. 賎 and 銭 are printed with two horizontal strokes in 戋, 寐 with 丬."
   }
 ]

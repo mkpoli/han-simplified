@@ -19,6 +19,23 @@ describe('head resolution', () => {
     expect(heads('jp-2010', 'f-u6ca1')).toEqual(['h-u6c92']) // 没 → 沒, never 歿
   })
 
+  it('keeps the pairs of a draft off the rows of other schemes', () => {
+    // 㘯 for 場 is linked by the 1955 draft alone.
+    const form = 'f-u362f'
+    expect(dataset.links.filter((l) => l.form === form).map((l) => l.source)).toEqual([
+      'cn-1955-draft',
+    ])
+    expect(heads('cn-1955-draft', form)).toEqual(['h-u5834'])
+    // Printed without a base, in an inventory.
+    expect(headsOf({ id: 'x', scheme: 'jp-2010', form })).toEqual([])
+    // Printed as the base of another scheme's entry.
+    const withBase = createHeadResolver({
+      ...dataset,
+      entry_bases: [...dataset.entry_bases, { entry: 'x', pos: 1, form, lang: 'zh-Hans' }],
+    })
+    expect(withBase({ id: 'x', scheme: 'cn-1977', form: 'f-u6bb3' })).toEqual([])
+  })
+
   it('puts a differing 康熙字典体 on the existing row', () => {
     expect(heads('jp-2010', 'f-u6f22')).toEqual(['h-u6f22']) // 漢（U+FA47）
     expect(heads('jp-2010', 'f-u65e2')).toEqual(['h-u65e3']) // 既（U+FA42）→ 旣

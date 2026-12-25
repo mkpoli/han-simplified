@@ -81,6 +81,11 @@ describe('comparison table logic', () => {
       cols: ['jp-1949', 'jp-1956', 'jp-1981', 'jp-2010'],
     })
 
+    expect(parseColsParam('drafts')).toEqual({
+      preset: 'drafts',
+      cols: ['cn-1935', 'cn-1955-draft', 'cn-1977'],
+    })
+
     const custom = parseColsParam('cn-1964,sg-1969,cn-1936-dict,unknown,sg-1969', [
       'cn-1964',
       'sg-1969',

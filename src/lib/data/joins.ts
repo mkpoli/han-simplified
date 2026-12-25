@@ -43,10 +43,17 @@ export function createHeadResolver(
       .map((l) => l.head)
   }
 
+  /** The pairs of a draft carry only its own entries. */
+  function usableLinks(formId: string, schemeId: string): LinkRow[] {
+    return (linksByForm.get(formId) ?? []).filter(
+      (l) => l.source === schemeId || schemeById.get(l.source)?.kind !== 'draft',
+    )
+  }
+
   /** A merge made in one country never carries another country's entry with it. */
   function linkedHeads(formId: string, schemeId: string): string[] {
     const country = schemeById.get(schemeId)?.country
-    return (linksByForm.get(formId) ?? [])
+    return usableLinks(formId, schemeId)
       .filter((l) => {
         const source = schemeById.get(l.source)?.country
         return l.relation !== 'merge' || !source || !country || source === country
@@ -79,7 +86,7 @@ export function createHeadResolver(
         ? earlier
         : own
           ? [own]
-          : (linksByForm.get(entry.form) ?? []).map((l) => l.head)
+          : usableLinks(entry.form, entry.scheme).map((l) => l.head)
       for (const h of found) heads.add(h)
     }
     return [...heads]
